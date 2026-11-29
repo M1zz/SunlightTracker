@@ -43,7 +43,7 @@ struct WatchHomeView: View {
             ScrollView {
                 VStack(spacing: 8) {
                     SunRays(level: level) {
-                        Text(verbatim: "\(Int(level))%")
+                        Text(verbatim: "\(Int(level.rounded()))%")
                             .font(.system(.body, design: .rounded).weight(.bold))
                             .minimumScaleFactor(0.5)
                             .foregroundStyle(SunPalette.ink)
@@ -51,7 +51,7 @@ struct WatchHomeView: View {
                     .frame(width: 96, height: 96)
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(Text("햇빛 배터리"))
-                    .accessibilityValue(Text(verbatim: "\(Int(level))%"))
+                    .accessibilityValue(Text(verbatim: "\(Int(level.rounded()))%"))
 
                     if model.snapshot == nil {
                         Text("아이폰에서 햇빛바라기를 열어 주세요")

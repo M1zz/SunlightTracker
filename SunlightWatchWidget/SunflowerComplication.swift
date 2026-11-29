@@ -67,7 +67,7 @@ struct SunflowerComplicationView: View {
         content
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(Text("오늘의 햇빛"))
-            .accessibilityValue(Text("\(entry.minutes) / \(entry.goal)분") + Text(verbatim: ", ") + Text("햇빛 배터리") + Text(verbatim: " \(Int(entry.energy))%"))
+            .accessibilityValue(Text("\(entry.minutes) / \(entry.goal)분") + Text(verbatim: ", ") + Text("햇빛 배터리") + Text(verbatim: " \(Int(entry.energy.rounded()))%"))
     }
 
     @ViewBuilder private var content: some View {
@@ -78,7 +78,7 @@ struct SunflowerComplicationView: View {
                     .frame(width: 40, height: 40)
                     .widgetAccentable()
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(verbatim: "\(Int(entry.energy))%")
+                    Text(verbatim: "\(Int(entry.energy.rounded()))%")
                         .font(.headline)
                         .widgetAccentable()
                     Text("\(entry.minutes) / \(entry.goal)분")
@@ -107,7 +107,7 @@ struct SunflowerComplicationView: View {
             }
         default:
             SunRays(level: entry.energy) {
-                Text(verbatim: "\(Int(entry.energy))")
+                Text(verbatim: "\(Int(entry.energy.rounded()))")
                     .font(.system(size: 11, weight: .bold, design: .rounded))
                     .minimumScaleFactor(0.5)
                     .foregroundStyle(SunPalette.ink)

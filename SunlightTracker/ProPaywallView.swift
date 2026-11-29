@@ -380,7 +380,7 @@ private struct ProPreviewCard: View {
         let level = manager.sunflowerHealth.currentEnergy
         return HStack(spacing: 16) {
             SunRays(level: level) {
-                Text(verbatim: "\(Int(level))%")
+                Text(verbatim: "\(Int(level.rounded()))%")
                     .font(.system(.headline, design: .rounded).weight(.bold))
                     .minimumScaleFactor(0.5)
                     .foregroundStyle(SunPalette.ink)

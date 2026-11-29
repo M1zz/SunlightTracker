@@ -30,7 +30,7 @@ struct SunflowerLiveActivity: Widget {
                         .padding(.leading, 4)
                 }
                 DynamicIslandExpandedRegion(.trailing) {
-                    Text(verbatim: "\(Int(context.state.batteryLevel))%")
+                    Text(verbatim: "\(Int(context.state.batteryLevel.rounded()))%")
                         .font(.system(.title2, design: .rounded).weight(.bold))
                         .foregroundStyle(SunPalette.sun)
                         .padding(.trailing, 4)
@@ -83,7 +83,7 @@ struct LockScreenLiveActivityView: View {
                 Text("햇빛 배터리")
                     .font(.caption)
                     .opacity(0.85)
-                Text(verbatim: "\(Int(state.batteryLevel))%")
+                Text(verbatim: "\(Int(state.batteryLevel.rounded()))%")
                     .font(.system(.title3, design: .rounded).weight(.bold))
             }
         }
