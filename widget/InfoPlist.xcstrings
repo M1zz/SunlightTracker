@@ -157,28 +157,14 @@
       }
     },
     "CFBundleName" : {
-      "comment" : "Bundle name",
+      "comment" : "Internal bundle value, not shown to users",
       "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "widgetExtension"
-          }
-        }
-      }
+      "shouldTranslate" : false
     },
     "NSHumanReadableCopyright" : {
-      "comment" : "Copyright (human-readable)",
+      "comment" : "Internal bundle value, not shown to users",
       "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : ""
-          }
-        }
-      }
+      "shouldTranslate" : false
     }
   },
   "version" : "1.0"

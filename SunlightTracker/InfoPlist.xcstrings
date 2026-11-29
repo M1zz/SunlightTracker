@@ -157,16 +157,9 @@
       }
     },
     "CFBundleName" : {
-      "comment" : "Bundle name",
+      "comment" : "Internal bundle value, not shown to users",
       "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "SunlightTracker"
-          }
-        }
-      }
+      "shouldTranslate" : false
     },
     "NSCameraUsageDescription" : {
       "comment" : "iOS camera permission prompt (NSCameraUsageDescription) — the camera is only used to read ambient brightness via exposure data; no photos are taken or stored",

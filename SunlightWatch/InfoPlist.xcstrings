@@ -157,16 +157,9 @@
       }
     },
     "CFBundleName" : {
-      "comment" : "Bundle name",
+      "comment" : "Internal bundle value, not shown to users",
       "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "SunlightWatch"
-          }
-        }
-      }
+      "shouldTranslate" : false
     },
     "NSHealthShareUsageDescription" : {
       "comment" : "Health permission: reads Time in Daylight",

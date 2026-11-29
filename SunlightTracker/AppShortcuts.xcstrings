@@ -2,7 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "${applicationName} today" : {
-      "extractionState" : "stale",
+      "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -32,6 +32,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} σήμερα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} today"
           }
         },
         "en-GB" : {
@@ -161,149 +167,146 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kolik slunce jsem dostal v ${applicationName}"
+            "state" : "translated",
+            "value" : "Kolik mám dnes slunce v ${applicationName}"
           }
         },
         "da" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hvor meget sollys har jeg fået i ${applicationName}"
+            "state" : "translated",
+            "value" : "Hvor meget sol har jeg fået i dag i ${applicationName}"
           }
         },
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wie viel Sonne hatte ich in ${applicationName}"
+            "state" : "translated",
+            "value" : "Wie viel Sonne hatte ich heute in ${applicationName}"
           }
         },
         "el" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Πόσο ήλιο πήρα στο ${applicationName}"
+            "state" : "translated",
+            "value" : "Πόσο ήλιο πήρα σήμερα στο ${applicationName}"
           }
         },
         "en" : {
-          "stringSet" : {
-            "state" : "new",
-            "values" : [
-              "How much sunlight did I get in ${applicationName}",
-              "${applicationName} today"
-            ]
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How much sunlight did I get in ${applicationName}"
           }
         },
         "en-GB" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "How much sunlight did I get in ${applicationName}"
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "¿Cuánto sol tomé en ${applicationName}"
+            "state" : "translated",
+            "value" : "Cuánto sol tomé hoy en ${applicationName}"
           }
         },
         "fi" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Paljonko sain auringonvaloa ${applicationName}issa"
+            "state" : "translated",
+            "value" : "Paljonko aurinkoa sain tänään sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Combien de soleil ai-je pris dans ${applicationName}"
+            "state" : "translated",
+            "value" : "Combien de soleil j’ai pris aujourd’hui dans ${applicationName}"
           }
         },
         "id" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Berapa sinar matahari saya di ${applicationName}"
+            "state" : "translated",
+            "value" : "Sudah berapa lama saya berjemur hari ini di ${applicationName}"
           }
         },
         "it" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Quanto sole ho preso in ${applicationName}"
+            "state" : "translated",
+            "value" : "Quanto sole ho preso oggi su ${applicationName}"
           }
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "${applicationName}で今日どれだけ日光を浴びた？"
+            "state" : "translated",
+            "value" : "${applicationName}で今日どれくらい日光を浴びた"
           }
         },
         "ko" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "${applicationName} 오늘 햇빛 얼마나 받았어"
           }
         },
         "nb" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hvor mye sollys har jeg fått i ${applicationName}"
+            "state" : "translated",
+            "value" : "Hvor mye sol har jeg fått i dag i ${applicationName}"
           }
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hoeveel zonlicht kreeg ik in ${applicationName}"
+            "state" : "translated",
+            "value" : "Hoeveel zon heb ik vandaag gehad in ${applicationName}"
           }
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ile słońca złapałem w ${applicationName}"
+            "state" : "translated",
+            "value" : "Ile mam dziś słońca w ${applicationName}"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Quanto sol eu tomei no ${applicationName}"
+            "state" : "translated",
+            "value" : "Quanto sol eu tomei hoje no ${applicationName}"
           }
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Сколько солнца я получил в ${applicationName}"
+            "state" : "translated",
+            "value" : "Сколько у меня сегодня солнца в ${applicationName}"
           }
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hur mycket solljus har jag fått i ${applicationName}"
+            "state" : "translated",
+            "value" : "Hur mycket sol har jag fått i dag i ${applicationName}"
           }
         },
         "th" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "วันนี้ได้แดดเท่าไรใน ${applicationName}"
+            "state" : "translated",
+            "value" : "วันนี้ได้แดดไปเท่าไหร่ใน ${applicationName}"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "${applicationName} bugün ne kadar güneş aldım"
+            "state" : "translated",
+            "value" : "${applicationName} uygulamasında bugün ne kadar güneş aldım"
           }
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hôm nay tôi nhận bao nhiêu nắng trong ${applicationName}"
+            "state" : "translated",
+            "value" : "Hôm nay tôi đã phơi nắng bao lâu trong ${applicationName}"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "${applicationName}我今天晒了多久"
+            "state" : "translated",
+            "value" : "${applicationName}我今天晒了多久太阳"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "${applicationName}我今天曬了多久"
+            "state" : "translated",
+            "value" : "${applicationName}我今天曬了多久太陽"
           }
         }
       }
