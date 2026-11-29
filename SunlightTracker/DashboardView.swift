@@ -222,11 +222,6 @@ struct DashboardView: View {
     private var manualEntrySheet: some View {
         NavigationStack {
             VStack(spacing: 24) {
-                Text("야외 활동 시간을 수동으로 추가합니다")
-                    .font(.subheadline)
-                    .foregroundColor(.secondary)
-                    .multilineTextAlignment(.center)
-
                 VStack(spacing: 8) {
                     Text("\(Int(manualMinutes))분")
                         .font(.system(size: bigNumberSize, weight: .bold, design: .rounded))

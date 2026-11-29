@@ -451,8 +451,6 @@ struct MoodNoteSheet: View {
                         .frame(minHeight: 100)
                 } header: {
                     Text("한마디 메모")
-                } footer: {
-                    Text("오늘 하루를 짧게 기록해보세요")
                 }
             }
             .navigationTitle("기록하기")
