@@ -66,6 +66,11 @@ struct DashboardView: View {
                 // 하나의 큰 버튼: 나가기 · 찾는 중 · 그만 받기
                 actionButton
 
+                // 밖에서 햇빛을 받는 중일 때만: 지금 머리 위 하늘을 하늘색 앱에 한 장 남기는 길
+                if manager.isConfirmedOutdoor {
+                    skyCaptureLink
+                }
+
                 // 수동 입력 (보조 액션)
                 manualEntryButton
             }
@@ -201,6 +206,28 @@ struct DashboardView: View {
             .foregroundStyle(.white)
             .background(Capsule().fill(LinearGradient(colors: colors, startPoint: .leading, endPoint: .trailing)))
             .shadow(color: colors[0].opacity(0.3), radius: 10, y: 5)
+        }
+    }
+
+    // MARK: - 하늘색으로 넘기기
+    /// 하늘색의 찍는 화면을 연다(skydex://handoff/capture). 하늘색이 없으면 App Store 의 하늘색 페이지.
+    private var skyCaptureLink: some View {
+        Button {
+            guard let capture = URL(string: "skydex://handoff/capture"),
+                  let store = URL(string: "https://apps.apple.com/app/id6802295390") else { return }
+            UIApplication.shared.open(capture) { opened in
+                if !opened { UIApplication.shared.open(store) }
+            }
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "camera.fill")
+                    .font(.footnote)
+                    .accessibilityHidden(true)
+                Text("하늘색으로 지금 하늘 한 장")
+                    .font(.footnote.weight(.medium))
+            }
+            .foregroundStyle(SunPalette.skyTop)
+            .padding(.vertical, 8)
         }
     }
 
