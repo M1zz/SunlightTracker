@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.48.1
+
+### 앱스토어 (한국어, ko)
+
+Siri에게 오늘 받은 햇빛을 더 편하게 물어보세요
+어느 언어로 물어도 Siri가 더 잘 알아들어요
+Pro를 시작하면 작은 축하가 함께해요
+
+### 앱스토어 (영어, en)
+
+Ask Siri how much sun you got today
+Siri gets you better in every language
+Going Pro now comes with confetti
+
+### 앱스토어 (영어(영국), en-GB)
+
+Ask Siri how much sun you got today
+Siri gets you better in every language
+Going Pro now comes with confetti
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+可以更自然地问 Siri 今天晒了多久太阳
+无论用哪种语言，Siri 都更能听懂你
+开通 Pro 时会有一个小小的庆祝
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+可以更自然地問 Siri 今天曬了多久太陽
+無論用哪種語言，Siri 都更能聽懂你
+開通 Pro 時會有一個小小的慶祝
+
+### 앱스토어 (일본어, ja)
+
+今日浴びた日光をSiriに気軽に聞けます
+どの言語でもSiriが聞き取りやすくなりました
+Proを始めるとささやかなお祝いが届きます
+
+### 앱스토어 (러시아어, ru)
+
+Спросите Siri, сколько солнца за день
+Siri лучше понимает вас на любом языке
+Переход на Pro отмечаем конфетти
+
+### 앱스토어 (스페인어, es)
+
+Pregúntale a Siri cuánto sol tomaste hoy
+Siri te entiende mejor en cada idioma
+Al pasarte a Pro te espera una sorpresa
+
+### 앱스토어 (독일어, de)
+
+Frag Siri ganz einfach nach deiner Sonne
+Siri versteht jede Sprache besser
+Der Start mit Pro wird kurz gefeiert
+
+### 앱스토어 (프랑스어, fr)
+
+Demandez à Siri votre soleil du jour
+Siri comprend mieux chaque langue
+Passer à Pro se fête désormais
+
+### 앱스토어 (이탈리아어, it)
+
+Chiedi a Siri quanto sole hai preso oggi
+Siri ti capisce meglio in ogni lingua
+Passare a Pro ora è una piccola festa
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+Pergunte à Siri quanto sol tomou hoje
+A Siri entende melhor em todo idioma
+O Pro agora começa com uma comemoração
+
+### 앱스토어 (태국어, th)
+
+ถาม Siri เรื่องแดดวันนี้ได้ง่ายขึ้น
+Siri เข้าใจคุณดีขึ้นในทุกภาษา
+เริ่มใช้ Pro แล้วมีการฉลองเล็กๆ รออยู่
+
+### 앱스토어 (베트남어, vi)
+
+Hỏi Siri hôm nay bạn phơi nắng bao lâu
+Siri hiểu bạn tốt hơn ở mọi ngôn ngữ
+Lên Pro giờ có màn chúc mừng nhỏ
+
+### 앱스토어 (체코어, cs)
+
+Zeptejte se Siri, kolik slunce dnes máte
+Siri vám lépe rozumí v každém jazyce
+Přechod na Pro teď provází malá oslava
+
+### 앱스토어 (덴마크어, da)
+
+Spørg Siri, hvor meget sol du fik i dag
+Siri forstår dig bedre på alle sprog
+Skifter du til Pro, bliver det fejret
+
+### 앱스토어 (그리스어, el)
+
+Ρωτήστε τη Siri πόσο ήλιο πήρατε σήμερα
+Η Siri καταλαβαίνει καλύτερα κάθε γλώσσα
+Η μετάβαση στο Pro έχει μια μικρή γιορτή
+
+### 앱스토어 (핀란드어, fi)
+
+Kysy Siriltä päivän auringonvalosta
+Siri ymmärtää paremmin kaikkia kieliä
+Pro-version aloitusta juhlitaan pienesti
+
+### 앱스토어 (인도네시아어, id)
+
+Tanya Siri berapa lama kamu berjemur
+Siri lebih paham bahasa apa pun
+Beralih ke Pro kini ada perayaan kecil
+
+### 앱스토어 (노르웨이어(보크말), nb)
+
+Spør Siri hvor mye sol du har fått i dag
+Siri forstår deg bedre på alle språk
+Når du går over til Pro, blir det feiret
+
+### 앱스토어 (네덜란드어, nl)
+
+Vraag Siri hoeveel zon je vandaag had
+Siri begrijpt je beter in elke taal
+Overstappen op Pro wordt nu even gevierd
+
+### 앱스토어 (폴란드어, pl)
+
+Zapytaj Siri, ile słońca masz dzisiaj
+Siri lepiej Cię rozumie w każdym języku
+Przejście na Pro uczcimy konfetti
+
+### 앱스토어 (스웨덴어, sv)
+
+Fråga Siri hur mycket sol du fått i dag
+Siri förstår dig bättre på alla språk
+När du går över till Pro firar vi lite
+
+### 앱스토어 (튀르키예어, tr)
+
+Siri’ye günlük güneşinizi sorun
+Siri sizi her dilde daha iyi anlıyor
+Pro’ya geçince küçük bir kutlama var
+
+### 앱스토어 (아랍어, ar)
+
+اسأل Siri عن شمس يومك بسهولة أكبر
+يفهمك Siri أفضل بكل اللغات
+الانتقال إلى Pro يرافقه احتفال صغير
+
 ## 1.2.3
 
 ### 앱스토어 (한국어, ko)
