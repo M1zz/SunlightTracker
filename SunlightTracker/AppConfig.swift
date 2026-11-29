@@ -2,22 +2,11 @@ import Foundation
 
 /// 앱 설정 및 버전 관리
 struct AppConfig {
-    /// 앱 버전 (여기서만 수정하면 앱 전체에 반영됨)
-    static let version = "1.0.0"
-
-    /// 빌드 번호
-    static let buildNumber = "1"
-
     /// 앱 이름 — 홈 화면 이름(InfoPlist.xcstrings 의 CFBundleDisplayName)을 그 언어로 따른다.
     static var appName: String {
         Bundle.main.localizedInfoDictionary?["CFBundleDisplayName"] as? String
             ?? Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String
             ?? "햇빛바라기"
-    }
-
-    /// 전체 버전 문자열
-    static var fullVersion: String {
-        "\(version) (\(buildNumber))"
     }
 
     // MARK: - 햇빛 노출 권장사항

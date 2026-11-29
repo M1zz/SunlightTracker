@@ -13,12 +13,9 @@ struct SettingsView: View {
                 // Goal Section
                 Section {
                     VStack(alignment: .leading, spacing: 8) {
-                        HStack {
-                            Text("일일 목표")
-                            Spacer()
-                            Text("\(manager.settings.dailyGoalMinutes)분")
-                                .foregroundColor(.orange).font(.headline)
-                        }
+                        Text("\(manager.settings.dailyGoalMinutes)분")
+                            .foregroundColor(.orange).font(.headline)
+                            .frame(maxWidth: .infinity, alignment: .trailing)
                         Slider(
                             value: Binding(
                                 get: { Double(manager.settings.dailyGoalMinutes) },
@@ -112,18 +109,6 @@ struct SettingsView: View {
                     Text("실외 판정 기준 이상의 조도가 감지되면 자동으로 세션이 시작됩니다. 일반적으로 실외는 300~1000 Lux, 직사광선은 10,000 Lux 이상입니다.")
                 }
                 
-                // Lux 참고표
-                Section {
-                    LuxReferenceRow(level: String(localized: "어두운 실내"), range: "< 50 Lux", emoji: "🌑")
-                    LuxReferenceRow(level: String(localized: "일반 실내"), range: "50 ~ 300 Lux", emoji: "💡")
-                    LuxReferenceRow(level: String(localized: "흐린 날 / 그늘"), range: "300 ~ 1,000 Lux", emoji: "☁️")
-                    LuxReferenceRow(level: String(localized: "실외 (맑음)"), range: "1,000 ~ 10,000 Lux", emoji: "⛅")
-                    LuxReferenceRow(level: String(localized: "직사광선"), range: "10,000 ~ 50,000 Lux", emoji: "☀️")
-                    LuxReferenceRow(level: String(localized: "한여름 정오"), range: "50,000+ Lux", emoji: "🔆")
-                } header: {
-                    Label("조도 참고표", systemImage: "lightbulb")
-                }
-                
                 // 소셜 기능
                 Section {
                     Toggle(isOn: $manager.settings.nearbyActivityEnabled) {
@@ -158,7 +143,6 @@ struct SettingsView: View {
                 // Info Section
                 Section {
                     InfoRow(title: String(localized: "카메라 기반 측정"), detail: String(localized: "후면 카메라의 ISO/노출 데이터로 주변 조도(Lux)를 추정합니다"))
-                    InfoRow(title: String(localized: "자동 세션 감지"), detail: String(localized: "기준 이상 조도가 3회 연속 감지되면 세션이 자동 시작됩니다"))
                     InfoRow(title: String(localized: "배터리 절약"), detail: String(localized: "최저 해상도 카메라를 사용하여 배터리 소모를 최소화합니다"))
                     InfoRow(title: String(localized: "정확도"), detail: String(localized: "카메라 기반 추정값으로, 전문 조도계와 차이가 있을 수 있습니다"))
                 } header: {
@@ -211,24 +195,6 @@ struct SettingsView: View {
                 } footer: {
                     Text("최근 90일 기록을 날짜마다 한 줄씩 표로 내보내요. 숫자 앱이나 엑셀에서 열 수 있어요.")
                 }
-                
-                Section {
-                    HStack {
-                        Text("앱 이름")
-                        Spacer()
-                        Text(AppConfig.appName).foregroundColor(.secondary)
-                    }
-
-                    HStack {
-                        Text("버전")
-                        Spacer()
-                        Text(AppConfig.fullVersion).foregroundColor(.secondary)
-                    }
-                } header: {
-                    Label("정보", systemImage: "info.circle")
-                } footer: {
-                    Text("하루 30분, 2-3번 나누어 받는 것이 가장 효과적입니다. 오전 10시~오후 3시 사이가 비타민 D 합성에 최적입니다.")
-                }
             }
             .navigationTitle("설정")
             .onChange(of: manager.settings.dailyGoalMinutes) { _, _ in manager.saveSettings() }
@@ -256,22 +222,6 @@ struct SettingsView: View {
                 Text("모든 일조량 기록이 삭제됩니다. 이 작업은 되돌릴 수 없습니다.")
             }
         }
-    }
-}
-
-struct LuxReferenceRow: View {
-    let level: String
-    let range: String
-    let emoji: String
-    
-    var body: some View {
-        HStack {
-            Text(emoji).frame(width: 24).accessibilityHidden(true)
-            Text(level).font(.subheadline)
-            Spacer()
-            Text(range).font(.caption).foregroundColor(.secondary)
-        }
-        .accessibilityElement(children: .combine)
     }
 }
 

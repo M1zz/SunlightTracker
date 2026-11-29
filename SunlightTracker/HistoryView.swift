@@ -58,7 +58,6 @@ struct HistoryView: View {
 
                 summarySection
                 chartSection
-                dailyRecordsSection
             }
             .padding(.bottom, 30)
         }
@@ -145,29 +144,6 @@ struct HistoryView: View {
         .padding(.horizontal, 20)
     }
     
-    // MARK: - Daily Records
-    private var dailyRecordsSection: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text("상세 기록")
-                .font(.headline)
-                .accessibilityAddTraits(.isHeader)
-                .padding(.horizontal, 20)
-            
-            if filteredRecords.isEmpty {
-                Text("기록이 없습니다")
-                    .foregroundColor(.secondary)
-                    .padding(.horizontal, 20)
-            } else {
-                LazyVStack(spacing: 8) {
-                    ForEach(filteredRecords) { record in
-                        DayRecordRow(record: record, goalMinutes: manager.settings.dailyGoalMinutes)
-                    }
-                }
-                .padding(.horizontal, 20)
-            }
-        }
-    }
-    
     // MARK: - Helpers
     struct ChartItem {
         let date: Date
@@ -218,62 +194,6 @@ struct SummaryCard2: View {
                 Text(value).font(.headline)
             }
             Spacer()
-        }
-        .padding(14)
-        .background(Color(.secondarySystemGroupedBackground))
-        .cornerRadius(12)
-        .accessibilityElement(children: .combine)
-    }
-}
-
-// MARK: - DayRecordRow
-struct DayRecordRow: View {
-    let record: SunlightRecord
-    let goalMinutes: Int
-    
-    var body: some View {
-        HStack(spacing: 14) {
-            VStack(spacing: 2) {
-                let comps = AppLocale.calendar.dateComponents([.day, .weekday], from: record.date)
-                Text("\(comps.day ?? 0)")
-                    .font(.title3.bold())
-                let weekday = AppLocale.calendar.shortWeekdaySymbols[(comps.weekday ?? 1) - 1]
-                Text(weekday).font(.caption2).foregroundColor(.secondary)
-            }
-            .frame(minWidth: 40)
-            
-            VStack(alignment: .leading, spacing: 6) {
-                HStack {
-                    Text("\(record.totalMinutes)분").font(.subheadline.bold())
-                    
-                    if record.peakLux > 0 {
-                        Text("⚡\(record.peakLux.luxFormatted) lx")
-                            .font(.caption2)
-                            .foregroundColor(.orange)
-                    }
-                    
-                    Spacer()
-                    
-                    if record.goalAchieved {
-                        Image(systemName: "leaf.circle.fill")
-                            .foregroundColor(Color(red: 0.3, green: 0.7, blue: 0.2)).font(.caption)
-                            .accessibilityLabel(Text("목표 달성"))
-                    }
-                    Text("\(record.sessions.count)세션").font(.caption).foregroundColor(.secondary)
-                }
-                
-                GeometryReader { geo in
-                    ZStack(alignment: .leading) {
-                        RoundedRectangle(cornerRadius: 3)
-                            .fill(Color.gray.opacity(0.1)).frame(height: 6)
-                        RoundedRectangle(cornerRadius: 3)
-                            .fill(record.goalAchieved ? Color(red: 0.3, green: 0.7, blue: 0.2) : Color(red: 0.3, green: 0.7, blue: 0.2).opacity(0.5))
-                            .frame(width: geo.size.width * record.goalProgress, height: 6)
-                    }
-                }
-                .frame(height: 6)
-                .accessibilityHidden(true)
-            }
         }
         .padding(14)
         .background(Color(.secondarySystemGroupedBackground))

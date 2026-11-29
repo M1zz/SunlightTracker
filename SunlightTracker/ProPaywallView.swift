@@ -93,9 +93,6 @@ struct ProPaywallView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             ProPreviewCard(moment: moment)
-            Text("햇빛바라기 Pro")
-                .font(.largeTitle.bold())
-                .accessibilityAddTraits(.isHeader)
             Text("앱을 열지 않아도 햇빛 배터리가 먼저 불러요. 연 구독이나 평생 중에 고르세요.")
                 .font(.body)
                 .foregroundStyle(.secondary)
@@ -460,8 +457,6 @@ struct ProSettingsSection: View {
                 Label("구매 복원", systemImage: "arrow.clockwise")
             }
             .disabled(pro.isWorking)
-        } header: {
-            Label("햇빛바라기 Pro", systemImage: "sparkles")
         } footer: {
             if let restoreMessage { Text(restoreMessage) }
         }
