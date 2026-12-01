@@ -24,7 +24,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 키워드
 
-세로토닌,세라토닌,광합성,계절성우울,일광욕,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯
+세로토닌,세라토닌,광합성,계절성우울,일광욕,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯,걷기
 
 ### 프로모션 텍스트
 
@@ -288,7 +288,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hant/
 
 ### 키워드
 
-日照,日光浴,血清素,維生素D,光合作用,照度,憂鬱,心情,健康,習慣,行事曆,小工具,走路,療癒,季節性憂鬱,無力,提醒,免疫力,睡眠,日曬,紫外線,散步,晨光,電量,陽光,生理時鐘
+日照,日光浴,血清素,維生素D,光合作用,照度,憂鬱,心情,健康,習慣,行事曆,小工具,走路,療癒,季節性憂鬱,無力,提醒,免疫力,睡眠,日曬,紫外線,散步,晨光,電量,陽光,生理時鐘,光照,心理
 
 ### 프로모션 텍스트
 
@@ -750,7 +750,7 @@ Bateria que carrega lá fora
 
 ### 키워드
 
-serotonina,vitaminaD,humor,bemestar,luminosidade,caminhada,widget,hábito,rotina,saúde,luz,meta
+serotonina,vitaminaD,humor,bemestar,luminosidade,caminhada,widget,hábito,rotina,saúde,luz,meta,sono
 
 ### 프로모션 텍스트
 
@@ -948,7 +948,7 @@ Baterie, co se nabíjí venku
 
 ### 키워드
 
-vitaminD,opalování,deprese,nálada,spánek,procházka,rutina,návyk,zdraví,widget,kalendář,světlo
+vitaminD,opalování,deprese,nálada,spánek,procházka,rutina,návyk,zdraví,widget,kalendář,světlo,pohyb
 
 ### 프로모션 텍스트
 
@@ -1344,7 +1344,7 @@ Batterij die buiten oplaadt
 
 ### 키워드
 
-zonlicht,daglicht,vitamineD,serotonine,stemming,winterdip,zonnebaden,kalender,routine,wandelen
+zonlicht,daglicht,vitamineD,serotonine,stemming,winterdip,zonnebaden,kalender,routine,wandelen,slaap
 
 ### 프로모션 텍스트
 
