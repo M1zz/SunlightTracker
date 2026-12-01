@@ -16,7 +16,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 이름
 
-햇빛바라기: 햇빛 배터리
+햇빛바라기: 일광욕 기록
 
 ### 부제
 
@@ -24,7 +24,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 키워드
 
-세로토닌,세라토닌,광합성,계절성우울,일광욕,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯,걷기
+세로토닌,세라토닌,광합성,계절성우울,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯,걷기
 
 ### 프로모션 텍스트
 
@@ -82,7 +82,7 @@ https://m1zz.github.io/SunlightTracker/en/
 
 ### 이름
 
-Sunny Sunflower: Sun Battery
+Sunny Sunflower: Sunbathing
 
 ### 부제
 
@@ -148,7 +148,7 @@ https://m1zz.github.io/SunlightTracker/en/
 
 ### 이름
 
-Sunny Sunflower: Sun Battery
+Sunny Sunflower: Sunbathing
 
 ### 부제
 
@@ -214,7 +214,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hans/
 
 ### 이름
 
-向阳小葵：晒太阳充电
+向阳小葵：晒太阳记录
 
 ### 부제
 
@@ -280,7 +280,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hant/
 
 ### 이름
 
-向陽小葵：曬太陽充電
+向陽小葵：曬太陽記錄
 
 ### 부제
 
@@ -346,7 +346,7 @@ https://m1zz.github.io/SunlightTracker/ja/
 
 ### 이름
 
-ひなたひまわり:日光浴バッテリー
+ひなたひまわり:日光浴記録
 
 ### 부제
 
@@ -412,7 +412,7 @@ https://m1zz.github.io/SunlightTracker/ru/
 
 ### 이름
 
-Подсолнушек: заряд солнца
+Подсолнушек: солнечные ванны
 
 ### 부제
 
@@ -478,7 +478,7 @@ https://m1zz.github.io/SunlightTracker/es/
 
 ### 이름
 
-Sunny Sunflower: Dosis de sol
+Sunny Sunflower: Baños de sol
 
 ### 부제
 
@@ -544,7 +544,7 @@ https://m1zz.github.io/SunlightTracker/de/
 
 ### 이름
 
-Sunny Sunflower: Sonnenakku
+Sunny Sunflower: Sonnenbaden
 
 ### 부제
 
@@ -610,7 +610,7 @@ https://m1zz.github.io/SunlightTracker/fr/
 
 ### 이름
 
-Sunny Sunflower: Suivi solaire
+Sunny Sunflower: Bronzette
 
 ### 부제
 
@@ -676,7 +676,7 @@ https://m1zz.github.io/SunlightTracker/it/
 
 ### 이름
 
-Sunny Sunflower: Tempo al Sole
+Sunny Sunflower: Tintarella
 
 ### 부제
 
@@ -742,7 +742,7 @@ https://m1zz.github.io/SunlightTracker/pt-BR/
 
 ### 이름
 
-Sunny Sunflower: Diário do Sol
+Sunny Sunflower: Banho de sol
 
 ### 부제
 
@@ -808,7 +808,7 @@ https://m1zz.github.io/SunlightTracker/th/
 
 ### 이름
 
-ทานตะวันชอบแดด: บันทึกแดด
+ทานตะวันชอบแดด: อาบแดด
 
 ### 부제
 
@@ -816,7 +816,7 @@ https://m1zz.github.io/SunlightTracker/th/
 
 ### 키워드
 
-เซโรโทนิน,วิตามินดี,อาบแดด,สุขภาพจิต,เดินเล่น,วิดเจ็ต,ปฏิทิน,นิสัย,ซึมเศร้า,กลางแจ้ง,วัดแสง,เป้าหมาย
+เซโรโทนิน,วิตามินดี,สุขภาพจิต,เดินเล่น,วิดเจ็ต,ปฏิทิน,นิสัย,ซึมเศร้า,กลางแจ้ง,วัดแสง,เป้าหมาย
 
 ### 프로모션 텍스트
 
@@ -874,7 +874,7 @@ https://m1zz.github.io/SunlightTracker/vi/
 
 ### 이름
 
-Sunny Sunflower: Pin ánh nắng
+Sunny Sunflower: Tắm nắng
 
 ### 부제
 
@@ -882,7 +882,7 @@ Sunny Sunflower: Pin ánh nắng
 
 ### 키워드
 
-vitamin D,serotonin,ánh sáng,UV,sức khỏe,tâm trạng,đi bộ,giấc ngủ,trầm cảm,widget,lịch,tắm nắng
+vitamin D,serotonin,ánh sáng,UV,sức khỏe,tâm trạng,đi bộ,giấc ngủ,trầm cảm,widget,lịch
 
 ### 프로모션 텍스트
 
@@ -940,7 +940,7 @@ https://m1zz.github.io/SunlightTracker/cs/
 
 ### 이름
 
-Sunny Sunflower: Záznam slunce
+Sunny Sunflower: Slunění
 
 ### 부제
 
@@ -1006,7 +1006,7 @@ https://m1zz.github.io/SunlightTracker/da/
 
 ### 이름
 
-Sunny Sunflower: Solskinslog
+Sunny Sunflower: Solbadning
 
 ### 부제
 
@@ -1072,7 +1072,7 @@ https://m1zz.github.io/SunlightTracker/el/
 
 ### 이름
 
-Ηλιοτρόπιο: Ημερολόγιο Ήλιου
+Ηλιοτρόπιο: Ηλιοθεραπεία
 
 ### 부제
 
@@ -1080,7 +1080,7 @@ https://m1zz.github.io/SunlightTracker/el/
 
 ### 키워드
 
-σεροτονίνη,διάθεση,ηλιοφάνεια,ηλιοθεραπεία,βιταμίνη,περπάτημα,βόλτα,άγχος,κατάθλιψη,ρουτίνα,υγεία
+σεροτονίνη,διάθεση,ηλιοφάνεια,βιταμίνη,περπάτημα,βόλτα,άγχος,κατάθλιψη,ρουτίνα,υγεία
 
 ### 프로모션 텍스트
 
@@ -1138,7 +1138,7 @@ https://m1zz.github.io/SunlightTracker/fi/
 
 ### 이름
 
-Sunny Sunflower: Aurinkoloki
+Sunny Sunflower: Auringonotto
 
 ### 부제
 
@@ -1270,7 +1270,7 @@ https://m1zz.github.io/SunlightTracker/nb/
 
 ### 이름
 
-Sunny Sunflower: Sollogg
+Sunny Sunflower: Solbading
 
 ### 부제
 
@@ -1278,7 +1278,7 @@ Et batteri som lades ute
 
 ### 키워드
 
-serotonin,d-vitamin,humør,utendørs,gåtur,vaner,rutine,helse,søvn,widget,kalender,solbading,dagslys
+serotonin,d-vitamin,humør,utendørs,gåtur,vaner,rutine,helse,søvn,widget,kalender,dagslys
 
 ### 프로모션 텍스트
 
@@ -1336,7 +1336,7 @@ https://m1zz.github.io/SunlightTracker/nl/
 
 ### 이름
 
-Sunny Sunflower: Zonlogboek
+Sunny Sunflower: Zonnebaden
 
 ### 부제
 
@@ -1344,7 +1344,7 @@ Batterij die buiten oplaadt
 
 ### 키워드
 
-zonlicht,daglicht,vitamineD,serotonine,stemming,winterdip,zonnebaden,kalender,routine,wandelen,slaap
+zonlicht,daglicht,vitamineD,serotonine,stemming,winterdip,kalender,routine,wandelen,slaap
 
 ### 프로모션 텍스트
 
@@ -1402,7 +1402,7 @@ https://m1zz.github.io/SunlightTracker/pl/
 
 ### 이름
 
-Sunny Sunflower: Czas słońca
+Sunny Sunflower: Opalanie
 
 ### 부제
 
@@ -1410,7 +1410,7 @@ Bateria ładowana na dworze
 
 ### 키워드
 
-serotonina,nastrój,opalanie,spacer,sen,jasność,luksomierz,uv,widżet,kalendarz,nawyk,zdrowie,relaks
+serotonina,nastrój,spacer,sen,jasność,luksomierz,uv,widżet,kalendarz,nawyk,zdrowie,relaks
 
 ### 프로모션 텍스트
 
@@ -1468,7 +1468,7 @@ https://m1zz.github.io/SunlightTracker/sv/
 
 ### 이름
 
-Sunny Sunflower: Sollogg
+Sunny Sunflower: Solbad
 
 ### 부제
 
@@ -1476,7 +1476,7 @@ Ett batteri som laddas ute
 
 ### 키워드
 
-d-vitamin,serotonin,solbad,soltimmar,utomhus,promenad,humör,välmående,rutin,kalender,widget,hälsa
+d-vitamin,serotonin,soltimmar,utomhus,promenad,humör,välmående,rutin,kalender,widget,hälsa
 
 ### 프로모션 텍스트
 
@@ -1534,7 +1534,7 @@ https://m1zz.github.io/SunlightTracker/tr/
 
 ### 이름
 
-Sunny Sunflower: Güneş Günlüğü
+Sunny Sunflower: Güneşlenme
 
 ### 부제
 
@@ -1600,7 +1600,7 @@ https://m1zz.github.io/SunlightTracker/ar/
 
 ### 이름
 
-دوّار الشمس: سجل وقت الشمس
+دوّار الشمس: حمام شمس
 
 ### 부제
 
