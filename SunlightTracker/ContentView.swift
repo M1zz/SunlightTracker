@@ -42,7 +42,7 @@ struct ContentView: View {
                 }
                 .tag(3)
         }
-        .tint(.orange)
+        .tint(DayPalette.go)
         // 펴면 시스템 탭바 대신 고르는 쪽 판 바닥에 막대가 선다. 오늘은 늘 오른쪽 판에 있어 막대에서 빠진다.
         .foldTabBar(items: foldTabItems, selected: selectedTab == 0 ? 1 : selectedTab) { selectedTab = $0 }
         .modifier(FoldTodayTabRedirect(selectedTab: $selectedTab))

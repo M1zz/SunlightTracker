@@ -17,7 +17,7 @@ struct SunGaugeView: View {
     private var clamped: Double { min(max(level, 0), 100) }
 
     var body: some View {
-        SunRays(level: clamped, rayColor: rayColor) {
+        SunRays(level: clamped, rayColor: rayColor, offColor: .white.opacity(0.22)) {
             GeometryReader { geo in
                 let side = geo.size.width
                 VStack(spacing: 0) {
@@ -38,11 +38,12 @@ struct SunGaugeView: View {
             }
         }
         .shadow(color: .white.opacity(glow ? 0.6 : 0), radius: glow ? 24 : 0)
-        .frame(height: 320)
+        // 해 뒤에 둥근 하늘 한 장: 앱 아이콘과 같은 그림이 화면의 주인공이 된다
+        .background(Circle().fill(DayPalette.disc).scaleEffect(1.1))
+        .frame(height: 300)
         .animation(.easeInOut(duration: 0.6), value: clamped)
-        .padding(.vertical, 28)
+        .padding(.vertical, 24)
         .frame(maxWidth: .infinity)
-        .background(RoundedRectangle(cornerRadius: 32, style: .continuous).fill(SunPalette.sky))
         .onAppear { updateGlow() }
         .onChange(of: isCharging) { _, _ in updateGlow() }
         .accessibilityElement(children: .ignore)

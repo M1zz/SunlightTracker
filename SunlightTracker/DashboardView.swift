@@ -40,7 +40,7 @@ struct DashboardView: View {
     var body: some View {
         NavigationStack {
         ScrollView {
-            VStack(spacing: 20) {
+            VStack(spacing: 28) {
                 // 햇빛 배터리 (히어로)
                 sunGauge
 
@@ -66,20 +66,23 @@ struct DashboardView: View {
                 // 하나의 큰 버튼: 나가기 · 찾는 중 · 그만 받기
                 actionButton
 
-                // 밖에서 햇빛을 받는 중일 때만: 지금 머리 위 하늘을 하늘색 앱에 한 장 남기는 길
+                // 밖에 있을 때만: 지금 하늘을 하늘색 앱에 한 장
                 if manager.isConfirmedOutdoor {
                     skyCaptureLink
+                        .padding(.top, -12)
                 }
-
-                // 수동 입력 (보조 액션)
-                manualEntryButton
             }
-            .padding(.horizontal, 20)
+            .padding(.horizontal, 24)
             .padding(.bottom, 30)
         }
-        .background(Color(.systemGroupedBackground))
+        // 화면 전체가 하늘 하나: 카드 없이 그 위에 해 · 숫자 · 단추만 둔다
+        .background(
+            LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea()
+        )
         .navigationTitle(AppConfig.appName)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(.hidden, for: .navigationBar)
         .onAppear {
             // 센서는 SunlightManager init에서 자동 시작됨
             // 트래킹(햇빛 감지)은 사용자가 시작하거나 자동 감지로 전환
@@ -127,45 +130,59 @@ struct DashboardView: View {
     }
 
     // MARK: - 오늘 밖에 있던 시간 (글자 없이 숫자와 막대로)
+    /// 굵은 숫자 하나와 가는 목표, 그 아래 가는 막대. 카드 없이 하늘 위에 바로 선다.
     private var todayCard: some View {
         let done = displayProgress >= 1.0
         return VStack(spacing: 14) {
-            HStack(alignment: .firstTextBaseline, spacing: 10) {
-                Image(systemName: done ? "checkmark.circle.fill" : "figure.walk")
-                    .font(.system(size: 30, weight: .semibold))
-                    .foregroundStyle(done ? .green : SunPalette.skyTop)
-                    .accessibilityHidden(true)
+            HStack(alignment: .center) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(verbatim: "\(displayMinutes)")
                     .font(.system(size: bigNumberSize * 1.2, weight: .bold, design: .rounded))
                     .monospacedDigit()
                     .contentTransition(.numericText())
+                    .foregroundStyle(DayPalette.ink)
                 (Text(verbatim: "/ ") + Text("\(manager.settings.dailyGoalMinutes)분"))
-                    .font(.system(.title2, design: .rounded).weight(.semibold))
-                    .foregroundStyle(.secondary)
-                Spacer()
-                if let fromWatch = manager.todayRecord.healthMinutes, fromWatch > 0 {
-                    Label { Text(verbatim: "\(fromWatch)") } icon: { Image(systemName: "applewatch") }
-                        .font(.headline)
-                        .foregroundStyle(.secondary)
+                    .font(.system(.title2, design: .rounded).weight(.light))
+                    .foregroundStyle(DayPalette.inkSoft)
+                if done {
+                    Image(systemName: "checkmark.circle.fill")
+                        .font(.title2.weight(.semibold))
+                        .foregroundStyle(DayPalette.done)
+                        .accessibilityHidden(true)
                 }
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel(Text("오늘의 햇빛"))
+            .accessibilityValue(Text("\(displayMinutes) / \(manager.settings.dailyGoalMinutes)분"))
+                Spacer(minLength: 12)
+                // 밖에 있던 시간을 손으로 더하는 길: 숫자 바로 옆의 큰 ＋ 하나
+                Button { showManualEntry = true } label: {
+                    Image(systemName: "plus")
+                        .font(.title2.weight(.semibold))
+                        .foregroundStyle(DayPalette.ink)
+                        .frame(width: 56, height: 56)
+                        .background(Circle().fill(DayPalette.track.opacity(0.55)))
+                        .overlay(Circle().strokeBorder(DayPalette.inkSoft.opacity(0.5), lineWidth: 1))
+                }
+                .accessibilityLabel(Text("야외 시간 직접 추가"))
             }
             GeometryReader { geo in
                 ZStack(alignment: .leading) {
-                    Capsule().fill(SunPalette.skyTop.opacity(0.12))
+                    Capsule().fill(DayPalette.track)
                     Capsule()
-                        .fill(done ? AnyShapeStyle(Color.green) : AnyShapeStyle(SunPalette.sky))
-                        .frame(width: max(20, geo.size.width * displayProgress))
+                        .fill(done ? DayPalette.done : DayPalette.find)
+                        .frame(width: max(8, geo.size.width * displayProgress))
                         .animation(.easeInOut(duration: 0.8), value: displayProgress)
                 }
             }
-            .frame(height: 20)
+            .frame(height: 8)
             .accessibilityHidden(true)
+            if let fromWatch = manager.todayRecord.healthMinutes, fromWatch > 0 {
+                Label { Text(verbatim: "\(fromWatch)") } icon: { Image(systemName: "applewatch") }
+                    .font(.subheadline.weight(.light))
+                    .foregroundStyle(DayPalette.inkSoft)
+            }
         }
-        .padding(20)
-        .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color(.secondarySystemGroupedBackground)))
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel(Text("오늘의 햇빛"))
-        .accessibilityValue(Text("\(displayMinutes) / \(manager.settings.dailyGoalMinutes)분"))
     }
 
     // MARK: - 큰 버튼 하나: 나가기 → 찾는 중 → 받는 중(그만 받기)
@@ -173,17 +190,14 @@ struct DashboardView: View {
         let phase = manager.trackingPhase
         let icon: String
         let title: LocalizedStringKey
-        let colors: [Color]
+        let fill: Color
         switch phase {
         case .confirmed:
-            icon = "stop.fill"; title = "오늘은 그만 받기"
-            colors = [Color(red: 0.25, green: 0.65, blue: 0.3), .green]
+            icon = "stop.fill"; title = "오늘은 그만 받기"; fill = DayPalette.done
         case .detecting:
-            icon = "sun.max.fill"; title = "햇빛 찾는 중"
-            colors = [SunPalette.skyTop, SunPalette.skyBottom]
+            icon = "sun.max.fill"; title = "햇빛 찾는 중"; fill = DayPalette.find
         default:
-            icon = "sun.max.fill"; title = "햇빛 받으러 가기"
-            colors = [.orange, Color(red: 1.0, green: 0.75, blue: 0.1)]
+            icon = "sun.max.fill"; title = "햇빛 받으러 가기"; fill = DayPalette.go
         }
         return Button {
             withAnimation(.spring(duration: 0.3)) {
@@ -203,9 +217,9 @@ struct DashboardView: View {
                     .font(.title2.weight(.bold))
             }
             .frame(maxWidth: .infinity, minHeight: 72)
-            .foregroundStyle(.white)
-            .background(Capsule().fill(LinearGradient(colors: colors, startPoint: .leading, endPoint: .trailing)))
-            .shadow(color: colors[0].opacity(0.3), radius: 10, y: 5)
+            .foregroundStyle(DayPalette.onAction)
+            .background(Capsule().fill(fill))
+            .shadow(color: fill.opacity(0.25), radius: 12, y: 6)
         }
     }
 
@@ -226,44 +240,29 @@ struct DashboardView: View {
                 Text("하늘색으로 지금 하늘 한 장")
                     .font(.footnote.weight(.medium))
             }
-            .foregroundStyle(SunPalette.skyTop)
+            .foregroundStyle(DayPalette.inkSoft)
             .padding(.vertical, 8)
         }
     }
 
     // MARK: - Manual Entry
-    private var manualEntryButton: some View {
-        Button(action: { showManualEntry = true }) {
-            HStack(spacing: 6) {
-                Image(systemName: "plus.circle.fill")
-                    .font(.footnote)
-                    .accessibilityHidden(true)
-                Text("야외 시간 직접 추가")
-                    .font(.footnote.weight(.medium))
-            }
-            .foregroundColor(.secondary)
-            .padding(.vertical, 8)
-        }
-    }
-
     private var manualEntrySheet: some View {
         NavigationStack {
             VStack(spacing: 24) {
-                VStack(spacing: 8) {
-                    Text("\(Int(manualMinutes))분")
-                        .font(.system(size: bigNumberSize, weight: .bold, design: .rounded))
-                        .foregroundColor(.orange)
-                        .accessibilityHidden(true)
-
-                    Slider(value: $manualMinutes, in: 5...120, step: 5)
-                        .tint(.orange)
-                        .accessibilityLabel(Text("수동 입력"))
-                        .accessibilityValue(Text("\(Int(manualMinutes))분"))
-
-                    HStack {
-                        Text("5분").font(.caption2).foregroundColor(.secondary)
-                        Spacer()
-                        Text("120분").font(.caption2).foregroundColor(.secondary)
+                // 24단계 슬라이더 대신 큰 선택지 넷
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
+                    ForEach([15, 30, 45, 60], id: \.self) { minutes in
+                        let selected = Int(manualMinutes) == minutes
+                        Button { manualMinutes = Double(minutes) } label: {
+                            Text("\(minutes)분")
+                                .font(.system(.title2, design: .rounded).weight(.bold))
+                                .frame(maxWidth: .infinity, minHeight: 64)
+                                .foregroundStyle(selected ? DayPalette.onAction : DayPalette.ink)
+                                .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                                    .fill(selected ? DayPalette.go : DayPalette.track.opacity(0.45)))
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityAddTraits(selected ? .isSelected : [])
                     }
                 }
                 .padding(.horizontal)
@@ -274,11 +273,10 @@ struct DashboardView: View {
                 }) {
                     Text("추가하기")
                         .font(.headline)
-                        .foregroundColor(.white)
+                        .foregroundStyle(DayPalette.onAction)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 14)
-                        .background(Color.orange)
-                        .cornerRadius(12)
+                        .background(DayPalette.go, in: RoundedRectangle(cornerRadius: 12))
                 }
                 .padding(.horizontal)
 
@@ -329,24 +327,24 @@ struct NearbyActivityBadge: View {
         HStack(spacing: 10) {
             Image(systemName: "person.2.fill")
                 .font(.subheadline)
-                .foregroundStyle(.orange)
+                .foregroundStyle(DayPalette.go)
                 .accessibilityHidden(true)
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
                     .font(.subheadline.weight(.bold))
-                    .foregroundColor(Color(red: 0.85, green: 0.5, blue: 0.1))
+                    .foregroundStyle(DayPalette.ink)
                 if let dist = distance {
                     Text("바로 옆 \(dist, specifier: "%.1f")m \u{1F31E}")
                         .font(.caption)
-                        .foregroundColor(.secondary)
+                        .foregroundStyle(DayPalette.inkSoft)
                 }
             }
 
             Spacer()
 
             Circle()
-                .fill(Color.orange)
+                .fill(DayPalette.go)
                 .frame(width: 9, height: 9)
                 .modifier(PulseModifier())
                 .accessibilityHidden(true)
@@ -356,14 +354,35 @@ struct NearbyActivityBadge: View {
         .padding(.vertical, 12)
         .background(
             RoundedRectangle(cornerRadius: 20)
-                .fill(Color.yellow.opacity(0.18))
+                .fill(DayPalette.go.opacity(0.10))
                 .overlay(
                     RoundedRectangle(cornerRadius: 20)
-                        .stroke(Color.orange.opacity(0.35), lineWidth: 1.5)
+                        .stroke(DayPalette.go.opacity(0.45), lineWidth: 1.5)
                 )
         )
         .transition(.scale.combined(with: .opacity))
     }
+}
+
+// MARK: - 오늘 화면의 색
+/// 에셋에 라이트 · 다크 · 고대비 값이 따로 있다. 글자와 바탕은 WCAG 4.5:1 이상으로 맞췄다
+/// (단추 글자 5.2 이상, 큰 글자 10 이상). 새 색을 더할 때도 네 경우를 모두 채운다.
+enum DayPalette {
+    static let skyTop = Color("DaySkyTop")
+    static let skyBottom = Color("DaySkyBottom")
+    /// 큰 숫자 · 제목
+    static let ink = Color("DayInk")
+    /// 목표 · 보조 글
+    static let inkSoft = Color("DayInkSoft")
+    /// 해 뒤의 둥근 하늘 (앱 아이콘과 같은 파랑)
+    static let disc = Color("DayDisc")
+    static let track = Color("DayTrack")
+    /// 단추: 나가기 · 찾는 중 · 다 채움(그만 받기)
+    static let go = Color("DayGo")
+    static let find = Color("DayFind")
+    static let done = Color("DayDone")
+    /// 단추 위 글자
+    static let onAction = Color("DayOnAction")
 }
 
 // MARK: - Color Extension

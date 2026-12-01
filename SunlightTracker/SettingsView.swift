@@ -10,32 +10,28 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
-                // Goal Section
+                // Pro 는 언제나 맨 위: 햇빛바라기 Pro · 구독 관리 · 평생으로 바꾸기 · 구매 복원
+                ProSettingsSection()
+
+                // 목표: 23단계 슬라이더 대신 네 가지. 고르는 이유(건강 효과)를 선택지에 바로 붙인다.
                 Section {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text("\(manager.settings.dailyGoalMinutes)분")
-                            .foregroundColor(.orange).font(.headline)
-                            .frame(maxWidth: .infinity, alignment: .trailing)
-                        Slider(
-                            value: Binding(
-                                get: { Double(manager.settings.dailyGoalMinutes) },
-                                set: { manager.settings.dailyGoalMinutes = Int($0) }
-                            ),
-                            in: 10...120, step: 5
-                        )
-                        .tint(.orange)
-                        .accessibilityLabel(Text("일일 목표"))
-                        .accessibilityValue(Text("\(manager.settings.dailyGoalMinutes)분"))
+                    ForEach(GoalChoice.all) { choice in
+                        goalRow(choice)
+                    }
+                    // 예전에 슬라이더로 고른 값이면 그대로 보이게 남긴다
+                    if !GoalChoice.all.contains(where: { $0.minutes == manager.settings.dailyGoalMinutes }) {
                         HStack {
-                            Text("10분").font(.caption2).foregroundColor(.secondary)
+                            Text("\(manager.settings.dailyGoalMinutes)분")
                             Spacer()
-                            Text("120분").font(.caption2).foregroundColor(.secondary)
+                            Image(systemName: "checkmark").foregroundStyle(DayPalette.go)
+                                .accessibilityHidden(true)
                         }
+                        .accessibilityAddTraits(.isSelected)
                     }
                 } header: {
                     Label("일일 목표", systemImage: "sun.max.fill")
                 } footer: {
-                    Text(String(localized: "연구에 따르면 하루 15분 햇빛으로 세로토닌 분비가 시작되고, 30분이면 수면 시간이 23분 빨라지며 코르티솔이 25% 감소합니다. 45분 이상이면 우울증 치료에 최적 효과를 보입니다."))
+                    Text("출처: Huberman Lab, BMC Public Health 2025, PMC, Anderson 2024, University of Southampton 연구")
                 }
                 
                 // 건강 앱: Apple Watch 가 잰 햇빛 시간
@@ -47,7 +43,7 @@ struct SettingsView: View {
                         )) {
                             Label("Apple Watch 햇빛 시간 받기", systemImage: "applewatch")
                         }
-                        .tint(.orange)
+                        .tint(DayPalette.go)
                     } header: {
                         Label("건강 앱", systemImage: "heart.text.square")
                     } footer: {
@@ -55,66 +51,23 @@ struct SettingsView: View {
                     }
                 }
 
-                // 조도 센서 설정
+                // 자동 트래킹 하나만 위에 두고, 조도 기준 · 작동 원리는 한 단계 안으로
                 Section {
                     Toggle(isOn: $manager.settings.autoTrackingEnabled) {
                         Label("자동 트래킹", systemImage: "camera.metering.spot")
                     }
-                    .tint(.orange)
-                    
-                    VStack(alignment: .leading, spacing: 8) {
-                        HStack {
-                            Text("실외 판정 기준")
-                            Spacer()
-                            Text("\(Int(manager.settings.outdoorThresholdLux)) Lux")
-                                .foregroundColor(.cyan).font(.subheadline.bold())
-                        }
-                        Slider(
-                            value: $manager.settings.outdoorThresholdLux,
-                            in: 100...2000, step: 50
-                        )
-                        .tint(.cyan)
-                        .accessibilityLabel(Text("실외 판정 기준"))
-                        .accessibilityValue(Text(verbatim: "\(Int(manager.settings.outdoorThresholdLux)) Lux"))
-                        HStack {
-                            Text("100 (흐림)").font(.caption2).foregroundColor(.secondary)
-                            Spacer()
-                            Text("2000 (맑음)").font(.caption2).foregroundColor(.secondary)
-                        }
+                    NavigationLink {
+                        sensorScreen
+                    } label: {
+                        Label("조도 센서", systemImage: "light.max")
                     }
-                    
-                    VStack(alignment: .leading, spacing: 8) {
-                        HStack {
-                            Text("햇빛 판정 기준")
-                            Spacer()
-                            Text("\(Int(manager.settings.sunlightThresholdLux)) Lux")
-                                .foregroundColor(.orange).font(.subheadline.bold())
-                        }
-                        Slider(
-                            value: $manager.settings.sunlightThresholdLux,
-                            in: 500...5000, step: 100
-                        )
-                        .tint(.orange)
-                        .accessibilityLabel(Text("햇빛 판정 기준"))
-                        .accessibilityValue(Text(verbatim: "\(Int(manager.settings.sunlightThresholdLux)) Lux"))
-                        HStack {
-                            Text("500").font(.caption2).foregroundColor(.secondary)
-                            Spacer()
-                            Text("5000").font(.caption2).foregroundColor(.secondary)
-                        }
-                    }
-                } header: {
-                    Label("조도 센서", systemImage: "light.max")
-                } footer: {
-                    Text("실외 판정 기준 이상의 조도가 감지되면 자동으로 세션이 시작됩니다. 일반적으로 실외는 300~1000 Lux, 직사광선은 10,000 Lux 이상입니다.")
                 }
-                
+
                 // 소셜 기능
                 Section {
                     Toggle(isOn: $manager.settings.nearbyActivityEnabled) {
                         Label("함께 트래킹", systemImage: "person.2.fill")
                     }
-                    .tint(.purple)
                 } header: {
                     Label("소셜", systemImage: "person.2")
                 } footer: {
@@ -126,44 +79,17 @@ struct SettingsView: View {
                     Toggle(isOn: $manager.settings.reminderEnabled) {
                         Label("일일 리마인더", systemImage: "bell.fill")
                     }
-                    .tint(.orange)
-                    
+
                     if manager.settings.reminderEnabled {
                         DatePicker("알림 시간", selection: $manager.settings.reminderTime, displayedComponents: .hourAndMinute)
                     }
-                    
+
                     Toggle(isOn: $manager.settings.notifyGoalAchieved) {
                         Label("목표 달성 알림", systemImage: "checkmark.circle.fill")
                     }
-                    .tint(.orange)
                 } header: {
                     Label("알림", systemImage: "bell")
                 }
-                
-                // Info Section
-                Section {
-                    InfoRow(title: String(localized: "카메라 기반 측정"), detail: String(localized: "후면 카메라의 ISO/노출 데이터로 주변 조도(Lux)를 추정합니다"))
-                    InfoRow(title: String(localized: "배터리 절약"), detail: String(localized: "최저 해상도 카메라를 사용하여 배터리 소모를 최소화합니다"))
-                    InfoRow(title: String(localized: "정확도"), detail: String(localized: "카메라 기반 추정값으로, 전문 조도계와 차이가 있을 수 있습니다"))
-                } header: {
-                    Label("작동 원리", systemImage: "questionmark.circle")
-                }
-                
-                // 건강 효과 참고
-                Section {
-                    InfoRow(title: String(localized: "10분 - 체내 시계 동기화"), detail: String(localized: "자연광이 체내 시계를 조절하고 비타민D 생성이 시작됩니다"))
-                    InfoRow(title: String(localized: "15분 - 세로토닌 활성화"), detail: String(localized: "뇌에서 세로토닌 분비가 증가하여 기분이 개선됩니다"))
-                    InfoRow(title: String(localized: "30분 - 수면 & 스트레스"), detail: String(localized: "수면 시간 23분 단축, 코르티솔 25% 감소 효과"))
-                    InfoRow(title: String(localized: "45분 - 우울증 최적 치료"), detail: String(localized: "우울증 증상 개선에 가장 효과적인 노출 시간입니다"))
-                    InfoRow(title: String(localized: "60분 - 수면 대폭 개선"), detail: String(localized: "불면증 환자 수면시간 51분 증가, 혈압 11% 감소"))
-                } header: {
-                    Label("햇빛의 건강 효과", systemImage: "heart.text.square")
-                } footer: {
-                    Text("출처: Huberman Lab, BMC Public Health 2025, PMC, Anderson 2024, University of Southampton 연구")
-                }
-
-                // 햇빛바라기 Pro · 구독 관리 · 평생으로 바꾸기 · 구매 복원
-                ProSettingsSection()
 
                 // 지원
                 Section {
@@ -196,6 +122,7 @@ struct SettingsView: View {
                     Text("최근 90일 기록을 날짜마다 한 줄씩 표로 내보내요. 숫자 앱이나 엑셀에서 열 수 있어요.")
                 }
             }
+            .tint(DayPalette.go)
             .navigationTitle("설정")
             .onChange(of: manager.settings.dailyGoalMinutes) { _, _ in manager.saveSettings() }
             .onChange(of: manager.settings.outdoorThresholdLux) { _, _ in manager.saveSettings() }
@@ -222,6 +149,94 @@ struct SettingsView: View {
                 Text("모든 일조량 기록이 삭제됩니다. 이 작업은 되돌릴 수 없습니다.")
             }
         }
+    }
+
+    // MARK: - 목표 한 줄
+    private func goalRow(_ choice: GoalChoice) -> some View {
+        let selected = manager.settings.dailyGoalMinutes == choice.minutes
+        return Button {
+            manager.settings.dailyGoalMinutes = choice.minutes
+        } label: {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(choice.title).foregroundStyle(.primary)
+                    Text(choice.detail).font(.footnote).foregroundStyle(.secondary)
+                }
+                Spacer()
+                if selected {
+                    Image(systemName: "checkmark")
+                        .font(.body.weight(.semibold))
+                        .foregroundStyle(DayPalette.go)
+                        .accessibilityHidden(true)
+                }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+
+    // MARK: - 조도 센서 (한 단계 안)
+    private var sensorScreen: some View {
+        Form {
+            Section {
+                    VStack(alignment: .leading, spacing: 8) {
+                        HStack {
+                            Text("실외 판정 기준")
+                            Spacer()
+                            Text("\(Int(manager.settings.outdoorThresholdLux)) Lux")
+                                .foregroundStyle(DayPalette.find).font(.subheadline.bold())
+                        }
+                        Slider(
+                            value: $manager.settings.outdoorThresholdLux,
+                            in: 100...2000, step: 50
+                        )
+                        .tint(DayPalette.find)
+                        .accessibilityLabel(Text("실외 판정 기준"))
+                        .accessibilityValue(Text(verbatim: "\(Int(manager.settings.outdoorThresholdLux)) Lux"))
+                        HStack {
+                            Text("100 (흐림)").font(.caption2).foregroundColor(.secondary)
+                            Spacer()
+                            Text("2000 (맑음)").font(.caption2).foregroundColor(.secondary)
+                        }
+                    }
+                    
+                    VStack(alignment: .leading, spacing: 8) {
+                        HStack {
+                            Text("햇빛 판정 기준")
+                            Spacer()
+                            Text("\(Int(manager.settings.sunlightThresholdLux)) Lux")
+                                .foregroundStyle(DayPalette.go).font(.subheadline.bold())
+                        }
+                        Slider(
+                            value: $manager.settings.sunlightThresholdLux,
+                            in: 500...5000, step: 100
+                        )
+                        .tint(DayPalette.go)
+                        .accessibilityLabel(Text("햇빛 판정 기준"))
+                        .accessibilityValue(Text(verbatim: "\(Int(manager.settings.sunlightThresholdLux)) Lux"))
+                        HStack {
+                            Text("500").font(.caption2).foregroundColor(.secondary)
+                            Spacer()
+                            Text("5000").font(.caption2).foregroundColor(.secondary)
+                        }
+                    }
+                } header: {
+                    Label("조도 센서", systemImage: "light.max")
+                } footer: {
+                    Text("실외 판정 기준 이상의 조도가 감지되면 자동으로 세션이 시작됩니다. 일반적으로 실외는 300~1000 Lux, 직사광선은 10,000 Lux 이상입니다.")
+                }
+                
+                Section {
+                    InfoRow(title: String(localized: "카메라 기반 측정"), detail: String(localized: "후면 카메라의 ISO/노출 데이터로 주변 조도(Lux)를 추정합니다"))
+                    InfoRow(title: String(localized: "배터리 절약"), detail: String(localized: "최저 해상도 카메라를 사용하여 배터리 소모를 최소화합니다"))
+                    InfoRow(title: String(localized: "정확도"), detail: String(localized: "카메라 기반 추정값으로, 전문 조도계와 차이가 있을 수 있습니다"))
+                } header: {
+                    Label("작동 원리", systemImage: "questionmark.circle")
+                }
+        }
+        .navigationTitle("조도 센서")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
@@ -287,4 +302,19 @@ struct SunlightCSV: Transferable {
         guard field.contains(where: { $0 == "," || $0 == "\"" || $0.isNewline }) else { return field }
         return "\"" + field.replacingOccurrences(of: "\"", with: "\"\"") + "\""
     }
+}
+
+/// 하루 목표의 네 가지. 문구는 '햇빛의 건강 효과' 에 쓰던 번역을 그대로 쓴다.
+struct GoalChoice: Identifiable {
+    let minutes: Int
+    let title: String
+    let detail: String
+    var id: Int { minutes }
+
+    static let all: [GoalChoice] = [
+        GoalChoice(minutes: 15, title: String(localized: "15분 - 세로토닌 활성화"), detail: String(localized: "뇌에서 세로토닌 분비가 증가하여 기분이 개선됩니다")),
+        GoalChoice(minutes: 30, title: String(localized: "30분 - 수면 & 스트레스"), detail: String(localized: "수면 시간 23분 단축, 코르티솔 25% 감소 효과")),
+        GoalChoice(minutes: 45, title: String(localized: "45분 - 우울증 최적 치료"), detail: String(localized: "우울증 증상 개선에 가장 효과적인 노출 시간입니다")),
+        GoalChoice(minutes: 60, title: String(localized: "60분 - 수면 대폭 개선"), detail: String(localized: "불면증 환자 수면시간 51분 증가, 혈압 11% 감소")),
+    ]
 }

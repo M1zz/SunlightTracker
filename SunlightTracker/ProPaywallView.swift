@@ -430,7 +430,7 @@ struct ProSettingsSection: View {
                             .font(.body.weight(.semibold))
                         Text("홈 화면 위젯 · 잠금화면 실시간 현황 · 월간 통계")
                             .font(.body)
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(DayPalette.inkSoft)  // 단추 안의 .secondary 는 옅은 주황이 되어 대비가 모자란다
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
