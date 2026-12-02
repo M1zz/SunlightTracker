@@ -16,6 +16,9 @@ struct DashboardView: View {
         return false
         #endif
     }
+    /// 첫 실행 안내에서 [나중에] 를 고르면 이번 실행에서는 저절로 재기 시작하지 않는다(카메라도 묻지 않는다).
+    /// 큰 단추를 누르거나 다음에 열 때부터는 평소대로.
+    @MainActor static var holdAutoStart = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     /// 큰 숫자도 글자 크기 설정을 따라 커지게
     @ScaledMetric(relativeTo: .largeTitle) private var bigNumberSize: CGFloat = 48
@@ -86,7 +89,7 @@ struct DashboardView: View {
         .onAppear {
             // 센서는 SunlightManager init에서 자동 시작됨
             // 트래킹(햇빛 감지)은 사용자가 시작하거나 자동 감지로 전환
-            if !hasAutoStarted && manager.trackingPhase == .idle && !Self.screenshotIdle {
+            if !hasAutoStarted && manager.trackingPhase == .idle && !Self.screenshotIdle && !Self.holdAutoStart {
                 manager.startTracking()
                 hasAutoStarted = true
             }

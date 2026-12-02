@@ -39,6 +39,7 @@
 		9C1EB1052F398A1500CB151B /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1EB1042F398A1500CB151B /* CalendarView.swift */; };
 		AA000001 /* SunlightTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000010 /* SunlightTrackerApp.swift */; };
 		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011 /* ContentView.swift */; };
+		0B0A0D0E0000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A0D0E0000000000000002 /* OnboardingView.swift */; };
 		AA000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000012 /* Assets.xcassets */; };
 		AA000004 /* SunlightManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000013 /* SunlightManager.swift */; };
 		AA000005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000014 /* Models.swift */; };
@@ -153,6 +154,7 @@
 		A37CEFD204B753F0E1119391 /* SunlightWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SunlightWatchWidget.entitlements; sourceTree = "<group>"; };
 		AA000010 /* SunlightTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunlightTrackerApp.swift; sourceTree = "<group>"; };
 		AA000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0B0A0D0E0000000000000002 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		AA000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AA000013 /* SunlightManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunlightManager.swift; sourceTree = "<group>"; };
 		AA000014 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
@@ -300,6 +302,7 @@
 				AA00001E /* RecordsView.swift */,
 				AA0000F1 /* FriendsView.swift */,
 				AA000011 /* ContentView.swift */,
+				0B0A0D0E0000000000000002 /* OnboardingView.swift */,
 				AA000014 /* Models.swift */,
 				AA000013 /* SunlightManager.swift */,
 				AA00001A /* NotificationManager.swift */,
@@ -600,6 +603,7 @@
 				5A11A7600000000000000014 /* AppLocale.swift in Sources */,
 				AA000001 /* SunlightTrackerApp.swift in Sources */,
 				AA000002 /* ContentView.swift in Sources */,
+				0B0A0D0E0000000000000001 /* OnboardingView.swift in Sources */,
 				AA000004 /* SunlightManager.swift in Sources */,
 				AA000005 /* Models.swift in Sources */,
 				AA000006 /* DashboardView.swift in Sources */,
