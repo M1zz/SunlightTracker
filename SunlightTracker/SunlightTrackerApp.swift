@@ -28,7 +28,7 @@ struct SunlightTrackerApp: App {
                     }
                     // 안내를 보는 사이 기록이 들어오면(되살리기 등) 이미 쓰던 사람이다 — 바로 닫는다.
                     .onReceive(SunlightManager.shared.$weeklyRecords) { records in
-                        if !records.isEmpty { hasSeenOnboarding = true }
+                        if !records.isEmpty, !Onboarding.isForced { hasSeenOnboarding = true }
                     }
                 }
             }

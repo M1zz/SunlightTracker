@@ -23,9 +23,19 @@ enum Onboarding {
             .contains { UserDefaults.standard.object(forKey: $0) != nil }
     }
 
+    /// `-ForceOnboarding` 으로 켜면 쓰던 사람이어도 안내를 띄운다. 출시 빌드에서는 늘 거짓.
+    static var isForced: Bool {
+        #if DEBUG
+        ProcessInfo.processInfo.arguments.contains("-ForceOnboarding")
+        #else
+        false
+        #endif
+    }
+
     /// 이미 쓰던 사람(기록 · 설정이 있거나 카메라 · 건강 앱을 이미 물었다)은 본 것으로 둔다.
     static func markSeenIfExistingUser() {
         let defaults = UserDefaults.standard
+        if isForced { defaults.set(false, forKey: seenKey); return }
         guard !defaults.bool(forKey: seenKey) else { return }
         let existing = defaults.object(forKey: "sunlight_records_v2") != nil
             || defaults.object(forKey: "app_settings_v2") != nil
