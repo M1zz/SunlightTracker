@@ -347,157 +347,157 @@
         }
       }
     },
-    "아이폰에서 햇빛바라기를 열어 주세요" : {
+    "아이폰에서 광합성을 열어 주세요" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "افتح دوّار الشمس على iPhone"
+            "value" : "افتح التمثيل الضوئي على iPhone"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otevři Sunny Sunflower v iPhonu"
+            "value" : "Otevři Fotosyntéza v iPhonu"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åbn Sunny Sunflower på din iPhone"
+            "value" : "Åbn Fotosyntese på din iPhone"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öffne Sunny Sunflower auf deinem iPhone"
+            "value" : "Öffne Photosynthese auf deinem iPhone"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Άνοιξε το Ηλιοτρόπιο στο iPhone"
+            "value" : "Άνοιξε την εφαρμογή Φωτοσύνθεση στο iPhone"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Sunny Sunflower on your iPhone"
+            "value" : "Open Photosynthesis on your iPhone"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Sunny Sunflower on your iPhone"
+            "value" : "Open Photosynthesis on your iPhone"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre Sunny Sunflower en tu iPhone"
+            "value" : "Abre Fotosíntesis en tu iPhone"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaa Sunny Sunflower iPhonessa"
+            "value" : "Avaa Fotosynteesi iPhonessa"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvre Sunny Sunflower sur ton iPhone"
+            "value" : "Ouvre Photosynthèse sur ton iPhone"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buka Sunny Sunflower di iPhone"
+            "value" : "Buka Fotosintesis di iPhone"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apri Sunny Sunflower sull’iPhone"
+            "value" : "Apri Fotosintesi sull’iPhone"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhoneでひなたひまわりを開いてください"
+            "value" : "iPhoneで光合成を開いてください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "아이폰에서 햇빛바라기를 열어 주세요"
+            "value" : "아이폰에서 광합성을 열어 주세요"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åpne Sunny Sunflower på iPhone"
+            "value" : "Åpne Fotosyntese på iPhone"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Sunny Sunflower op je iPhone"
+            "value" : "Open Fotosynthese op je iPhone"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otwórz Sunny Sunflower na iPhonie"
+            "value" : "Otwórz Fotosynteza na iPhonie"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abra o Sunny Sunflower no iPhone"
+            "value" : "Abra o app Fotossíntese no iPhone"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Откройте Подсолнушек на iPhone"
+            "value" : "Откройте Фотосинтез на iPhone"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öppna Sunny Sunflower på din iPhone"
+            "value" : "Öppna Fotosyntes på din iPhone"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดทานตะวันชอบแดดบน iPhone"
+            "value" : "เปิดสังเคราะห์แสงบน iPhone"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhone’unda Sunny Sunflower’ı aç"
+            "value" : "iPhone’unda Fotosentez’i aç"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mở Sunny Sunflower trên iPhone"
+            "value" : "Mở Quang hợp trên iPhone"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请在 iPhone 上打开向阳小葵"
+            "value" : "请在 iPhone 上打开光合作用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請在 iPhone 上打開向陽小葵"
+            "value" : "請在 iPhone 上打開光合作用"
           }
         }
       }

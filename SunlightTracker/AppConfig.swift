@@ -6,7 +6,7 @@ struct AppConfig {
     static var appName: String {
         Bundle.main.localizedInfoDictionary?["CFBundleDisplayName"] as? String
             ?? Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String
-            ?? "햇빛바라기"
+            ?? "광합성"
     }
 
     // MARK: - 햇빛 노출 권장사항

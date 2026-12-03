@@ -2,7 +2,7 @@ import Foundation
 import LeeoKit
 
 enum SunlightTrackerSpec: LeeoAppSpec {
-    static let appName = "햇빛바라기"
+    static let appName = "광합성"
     static let developerEmail = "leeo@kakao.com"
     /// 친구에게 소개하기·리뷰 남기기 링크에 쓴다.
     static let appStoreID: String? = "6758931631"

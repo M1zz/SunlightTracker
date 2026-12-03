@@ -664,7 +664,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Sunny Sunflower reads the time in daylight measured by your Apple Watch and adds it to today’s sunlight. Health data never leaves your device.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Sunny Sunflower never writes anything to Health. It only reads your time in daylight.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -697,7 +697,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SunlightWatchWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -728,7 +728,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Sunny Sunflower reads the time in daylight measured by your Apple Watch and adds it to today’s sunlight. Health data never leaves your device.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Sunny Sunflower never writes anything to Health. It only reads your time in daylight.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -763,7 +763,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = widget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -795,7 +795,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = widget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -948,7 +948,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SunlightTracker/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Sunny Sunflower reads the brightness around you through the camera to detect and log your real sun exposure automatically. No photos are taken or saved.";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Sunny Sunflower reads the time in daylight measured by your Apple Watch and adds it to today’s sunlight. Health data never leaves your device.";
@@ -986,7 +986,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SunlightTracker/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Sunny Sunflower reads the brightness around you through the camera to detect and log your real sun exposure automatically. No photos are taken or saved.";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Sunny Sunflower reads the time in daylight measured by your Apple Watch and adds it to today’s sunlight. Health data never leaves your device.";
@@ -1021,7 +1021,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SunlightWatchWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sunny Sunflower";
+				INFOPLIST_KEY_CFBundleDisplayName = Photosynthesis;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

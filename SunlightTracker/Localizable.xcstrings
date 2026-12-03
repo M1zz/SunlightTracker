@@ -47270,782 +47270,782 @@
         }
       }
     },
-    "햇빛바라기 Pro" : {
+    "광합성 Pro" : {
       "comment" : "Pro paywall / settings (SunflowerPro)",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دوّار الشمس Pro"
+            "value" : "التمثيل الضوئي Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosyntéza Pro"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosyntese Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Photosynthese Pro"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ηλιοτρόπιο Pro"
+            "value" : "Φωτοσύνθεση Pro"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Photosynthesis Pro"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Photosynthesis Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosíntesis Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosynteesi Pro"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Photosynthèse Pro"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosintesis Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosintesi Pro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひなたひまわり Pro"
+            "value" : "光合成 Pro"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛바라기 Pro"
+            "value" : "광합성 Pro"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosyntese Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosynthese Pro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosynteza Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotossíntese Pro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подсолнушек Pro"
+            "value" : "Фотосинтез Pro"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosyntes Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ทานตะวันชอบแดด Pro"
+            "value" : "สังเคราะห์แสง Pro"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Fotosentez Pro"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro"
+            "value" : "Quang hợp Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "向阳小葵 Pro"
+            "value" : "光合作用 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "向陽小葵 Pro"
+            "value" : "光合作用 Pro"
           }
         }
       }
     },
-    "햇빛바라기 Pro 구독 중" : {
+    "광합성 Pro 구독 중" : {
       "comment" : "Pro paywall / settings (SunflowerPro)",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مشترك في دوّار الشمس Pro"
+            "value" : "مشترك في التمثيل الضوئي Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Předplatné Sunny Sunflower Pro je aktivní"
+            "value" : "Předplatné Fotosyntéza Pro je aktivní"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnerer på Sunny Sunflower Pro"
+            "value" : "Abonnerer på Fotosyntese Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro abonniert"
+            "value" : "Photosynthese Pro abonniert"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Συνδρομή στο Ηλιοτρόπιο Pro"
+            "value" : "Συνδρομή στο Φωτοσύνθεση Pro"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscribed to Sunny Sunflower Pro"
+            "value" : "Subscribed to Photosynthesis Pro"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscribed to Sunny Sunflower Pro"
+            "value" : "Subscribed to Photosynthesis Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suscrito a Sunny Sunflower Pro"
+            "value" : "Suscrito a Fotosíntesis Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro tilattu"
+            "value" : "Fotosynteesi Pro tilattu"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonné à Sunny Sunflower Pro"
+            "value" : "Abonné à Photosynthèse Pro"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berlangganan Sunny Sunflower Pro"
+            "value" : "Berlangganan Fotosintesis Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abbonato a Sunny Sunflower Pro"
+            "value" : "Abbonato a Fotosintesi Pro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひなたひまわり Proを購読中"
+            "value" : "光合成 Proを購読中"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛바라기 Pro 구독 중"
+            "value" : "광합성 Pro 구독 중"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnerer på Sunny Sunflower Pro"
+            "value" : "Abonnerer på Fotosyntese Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnee van Sunny Sunflower Pro"
+            "value" : "Abonnee van Fotosynthese Pro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subskrybujesz Sunny Sunflower Pro"
+            "value" : "Subskrybujesz Fotosynteza Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Assinante do Sunny Sunflower Pro"
+            "value" : "Assinante do Fotossíntese Pro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка Подсолнушек Pro активна"
+            "value" : "Подписка Фотосинтез Pro активна"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prenumererar på Sunny Sunflower Pro"
+            "value" : "Prenumererar på Fotosyntes Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สมัคร ทานตะวันชอบแดด Pro อยู่"
+            "value" : "สมัคร สังเคราะห์แสง Pro อยู่"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro abonesisiniz"
+            "value" : "Fotosentez Pro abonesisiniz"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang đăng ký Sunny Sunflower Pro"
+            "value" : "Đang đăng ký Quang hợp Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已订阅向阳小葵 Pro"
+            "value" : "已订阅光合作用 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已訂閱向陽小葵 Pro"
+            "value" : "已訂閱光合作用 Pro"
           }
         }
       }
     },
-    "햇빛바라기 Pro 사용 중" : {
+    "광합성 Pro 사용 중" : {
       "comment" : "Pro paywall / settings (SunflowerPro)",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تستخدم دوّار الشمس Pro"
+            "value" : "تستخدم التمثيل الضوئي Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Používáte Sunny Sunflower Pro"
+            "value" : "Používáte Fotosyntéza Pro"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bruger Sunny Sunflower Pro"
+            "value" : "Bruger Fotosyntese Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro aktiv"
+            "value" : "Photosynthese Pro aktiv"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείτε το Ηλιοτρόπιο Pro"
+            "value" : "Χρησιμοποιείτε το Φωτοσύνθεση Pro"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Using Sunny Sunflower Pro"
+            "value" : "Using Photosynthesis Pro"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Using Sunny Sunflower Pro"
+            "value" : "Using Photosynthesis Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Usando Sunny Sunflower Pro"
+            "value" : "Usando Fotosíntesis Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro käytössä"
+            "value" : "Fotosynteesi Pro käytössä"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro activé"
+            "value" : "Photosynthèse Pro activé"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memakai Sunny Sunflower Pro"
+            "value" : "Memakai Fotosintesis Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro attivo"
+            "value" : "Fotosintesi Pro attivo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひなたひまわり Proを利用中"
+            "value" : "光合成 Proを利用中"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛바라기 Pro 사용 중"
+            "value" : "광합성 Pro 사용 중"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bruker Sunny Sunflower Pro"
+            "value" : "Bruker Fotosyntese Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro actief"
+            "value" : "Fotosynthese Pro actief"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Korzystasz z Sunny Sunflower Pro"
+            "value" : "Korzystasz z Fotosynteza Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro ativo"
+            "value" : "Fotossíntese Pro ativo"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У вас Подсолнушек Pro"
+            "value" : "У вас Фотосинтез Pro"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Använder Sunny Sunflower Pro"
+            "value" : "Använder Fotosyntes Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "กำลังใช้ ทานตะวันชอบแดด Pro"
+            "value" : "กำลังใช้ สังเคราะห์แสง Pro"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro kullanılıyor"
+            "value" : "Fotosentez Pro kullanılıyor"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang dùng Sunny Sunflower Pro"
+            "value" : "Đang dùng Quang hợp Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在使用向阳小葵 Pro"
+            "value" : "正在使用光合作用 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在使用向陽小葵 Pro"
+            "value" : "正在使用光合作用 Pro"
           }
         }
       }
     },
-    "햇빛바라기 Pro 평생 사용 중" : {
+    "광합성 Pro 평생 사용 중" : {
       "comment" : "Pro paywall / settings (SunflowerPro)",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دوّار الشمس Pro · مدى الحياة"
+            "value" : "التمثيل الضوئي Pro · مدى الحياة"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro navždy"
+            "value" : "Fotosyntéza Pro navždy"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro for altid"
+            "value" : "Fotosyntese Pro for altid"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro für immer"
+            "value" : "Photosynthese Pro für immer"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ηλιοτρόπιο Pro για πάντα"
+            "value" : "Φωτοσύνθεση Pro για πάντα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro · Lifetime"
+            "value" : "Photosynthesis Pro · Lifetime"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro · Lifetime"
+            "value" : "Photosynthesis Pro · Lifetime"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro para siempre"
+            "value" : "Fotosíntesis Pro para siempre"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro ikuisesti"
+            "value" : "Fotosynteesi Pro ikuisesti"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro pour toujours"
+            "value" : "Photosynthèse Pro pour toujours"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro selamanya"
+            "value" : "Fotosintesis Pro selamanya"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro per sempre"
+            "value" : "Fotosintesi Pro per sempre"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひなたひまわり Pro 買い切りを利用中"
+            "value" : "光合成 Pro 買い切りを利用中"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛바라기 Pro 평생 사용 중"
+            "value" : "광합성 Pro 평생 사용 중"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro for alltid"
+            "value" : "Fotosyntese Pro for alltid"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro voor altijd"
+            "value" : "Fotosynthese Pro voor altijd"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro na zawsze"
+            "value" : "Fotosynteza Pro na zawsze"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro para sempre"
+            "value" : "Fotossíntese Pro para sempre"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подсолнушек Pro навсегда"
+            "value" : "Фотосинтез Pro навсегда"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro för alltid"
+            "value" : "Fotosyntes Pro för alltid"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใช้ ทานตะวันชอบแดด Pro แบบตลอดไป"
+            "value" : "ใช้ สังเคราะห์แสง Pro แบบตลอดไป"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro ömür boyu"
+            "value" : "Fotosentez Pro ömür boyu"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang dùng Sunny Sunflower Pro trọn đời"
+            "value" : "Đang dùng Quang hợp Pro trọn đời"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在使用向阳小葵 Pro 终身版"
+            "value" : "正在使用光合作用 Pro 终身版"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在使用向陽小葵 Pro 終身版"
+            "value" : "正在使用光合作用 Pro 終身版"
           }
         }
       }
     },
-    "햇빛바라기 Pro를 쓰고 있어요. 고마워요." : {
+    "광합성 Pro를 쓰고 있어요. 고마워요." : {
       "comment" : "Pro paywall / settings (SunflowerPro)",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أنت تستخدم دوّار الشمس Pro. شكرًا لك!"
+            "value" : "أنت تستخدم التمثيل الضوئي Pro. شكرًا لك!"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Používáte Sunny Sunflower Pro. Děkujeme!"
+            "value" : "Používáte Fotosyntéza Pro. Děkujeme!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du bruger Sunny Sunflower Pro. Tak!"
+            "value" : "Du bruger Fotosyntese Pro. Tak!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du nutzt Sunny Sunflower Pro. Danke!"
+            "value" : "Du nutzt Photosynthese Pro. Danke!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείτε το Ηλιοτρόπιο Pro. Ευχαριστούμε!"
+            "value" : "Χρησιμοποιείτε το Φωτοσύνθεση Pro. Ευχαριστούμε!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You're using Sunny Sunflower Pro. Thank you!"
+            "value" : "You're using Photosynthesis Pro. Thank you!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You're using Sunny Sunflower Pro. Thank you!"
+            "value" : "You're using Photosynthesis Pro. Thank you!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estás usando Sunny Sunflower Pro. ¡Gracias!"
+            "value" : "Estás usando Fotosíntesis Pro. ¡Gracias!"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro on käytössäsi. Kiitos!"
+            "value" : "Fotosynteesi Pro on käytössäsi. Kiitos!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vous utilisez Sunny Sunflower Pro. Merci !"
+            "value" : "Vous utilisez Photosynthèse Pro. Merci !"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kamu sedang memakai Sunny Sunflower Pro. Terima kasih!"
+            "value" : "Kamu sedang memakai Fotosintesis Pro. Terima kasih!"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stai usando Sunny Sunflower Pro. Grazie!"
+            "value" : "Stai usando Fotosintesi Pro. Grazie!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひなたひまわり Proをご利用中です。ありがとうございます！"
+            "value" : "光合成 Proをご利用中です。ありがとうございます！"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛바라기 Pro를 쓰고 있어요. 고마워요."
+            "value" : "광합성 Pro를 쓰고 있어요. 고마워요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du bruker Sunny Sunflower Pro. Takk!"
+            "value" : "Du bruker Fotosyntese Pro. Takk!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je gebruikt Sunny Sunflower Pro. Bedankt!"
+            "value" : "Je gebruikt Fotosynthese Pro. Bedankt!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Korzystasz z Sunny Sunflower Pro. Dziękujemy!"
+            "value" : "Korzystasz z Fotosynteza Pro. Dziękujemy!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Você está usando o Sunny Sunflower Pro. Obrigado!"
+            "value" : "Você está usando o Fotossíntese Pro. Obrigado!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У вас Подсолнушек Pro. Спасибо!"
+            "value" : "У вас Фотосинтез Pro. Спасибо!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du använder Sunny Sunflower Pro. Tack!"
+            "value" : "Du använder Fotosyntes Pro. Tack!"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คุณกำลังใช้ ทานตะวันชอบแดด Pro ขอบคุณมากนะ"
+            "value" : "คุณกำลังใช้ สังเคราะห์แสง Pro ขอบคุณมากนะ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower Pro kullanıyorsunuz. Teşekkürler!"
+            "value" : "Fotosentez Pro kullanıyorsunuz. Teşekkürler!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bạn đang dùng Sunny Sunflower Pro. Cảm ơn bạn!"
+            "value" : "Bạn đang dùng Quang hợp Pro. Cảm ơn bạn!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你正在使用向阳小葵 Pro，谢谢支持！"
+            "value" : "你正在使用光合作用 Pro，谢谢支持！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你正在使用向陽小葵 Pro，謝謝支持！"
+            "value" : "你正在使用光合作用 Pro，謝謝支持！"
           }
         }
       }

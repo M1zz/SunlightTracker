@@ -42,7 +42,7 @@ struct ProPaywallView: View {
                     header
                     comparison
                     if pro.hasPro {
-                        Label("햇빛바라기 Pro를 쓰고 있어요. 고마워요.", systemImage: "checkmark.seal.fill")
+                        Label("광합성 Pro를 쓰고 있어요. 고마워요.", systemImage: "checkmark.seal.fill")
                             .font(.body.weight(.semibold))
                             .foregroundStyle(.orange)
                     } else {
@@ -61,7 +61,7 @@ struct ProPaywallView: View {
                 .frame(maxWidth: .infinity)
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("햇빛바라기 Pro")
+            .navigationTitle("광합성 Pro")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -426,7 +426,7 @@ struct ProSettingsSection: View {
             if !pro.hasPro {
                 Button { pro.present(.settings) } label: {
                     VStack(alignment: .leading, spacing: 4) {
-                        Label("햇빛바라기 Pro", systemImage: "sparkles")
+                        Label("광합성 Pro", systemImage: "sparkles")
                             .font(.body.weight(.semibold))
                         Text("홈 화면 위젯 · 잠금화면 실시간 현황 · 월간 통계")
                             .font(.body)
@@ -435,9 +435,9 @@ struct ProSettingsSection: View {
                     }
                 }
             } else if pro.ownsLifetime {
-                Label("햇빛바라기 Pro 평생 사용 중", systemImage: "checkmark.seal.fill")
+                Label("광합성 Pro 평생 사용 중", systemImage: "checkmark.seal.fill")
             } else if pro.subscription != nil {
-                Label("햇빛바라기 Pro 구독 중", systemImage: "checkmark.seal.fill")
+                Label("광합성 Pro 구독 중", systemImage: "checkmark.seal.fill")
                 Button { showManage = true } label: {
                     Label("구독 관리", systemImage: "creditcard")
                 }
@@ -446,8 +446,10 @@ struct ProSettingsSection: View {
                 }
             } else {
                 // 페이월 전에 설치한 사람 · 가족 공유로 받은 사람.
-                Label("햇빛바라기 Pro 사용 중", systemImage: "checkmark.seal.fill")
+                Label("광합성 Pro 사용 중", systemImage: "checkmark.seal.fill")
             }
+            // 응원하기 — 요금제 바로 아래. 판매 중인 팁이 있어야 선다.
+            LeeoTipJarLink<SunlightTrackerSpec>(tipJar: SunlightTrackerSpec.tipJar)
             Button {
                 Task {
                     await pro.restore()

@@ -7,151 +7,151 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دوّار الشمس"
+            "value" : "التمثيل الضوئي"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosyntéza"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosyntese"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Photosynthese"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ηλιοτρόπιο"
+            "value" : "Φωτοσύνθεση"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Photosynthesis"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Photosynthesis"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosíntesis"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosynteesi"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Photosynthèse"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosintesis"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosintesi"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひなたひまわり"
+            "value" : "光合成"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛바라기"
+            "value" : "광합성"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosyntese"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosynthese"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosynteza"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotossíntese"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подсолнушек"
+            "value" : "Фотосинтез"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosyntes"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ทานตะวันชอบแดด"
+            "value" : "สังเคราะห์แสง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Fotosentez"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunny Sunflower"
+            "value" : "Quang hợp"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "向阳小葵"
+            "value" : "光合作用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "向陽小葵"
+            "value" : "光合作用"
           }
         }
       }

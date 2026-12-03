@@ -16,7 +16,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 이름
 
-햇빛바라기: 일광욕 기록
+광합성: 햇볕 쬔 시간 기록
 
 ### 부제
 
@@ -24,7 +24,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 키워드
 
-세로토닌,세라토닌,광합성,계절성우울,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯,걷기
+세로토닌,세라토닌,일광욕,해바라기,계절성우울,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯
 
 ### 프로모션 텍스트
 
@@ -82,7 +82,7 @@ https://m1zz.github.io/SunlightTracker/en/
 
 ### 이름
 
-Sunny Sunflower: Sunbathing
+Photosynthesis: Get Your Sun
 
 ### 부제
 
@@ -148,7 +148,7 @@ https://m1zz.github.io/SunlightTracker/en/
 
 ### 이름
 
-Sunny Sunflower: Sunbathing
+Photosynthesis: Get Your Sun
 
 ### 부제
 
@@ -214,7 +214,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hans/
 
 ### 이름
 
-向阳小葵：晒太阳记录
+光合作用：晒太阳记录
 
 ### 부제
 
@@ -280,7 +280,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hant/
 
 ### 이름
 
-向陽小葵：曬太陽記錄
+光合作用：曬太陽記錄
 
 ### 부제
 
@@ -346,7 +346,7 @@ https://m1zz.github.io/SunlightTracker/ja/
 
 ### 이름
 
-ひなたひまわり:日光浴記録
+光合成:日なたぼっこ記録
 
 ### 부제
 
@@ -412,7 +412,7 @@ https://m1zz.github.io/SunlightTracker/ru/
 
 ### 이름
 
-Подсолнушек: солнечные ванны
+Фотосинтез: побудь на солнце
 
 ### 부제
 
@@ -478,7 +478,7 @@ https://m1zz.github.io/SunlightTracker/es/
 
 ### 이름
 
-Sunny Sunflower: Baños de sol
+Fotosíntesis: Toma el sol
 
 ### 부제
 
@@ -544,7 +544,7 @@ https://m1zz.github.io/SunlightTracker/de/
 
 ### 이름
 
-Sunny Sunflower: Sonnenbaden
+Photosynthese: Sonne tanken
 
 ### 부제
 
@@ -610,7 +610,7 @@ https://m1zz.github.io/SunlightTracker/fr/
 
 ### 이름
 
-Sunny Sunflower: Bronzette
+Photosynthèse: Bain de soleil
 
 ### 부제
 
@@ -676,7 +676,7 @@ https://m1zz.github.io/SunlightTracker/it/
 
 ### 이름
 
-Sunny Sunflower: Tintarella
+Fotosintesi: Prendi il sole
 
 ### 부제
 
@@ -742,7 +742,7 @@ https://m1zz.github.io/SunlightTracker/pt-BR/
 
 ### 이름
 
-Sunny Sunflower: Banho de sol
+Fotossíntese: Tome sol
 
 ### 부제
 
@@ -808,7 +808,7 @@ https://m1zz.github.io/SunlightTracker/th/
 
 ### 이름
 
-ทานตะวันชอบแดด: อาบแดด
+สังเคราะห์แสง: รับแดดทุกวัน
 
 ### 부제
 
@@ -874,7 +874,7 @@ https://m1zz.github.io/SunlightTracker/vi/
 
 ### 이름
 
-Sunny Sunflower: Tắm nắng
+Quang hợp: Tắm nắng
 
 ### 부제
 
@@ -940,7 +940,7 @@ https://m1zz.github.io/SunlightTracker/cs/
 
 ### 이름
 
-Sunny Sunflower: Slunění
+Fotosyntéza: Čas na slunci
 
 ### 부제
 
@@ -1006,7 +1006,7 @@ https://m1zz.github.io/SunlightTracker/da/
 
 ### 이름
 
-Sunny Sunflower: Solbadning
+Fotosyntese: Tid i solen
 
 ### 부제
 
@@ -1072,7 +1072,7 @@ https://m1zz.github.io/SunlightTracker/el/
 
 ### 이름
 
-Ηλιοτρόπιο: Ηλιοθεραπεία
+Φωτοσύνθεση: Ώρα στον ήλιο
 
 ### 부제
 
@@ -1138,7 +1138,7 @@ https://m1zz.github.io/SunlightTracker/fi/
 
 ### 이름
 
-Sunny Sunflower: Auringonotto
+Fotosynteesi: Aikaa auringossa
 
 ### 부제
 
@@ -1204,7 +1204,7 @@ https://m1zz.github.io/SunlightTracker/id/
 
 ### 이름
 
-Sunny Sunflower: Berjemur
+Fotosintesis: Berjemur Harian
 
 ### 부제
 
@@ -1270,7 +1270,7 @@ https://m1zz.github.io/SunlightTracker/nb/
 
 ### 이름
 
-Sunny Sunflower: Solbading
+Fotosyntese: Tid i sola
 
 ### 부제
 
@@ -1336,7 +1336,7 @@ https://m1zz.github.io/SunlightTracker/nl/
 
 ### 이름
 
-Sunny Sunflower: Zonnebaden
+Fotosynthese: Tijd in de zon
 
 ### 부제
 
@@ -1402,7 +1402,7 @@ https://m1zz.github.io/SunlightTracker/pl/
 
 ### 이름
 
-Sunny Sunflower: Opalanie
+Fotosynteza: Czas na słońcu
 
 ### 부제
 
@@ -1468,7 +1468,7 @@ https://m1zz.github.io/SunlightTracker/sv/
 
 ### 이름
 
-Sunny Sunflower: Solbad
+Fotosyntes: Tid i solen
 
 ### 부제
 
@@ -1534,7 +1534,7 @@ https://m1zz.github.io/SunlightTracker/tr/
 
 ### 이름
 
-Sunny Sunflower: Güneşlenme
+Fotosentez: Güneş Zamanı
 
 ### 부제
 
@@ -1600,7 +1600,7 @@ https://m1zz.github.io/SunlightTracker/ar/
 
 ### 이름
 
-دوّار الشمس: حمام شمس
+التمثيل الضوئي: وقتك في الشمس
 
 ### 부제
 

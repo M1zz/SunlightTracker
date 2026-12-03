@@ -54,7 +54,7 @@ struct WatchHomeView: View {
                     .accessibilityValue(Text(verbatim: "\(Int(level.rounded()))%"))
 
                     if model.snapshot == nil {
-                        Text("아이폰에서 햇빛바라기를 열어 주세요")
+                        Text("아이폰에서 광합성을 열어 주세요")
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                             .multilineTextAlignment(.center)
