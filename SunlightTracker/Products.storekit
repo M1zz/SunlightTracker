@@ -101,6 +101,26 @@
       "productID": "com.leeo.sunflower.tip.large",
       "referenceName": "Tip large",
       "type": "Consumable"
+    },
+    {
+      "displayPrice": "17.99",
+      "familyShareable": false,
+      "internalID": "75C0C4E7-D8F6-45F9-895D-E79D0E8B4A20",
+      "localizations": [
+        {
+          "description": "Send lifetime Pro to someone",
+          "displayName": "Gift Photosynthesis Pro",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 평생 Pro 보내기",
+          "displayName": "광합성 Pro 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.sunflower.gift.pro",
+      "referenceName": "Gift Pro",
+      "type": "Consumable"
     }
   ],
   "settings": {

@@ -450,6 +450,10 @@ struct ProSettingsSection: View {
             }
             // 응원하기 — 요금제 바로 아래. 판매 중인 팁이 있어야 선다.
             LeeoTipJarLink<SunlightTrackerSpec>(tipJar: SunlightTrackerSpec.tipJar)
+            // 선물하기 — 응원하기와 구매 복원 사이.
+            if let gift = pro.store.gift {
+                ProGiftRow(gift: gift)
+            }
             Button {
                 Task {
                     await pro.restore()
@@ -464,5 +468,46 @@ struct ProSettingsSection: View {
         }
         .sheet(isPresented: $showGraduation) { ProGraduationSheet() }
         .manageSubscriptionsSheet(isPresented: $showManage)
+    }
+}
+
+// MARK: - 설정의 선물하기 줄
+
+/// 설정 ▸ Pro 선물하기. 화면과 문구는 전부 LeeoKit 것이다(`LeeoGiftView` · `LeeoGiftRedeemView` · `LeeoGiftText`).
+///
+/// 선물 상품이 App Store 에서 왔거나 보낸 · 보내는 중인 선물이 있으면 보내기 화면(아래에 받기 링크)으로,
+/// 아니면 받은 App Store 코드를 넣는 화면으로 간다. 받는 사람에게는 평생 Pro 가 열린다.
+private struct ProGiftRow: View {
+    @ObservedObject var gift: LeeoGiftStore
+    @State private var showSupport = false
+
+    /// 보내기 — 선물을 팔 수 있거나, 이미 결제한 선물이 있을 때(코드를 다시 보거나 문의할 길).
+    private var showsSend: Bool {
+        gift.isAvailable || gift.pendingCount > 0 || !gift.sentGifts.isEmpty
+    }
+
+    var body: some View {
+        if showsSend || gift.canRedeem {
+            NavigationLink {
+                Group {
+                    if showsSend {
+                        LeeoGiftView<SunlightTrackerSpec>(gift: gift, showsRedeemLink: gift.canRedeem,
+                                                          onContactSupport: { showSupport = true })
+                    } else {
+                        LeeoGiftRedeemView<SunlightTrackerSpec>(gift: gift, onContactSupport: { showSupport = true })
+                    }
+                }
+                // 선물이 안 되면 결제 번호 · 코드를 붙여 문의하게 한다.
+                .sheet(isPresented: $showSupport) {
+                    NavigationStack {
+                        LeeoFeedbackView<SunlightTrackerSpec>(initialType: .bug, extraInfo: gift.supportLines,
+                                                              initialCategory: .purchase)
+                    }
+                }
+            } label: {
+                Label(showsSend ? LeeoGiftText.sendEntry : LeeoGiftText.redeemEntry,
+                      systemImage: showsSend ? "gift" : "giftcard")
+            }
+        }
     }
 }

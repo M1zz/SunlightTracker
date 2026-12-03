@@ -18,6 +18,7 @@ enum SunlightTrackerSpec: LeeoAppSpec {
     /// **햇빛 모으기는 전부 무료, 앱을 열지 않아도 해바라기가 보이는 것은 Pro.**
     ///
     /// 무료 · Pro 두 칸. Pro 는 주 · 월 · 연 구독(한 구독 그룹)과 평생, 구독 졸업 평생.
+    /// 평생 Pro 는 다른 사람에게 선물할 수 있다(`ProProduct.gift`, 설정 ▸ Pro 선물하기).
     /// 무엇이 열리는지는 `ProGate`, 상품 ID 는 `ProProduct`, 열려 있는지는 `SunflowerPro.isOpen` 한 곳에 있다.
     /// 1.1.0(빌드 9)까지 받은 사람은 Pro 를 그대로 쓴다(`SunflowerPro.lastBuildBeforePaywall`).
     static let monetization = LeeoMonetization.freemiumSubscription(
@@ -26,7 +27,15 @@ enum SunlightTrackerSpec: LeeoAppSpec {
             // 자체 약관이 없으므로 애플 표준 사용권 계약(EULA)을 건다.
             termsURL: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!,
             gate: LeeoGatePolicy(proOnly: Set(ProGate.allCases.map(\.rawValue))),
-            cacheSuiteName: "group.com.leeo.sunflower"))
+            cacheSuiteName: "group.com.leeo.sunflower",
+            // Pro 선물하기 — 보내는 사람이 선물 상품을 사면 App Store 오퍼 코드 링크가 나오고,
+            // 받는 사람은 그 링크로 평생 Pro 를 받는다. Pro 를 여는 것은 App Store 다 (심사 3.1.1).
+            // 선물 기록은 피드백과 같은 허브 컨테이너의 공개 DB 에 둔다. entitlements 에 이미 있다.
+            gift: LeeoGiftConfig(
+                productID: ProProduct.gift,
+                grantsProductID: ProProduct.lifetime,
+                containerIdentifier: feedback.containerIdentifier,
+                sellsGifts: true)))
 
     /// 백업 금고가 함께 떠 두는 공유 저장소 (위젯과 나누는 것).
     static let appGroups = ["group.com.leeo.sunflower"]
