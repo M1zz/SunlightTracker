@@ -19,7 +19,9 @@ struct SunlightTrackerApp: App {
             Group {
                 // 첫 실행 안내가 끝나야 오늘 화면이 선다. 그래야 카메라 물음 · 만족도 · 할인 배너 · 요금제가
                 // 안내 위에 겹치지 않고 안내 뒤로 미뤄진다.
-                if hasSeenOnboarding || Onboarding.isScreenshotRun {
+                if let shot = ReviewShot.view {
+                    shot
+                } else if hasSeenOnboarding || Onboarding.isScreenshotRun {
                     root
                 } else {
                     OnboardingView(goalMinutes: SunlightManager.shared.settings.dailyGoalMinutes) { startNow in
@@ -53,5 +55,24 @@ struct SunlightTrackerApp: App {
             // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다 (팁은 Pro 의 LeeoStore 와 따로 혼자)
             .task { await SunlightTrackerSpec.tipJar.startStandalone() }
             .task { await SunflowerPro.shared.refresh() }
+    }
+}
+
+/// 인앱 상품 심사 이미지 — `-reviewShot <선물 상품 ID> -reviewShotPrice '$17.99'` 로 띄우면
+/// 선물 화면을 결제 없이 그린다(LeeoKit `LeeoGiftView(previewPrice:)`). 출시 빌드에는 없다.
+enum ReviewShot {
+    @MainActor static var view: AnyView? {
+        #if DEBUG
+        let defaults = UserDefaults.standard
+        guard defaults.string(forKey: "reviewShot") == ProProduct.gift,
+              let gift = SunflowerPro.shared.store.gift else { return nil }
+        return AnyView(NavigationStack {
+            LeeoGiftView<SunlightTrackerSpec>(previewPrice: defaults.string(forKey: "reviewShotPrice") ?? "$17.99", gift: gift)
+                .navigationTitle(LeeoGiftText.sendEntry)
+                .navigationBarTitleDisplayMode(.inline)
+        })
+        #else
+        return nil
+        #endif
     }
 }
