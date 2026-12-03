@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어, ko)
+
+오늘 화면이 하늘 하나로 새롭게 바뀌었어요
+설정이 간결해져 필요한 것을 빨리 찾아요
+다크 모드에서도 글자가 또렷해요
+워치의 숫자가 더 정확해졌어요
+
+### 앱스토어 (영어, en)
+
+The Today screen is now one open sky
+Settings are simpler and faster to scan
+Clearer text in Dark Mode
+More accurate numbers on Watch
+
+### 앱스토어 (영어(영국), en-GB)
+
+The Today screen is now one open sky
+Settings are simpler and quicker to scan
+Clearer text in Dark Mode
+More accurate numbers on Watch
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+“今天”页面焕新为一整片天空
+设置更精简，想找的选项一眼可见
+深色模式下文字更清晰
+手表上的数字更准确
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+「今天」畫面換成一整片天空
+設定更精簡，想找的項目一眼可見
+深色模式下文字更清楚
+手錶上的數字更準確
+
+### 앱스토어 (일본어, ja)
+
+今日の画面がひとつの空に生まれ変わりました
+設定がすっきりして目的の項目がすぐ見つかります
+ダークモードでも文字がくっきり
+Watchの数字がより正確に
+
+### 앱스토어 (러시아어, ru)
+
+Экран Сегодня теперь одно большое небо
+Настройки стали проще и понятнее
+Текст четче в темном режиме
+Цифры на часах стали точнее
+
+### 앱스토어 (스페인어, es)
+
+La pantalla Hoy ahora es un solo cielo
+Ajustes más sencillos y fáciles de leer
+Texto más nítido en modo oscuro
+Números más precisos en el Watch
+
+### 앱스토어 (독일어, de)
+
+Die Ansicht Heute ist jetzt ein Himmel
+Einstellungen sind einfacher und klarer
+Klarere Schrift im Dunkelmodus
+Genauere Zahlen auf der Watch
+
+### 앱스토어 (프랑스어, fr)
+
+L’écran Aujourd’hui devient un seul ciel
+Des réglages plus simples et plus clairs
+Texte plus net en mode sombre
+Chiffres plus précis sur la Watch
+
+### 앱스토어 (이탈리아어, it)
+
+La schermata Oggi ora è un unico cielo
+Impostazioni più semplici e chiare
+Testo più nitido in modalità scura
+Numeri più precisi su Watch
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+A tela Hoje agora é um céu inteiro
+Ajustes mais simples e fáceis de achar
+Texto mais nítido no modo escuro
+Números mais precisos no Watch
+
+### 앱스토어 (태국어, th)
+
+หน้าวันนี้กลายเป็นท้องฟ้าผืนเดียว
+การตั้งค่าเรียบง่ายและหาง่ายขึ้น
+ตัวอักษรคมชัดขึ้นในโหมดมืด
+ตัวเลขบนนาฬิกาแม่นยำขึ้น
+
+### 앱스토어 (베트남어, vi)
+
+Màn hình Hôm nay giờ là cả bầu trời
+Cài đặt gọn hơn, tìm mục cần nhanh hơn
+Chữ rõ nét hơn ở chế độ tối
+Số trên Watch chính xác hơn
+
+### 앱스토어 (체코어, cs)
+
+Obrazovka Dnes je teď jedno velké nebe
+Jednodušší a přehlednější nastavení
+Ostřejší text v tmavém režimu
+Přesnější čísla na hodinkách
+
+### 앱스토어 (덴마크어, da)
+
+Skærmen I dag er nu én stor himmel
+Enklere og mere overskuelige valg
+Skarpere tekst i mørk tilstand
+Mere præcise tal på Watch
+
+### 앱스토어 (그리스어, el)
+
+Η οθόνη Σήμερα είναι πλέον ένας ουρανός
+Πιο απλές και καθαρές ρυθμίσεις
+Πιο καθαρό κείμενο σε σκούρο θέμα
+Πιο ακριβείς αριθμοί στο Watch
+
+### 앱스토어 (핀란드어, fi)
+
+Tänään-näkymä on nyt yksi taivas
+Asetukset ovat selkeämmät ja nopeammat
+Selkeämpi teksti tummassa tilassa
+Tarkemmat luvut kellossa
+
+### 앱스토어 (인도네시아어, id)
+
+Layar Hari Ini kini jadi satu langit
+Pengaturan lebih ringkas dan jelas
+Teks lebih jelas di mode gelap
+Angka di Watch lebih akurat
+
+### 앱스토어 (노르웨이어(보크말), nb)
+
+I dag-skjermen er nå én stor himmel
+Enklere og mer oversiktlige valg
+Skarpere tekst i mørk modus
+Mer nøyaktige tall på Watch
+
+### 앱스토어 (네덜란드어, nl)
+
+Het scherm Vandaag is nu één grote lucht
+Eenvoudiger, overzichtelijke instellingen
+Scherpere tekst in donkere modus
+Nauwkeurigere cijfers op Watch
+
+### 앱스토어 (폴란드어, pl)
+
+Ekran Dziś to teraz jedno wielkie niebo
+Prostsze i czytelniejsze ustawienia
+Wyraźniejszy tekst w trybie ciemnym
+Dokładniejsze liczby na zegarku
+
+### 앱스토어 (스웨덴어, sv)
+
+Skärmen Idag är nu en enda himmel
+Enklare och tydligare inställningar
+Skarpare text i mörkt läge
+Mer exakta siffror på Watch
+
+### 앱스토어 (튀르키예어, tr)
+
+Bugün ekranı artık tek bir gökyüzü
+Ayarlar daha sade ve kolay bulunuyor
+Koyu modda daha net yazı
+Saatte daha doğru sayılar
+
+### 앱스토어 (아랍어, ar)
+
+شاشة اليوم أصبحت سماء واحدة
+إعدادات أبسط وأسهل في التصفح
+نص أوضح في الوضع الداكن
+أرقام أدق على الساعة
+
 ## 2026.48.1
 
 ### 앱스토어 (한국어, ko)
