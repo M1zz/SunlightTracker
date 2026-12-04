@@ -38,11 +38,11 @@ SPEC = {
 
 # 문구(HEADER · SEARCH)는 screenshot_copy.py 에 언어마다 따로 쓴다.
 
-# 바탕은 앱 아이콘의 하늘색 → 살구빛 그라데이션과 앱의 주황(.tint(.orange))을 따른다.
+# 바탕은 앱 아이콘의 하늘색 → 살구빛 그라데이션과 앱의 DayPalette(하늘 DaySkyTop · DaySkyBottom, 글자 DayInk, 짙은 주황 DayGo)를 따른다.
 BASE_CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }
 html,body { width:%(W)dpx; height:%(H)dpx; overflow:hidden; }
-body { background:linear-gradient(155deg, #c9ecfa 0%%, #fff3dc 52%%, #ffcfb4 100%%); position:relative;
+body { background:linear-gradient(155deg, #C9E4FF 0%%, #FFF1CF 52%%, #ffcfb4 100%%); position:relative;
   font-family:%(FONT)s; }
 .glow { position:absolute; border-radius:50%%; filter:blur(160px); pointer-events:none; }
 .sun { position:absolute; border-radius:50%%;
@@ -50,9 +50,9 @@ body { background:linear-gradient(155deg, #c9ecfa 0%%, #fff3dc 52%%, #ffcfb4 100
 .spark { position:absolute; width:22px; height:22px; border-radius:50%%; background:#fff;
   box-shadow:0 0 30px 12px rgba(255,255,255,.75); }
 .text { position:absolute; display:flex; flex-direction:column; justify-content:center; }
-.eyebrow { font-weight:700; color:#ee7300; letter-spacing:-0.01em; line-height:1.15; }
-.headline { font-weight:800; color:#3a240f; letter-spacing:-0.03em; line-height:1.14; text-wrap:balance; }
-.sub { font-weight:500; color:#80634a; letter-spacing:-0.01em; line-height:1.35; text-wrap:balance; }
+.eyebrow { font-weight:700; color:#C2410C; letter-spacing:-0.01em; line-height:1.15; }
+.headline { font-weight:800; color:#0E2A57; letter-spacing:-0.03em; line-height:1.14; text-wrap:balance; }
+.sub { font-weight:500; color:#3B5478; letter-spacing:-0.01em; line-height:1.35; text-wrap:balance; }
 :lang(ko) .headline, :lang(ko) .sub, :lang(ko) .eyebrow { word-break:keep-all; }
 .phone { position:absolute; background:#1b1b1d; border:6px solid #4a4a4e; padding:40px; border-radius:190px;
   box-shadow: 0 60px 160px rgba(120,60,10,.30), 0 0 0 2px #2a2a2d inset; }

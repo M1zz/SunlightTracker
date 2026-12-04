@@ -14,6 +14,7 @@ import subprocess, sys, pathlib, time
 # 시뮬레이터에 예시 기록(최근 2주의 햇빛 시간 · 기분 · 한마디)을 넣고 찍었다.
 # 제출본: marketing/ko/NN-….png (아이폰 1242x2688) · marketing/ko/ipad-NN-….png (아이패드 2064x2752)
 # 다른 언어: raw/<로케일>/ · raw/<로케일>-ipad/ → marketing/<로케일>/. 문구는 screenshot_copy.py.
+# 바탕 · 글자색은 앱의 DayPalette(DaySkyTop → DaySkyBottom · DayInk · DayInkSoft) 라이트 값이다.
 # 사용법: python3 scripts/make_marketing_screenshots.py [로케일 ...]   (없으면 전부)
 import tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -33,9 +34,9 @@ IW, IH = 2064, 2752
 BASE_CSS = f"""
 * {{ margin:0; padding:0; box-sizing:border-box; }}
 html,body {{ width:{W}px; height:{H}px; overflow:hidden; }}
-body {{ background:#FFF4D6; font-family:{{FONT}}; position:relative; }}
-.headline {{ font-size:100px; font-weight:800; color:#3A2A10; letter-spacing:-2px; line-height:1.2; word-break:keep-all; }}
-.sub {{ font-size:52px; font-weight:500; color:#8A7556; letter-spacing:-1px; word-break:keep-all; padding:0 60px; text-wrap:balance; }}
+body {{ background:linear-gradient(180deg, #C9E4FF 0%, #FFF1CF 100%); font-family:{{FONT}}; position:relative; }}
+.headline {{ font-size:100px; font-weight:800; color:#0E2A57; letter-spacing:-2px; line-height:1.2; word-break:keep-all; }}
+.sub {{ font-size:52px; font-weight:500; color:#3B5478; letter-spacing:-1px; word-break:keep-all; padding:0 60px; text-wrap:balance; }}
 .phone {{ background:#17171a; border-radius:116px; border:3px solid #3a3a3e; padding:25px;
   box-shadow: 60px 90px 120px rgba(0,0,0,.28), 20px 30px 50px rgba(0,0,0,.18); }}
 .phone img {{ width:100%; display:block; border-radius:92px; }}
@@ -125,11 +126,11 @@ def main(lang):
 IPAD_HTML = """<!doctype html><html lang="{lang}" dir="{dir}"><head><meta charset="utf-8"><style>
 * {{ margin:0; padding:0; box-sizing:border-box; }}
 html,body {{ width:{W}px; height:{H}px; overflow:hidden; }}
-body {{ background:#FFF4D6; font-family:{font}; position:relative; }}
+body {{ background:linear-gradient(180deg, #C9E4FF 0%, #FFF1CF 100%); font-family:{font}; position:relative; }}
 .glow {{ position:absolute; left:300px; top:1300px; width:1500px; height:1500px; border-radius:50%; filter:blur(170px); background:rgba(255,190,40,.28); }}
 .text {{ position:absolute; left:140px; right:140px; top:200px; text-align:center; }}
-.headline {{ font-size:150px; font-weight:800; color:#3A2A10; letter-spacing:{tracking}; line-height:1.16; word-break:keep-all; }}
-.sub {{ font-size:66px; font-weight:500; color:#8A7556; margin-top:44px; word-break:keep-all; text-wrap:balance; }}
+.headline {{ font-size:150px; font-weight:800; color:#0E2A57; letter-spacing:{tracking}; line-height:1.16; word-break:keep-all; }}
+.sub {{ font-size:66px; font-weight:500; color:#3B5478; margin-top:44px; word-break:keep-all; text-wrap:balance; }}
 .ipad {{ position:absolute; left:232px; top:1000px; width:1600px; background:#202226; border:5px solid #d8d4cc; padding:40px; border-radius:100px;
   box-shadow: 0 60px 160px rgba(120,80,20,.22); }}
 .ipad img {{ width:100%; display:block; border-radius:60px; }}

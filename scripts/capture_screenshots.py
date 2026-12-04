@@ -85,7 +85,7 @@ def launch(udid, lang, extra):
             "-sunlight_records_v2", hexdata(records(lang)), "-sunflower_health", hexdata(health),
             "-leeo.celebration.done", "(welcome)",
             # 할인 배너 · 만족도 묻기는 찍지 않는다
-            "-leeo.sale.snoozedUntil", "<date>2099-01-01T00:00:00Z</date>"] + extra
+            "-leeo.sale.snoozedUntil", "<date>2099-01-01T00:00:00Z</date>", "-LeeoSaleOff", "YES"] + extra
     sh("xcrun", "simctl", "launch", udid, BUNDLE, *args)
     wait(6)
 
