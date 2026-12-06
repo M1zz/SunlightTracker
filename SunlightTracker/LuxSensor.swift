@@ -87,16 +87,19 @@ class LuxSensor: NSObject, ObservableObject {
     
     func stopSensing() {
         sessionQueue.async { [weak self] in
-            self?.captureSession?.stopRunning()
+            guard let self else { return }
+            self.captureSession?.stopRunning()
+            // 프레임 상태는 sessionQueue 의 captureOutput 이 읽고 쓴다 — 같은 큐에서 비운다
+            // (메인에서 비우면 프레임 처리와 동시에 건드리게 된다)
+            self.frameCounter = 0
+            self.smoothedValue = 0
+            self.luxHistory.removeAll()
+            self.lastLuxValue = 0
+            self.stableReadingsCount = 0
+            self.framesToSkip = 15  // 다시 시작할 때 빠른 모드로
+            self.sensorStartTime = nil  // 시작 시간 초기화
             DispatchQueue.main.async {
-                self?.isActive = false
-                self?.frameCounter = 0
-                self?.smoothedValue = 0
-                self?.luxHistory.removeAll()
-                self?.lastLuxValue = 0
-                self?.stableReadingsCount = 0
-                self?.framesToSkip = 15  // 다시 시작할 때 빠른 모드로
-                self?.sensorStartTime = nil  // 시작 시간 초기화
+                self.isActive = false
             }
         }
     }
@@ -105,7 +108,10 @@ class LuxSensor: NSObject, ObservableObject {
     private func setupCaptureSession() {
         sessionQueue.async { [weak self] in
             guard let self = self else { return }
-            
+            // isActive 는 세션이 뜬 뒤에야 참이 된다. 그 사이 다시 불리면 같은 카메라에
+            // 세션이 둘 생기고 앞의 것은 멈출 길 없이 돈다 — 이미 돌고 있으면 그대로 둔다.
+            guard self.captureSession?.isRunning != true else { return }
+
             let session = AVCaptureSession()
             session.sessionPreset = .low  // 조도만 필요하므로 최저 해상도
             
@@ -136,11 +142,11 @@ class LuxSensor: NSObject, ObservableObject {
                 self.videoOutput = output
                 
                 session.startRunning()
+                self.sensorStartTime = Date()  // 센서 시작 시간 기록 (captureOutput 과 같은 큐)
 
                 DispatchQueue.main.async {
                     self.isActive = true
                     self.errorMessage = nil
-                    self.sensorStartTime = Date()  // 센서 시작 시간 기록
                 }
             } catch {
                 DispatchQueue.main.async {

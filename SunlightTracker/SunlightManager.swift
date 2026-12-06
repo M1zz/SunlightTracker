@@ -322,6 +322,7 @@ class SunlightManager: NSObject, ObservableObject {
 
         // 경과 시간 타이머 시작 (30초마다 업데이트)
         confirmedElapsedMinutes = 0
+        elapsedTimer?.invalidate()  // 다시 확인돼도 타이머가 겹쳐 쌓이지 않게
         elapsedTimer = Timer.scheduledTimer(withTimeInterval: 30, repeats: true) { [weak self] _ in
             Task { @MainActor [weak self] in
                 guard let self, let session = self.currentSession else { return }
