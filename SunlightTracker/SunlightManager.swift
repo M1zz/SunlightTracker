@@ -678,8 +678,12 @@ class SunlightManager: NSObject, ObservableObject {
     /// 햇빛 배터리는 밖에 있던 시간으로만 찬다. 하루 목표 시간을 채우면 100%.
     /// 조도는 밖인지 가리는 데만 쓰고, 얼마나 밝았는지는 따지지 않는다.
     private func calculateChargeAmount(minutes: Int) -> Double {
-        let goal = Double(max(settings.dailyGoalMinutes, 1))
-        return min(100, Double(minutes) * 100 / goal)
+        Self.chargeAmount(minutes: minutes, goalMinutes: settings.dailyGoalMinutes)
+    }
+
+    /// 밖에 있던 `minutes` 분이 채우는 배터리(%). 첫 실행 안내의 산책 미리보기도 이 셈을 쓴다.
+    nonisolated static func chargeAmount(minutes: Int, goalMinutes: Int) -> Double {
+        min(100, Double(minutes) * 100 / Double(max(goalMinutes, 1)))
     }
 
     /// 햇빛 배터리 충전: 지금까지 줄어든 만큼 먼저 깎고 더한다.

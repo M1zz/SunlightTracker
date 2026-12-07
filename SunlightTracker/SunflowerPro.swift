@@ -41,6 +41,10 @@ enum ProProduct {
 
     /// 불러올 순서. 팁 상품은 여기 넣지 않는다 — 팁은 아무것도 열지 않는다.
     static let all: [String] = [yearly, lifetime, monthly, weekly, graduate]
+
+    /// Pro 선물(소모성). 사는 사람이 아니라 **받는 사람**에게 평생 Pro 가 열린다.
+    /// ⚠️ `all` 에 넣지 않는다 — 넣으면 선물을 산 사람 자신이 Pro 가 된다.
+    static let gift = "com.leeo.sunflower.gift.pro"
 }
 
 /// Pro 에서만 열리는 것 (계약의 게이트 선언과 같은 이름).
