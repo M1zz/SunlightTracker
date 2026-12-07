@@ -117,6 +117,61 @@ struct SunlightSession: Identifiable, Codable {
     }
 }
 
+// MARK: - 조도 기록 크기 제한
+// 카메라는 최대 0.5초마다 조도를 낸다. 그대로 쌓으면 하루 기록이 끝없이 커지고,
+// 90일 치를 저장할 때마다 통째로 다시 쓴다. 쓰는 곳(세션 평균 · 하루 평균)에 충분한 만큼만 남긴다.
+
+extension SunlightRecord {
+    /// 하루 조도 기록은 1분에 하나.
+    static let readingInterval: TimeInterval = 60
+
+    mutating func addReading(_ reading: LuxReading) {
+        if let last = luxReadings.last,
+           reading.timestamp.timeIntervalSince(last.timestamp) < Self.readingInterval { return }
+        luxReadings.append(reading)
+    }
+
+    /// 조도 기록 + 세션 샘플 수.
+    var sampleCount: Int {
+        luxReadings.count + sessions.reduce(0) { $0 + $1.luxSamples.count }
+    }
+
+    /// 예전 버전이 쌓은 기록을 1분에 하나로 줄이고, 세션 샘플도 상한 안으로 줄인다.
+    func thinned() -> SunlightRecord {
+        var copy = self
+        var kept: [LuxReading] = []
+        for reading in luxReadings {
+            if let last = kept.last,
+               reading.timestamp.timeIntervalSince(last.timestamp) < Self.readingInterval { continue }
+            kept.append(reading)
+        }
+        copy.luxReadings = kept
+        copy.sessions = sessions.map { session in
+            var session = session
+            session.capSamples()
+            return session
+        }
+        return copy
+    }
+}
+
+extension SunlightSession {
+    /// 세션 샘플은 평균에만 쓴다 — 이만큼이면 평균이 거의 같다.
+    static let maxSamples = 120
+
+    mutating func addSample(_ lux: Double) {
+        luxSamples.append(lux)
+        capSamples()
+    }
+
+    /// 넘치면 하나 걸러 하나만 남긴다(고르게 솎아 평균이 치우치지 않게).
+    mutating func capSamples() {
+        while luxSamples.count > Self.maxSamples {
+            luxSamples = luxSamples.enumerated().filter { $0.offset.isMultiple(of: 2) }.map(\.element)
+        }
+    }
+}
+
 // MARK: - 배터리 상태
 struct BatteryStatus: Codable {
     var chargedAmount: Double  // 충전된 배터리량 (0~100%)

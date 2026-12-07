@@ -265,7 +265,7 @@ class SunlightManager: NSObject, ObservableObject {
 
             // 확인 전 세션 샘플 추가
             if var session = currentSession {
-                session.luxSamples.append(lux)
+                session.addSample(lux)
                 session.peakLux = max(session.peakLux, lux)
                 currentSession = session
             }
@@ -276,7 +276,7 @@ class SunlightManager: NSObject, ObservableObject {
 
         // 조도 기록 저장
         let reading = LuxReading(lux: lux, lightLevel: luxSensor.lightLevel.rawValue)
-        todayRecord.luxReadings.append(reading)
+        todayRecord.addReading(reading)
 
         if lux > todayRecord.peakLux {
             todayRecord.peakLux = lux
@@ -288,14 +288,14 @@ class SunlightManager: NSObject, ObservableObject {
         lastKnownLux = lux
 
         let reading = LuxReading(lux: lux, lightLevel: luxSensor.lightLevel.rawValue)
-        todayRecord.luxReadings.append(reading)
+        todayRecord.addReading(reading)
         if lux > todayRecord.peakLux {
             todayRecord.peakLux = lux
         }
 
         // 어두운 값(주머니 속 등)은 세션 평균을 왜곡하므로 밝은 샘플만 추가
         guard lux >= settings.outdoorThresholdLux, var session = currentSession else { return }
-        session.luxSamples.append(lux)
+        session.addSample(lux)
         session.peakLux = max(session.peakLux, lux)
         currentSession = session
     }
@@ -770,7 +770,12 @@ class SunlightManager: NSObject, ObservableObject {
             weeklyRecords = []
             return
         }
-        weeklyRecords = records
+        // 예전 버전이 끝없이 쌓은 조도 기록을 줄여 한 번 다시 적는다.
+        let thinned = records.map { $0.thinned() }
+        if thinned.map(\.sampleCount) != records.map(\.sampleCount), let data = try? JSONEncoder().encode(thinned) {
+            userDefaults.set(data, forKey: recordsKey)
+        }
+        weeklyRecords = thinned
     }
     
     private func loadTodayRecord() {
