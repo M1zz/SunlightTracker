@@ -16,11 +16,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 이름
 
-<<<<<<< HEAD
 광합성: 햇볕 쬔 시간 기록
-=======
-햇빛바라기: 일광욕 · 산책 기록
->>>>>>> origin/main
 
 ### 부제
 
