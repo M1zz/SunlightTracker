@@ -80,9 +80,7 @@ struct DashboardView: View {
             LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
                 .ignoresSafeArea()
         )
-        .navigationTitle(AppConfig.appName)
-        .navigationBarTitleDisplayMode(.inline)
-        .toolbarBackground(.hidden, for: .navigationBar)
+        .toolbar(.hidden, for: .navigationBar)
         .onAppear {
             // 센서는 SunlightManager init에서 자동 시작됨
             // 트래킹(햇빛 감지)은 사용자가 시작하거나 자동 감지로 전환
