@@ -16,7 +16,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 이름
 
-햇빛바라기: 일광욕 기록
+햇빛바라기: 일광욕 · 산책 기록
 
 ### 부제
 
