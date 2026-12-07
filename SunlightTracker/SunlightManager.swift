@@ -595,7 +595,7 @@ class SunlightManager: NSObject, ObservableObject {
         guard daylightFromHealth else { return }
         let pieces = await DaylightHealth.shared.todayPieces()
         guard daylightFromHealth else { return }
-        if !Calendar.current.isDateInToday(todayRecord.date) { loadTodayRecord() }
+        rollOverIfNewDay()
         var camera = todayRecord.sessions.map { DateInterval(start: $0.startTime, end: max($0.startTime, $0.endTime ?? Date())) }
         if let live = currentSession { camera.append(DateInterval(start: live.startTime, end: max(live.startTime, Date()))) }
         applyHealthMinutes(DaylightPiece.minutes(pieces, excluding: camera))
@@ -782,6 +782,11 @@ class SunlightManager: NSObject, ObservableObject {
         weeklyRecords = thinned
     }
     
+    /// 앱이 켜진 채 날이 바뀌었으면 오늘 기록으로 갈아 끼운다. 건강 앱 동기화와 Siri 가 기록을 읽고 쓰기 전에 부른다.
+    func rollOverIfNewDay() {
+        if !Calendar.current.isDateInToday(todayRecord.date) { loadTodayRecord() }
+    }
+
     private func loadTodayRecord() {
         if let existing = weeklyRecords.first(where: { Calendar.current.isDate($0.date, inSameDayAs: Date()) }) {
             todayRecord = existing
