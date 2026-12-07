@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어, ko)
+
+앱 이름이 광합성으로 바뀌었어요
+처음 열면 햇빛 채우는 법을 바로 해 봐요
+Pro 를 소중한 사람에게 선물할 수 있어요
+오래 써도 앱이 가볍게 유지돼요
+
+### 앱스토어 (영어, en)
+
+The app is now called Photosynthesis
+A quick first walk shows how it works
+Gift Pro to someone you care about
+Stays light even after months of use
+
+### 앱스토어 (영어(영국), en-GB)
+
+The app is now called Photosynthesis
+A quick first walk shows how it works
+Gift Pro to someone you care about
+Stays light even after months of use
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+App 更名为“光合作用”
+首次打开即可体验如何补充阳光
+可以把 Pro 送给重要的人
+长期使用也依然轻快
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+App 更名為「光合作用」
+首次開啟即可體驗如何補充陽光
+可以把 Pro 送給重要的人
+長期使用也依然輕快
+
+### 앱스토어 (일본어, ja)
+
+アプリ名が「光合成」になりました
+初回起動で日光のため方を体験できます
+Proを大切な人に贈れるようになりました
+長く使ってもアプリが軽いままです
+
+### 앱스토어 (러시아어, ru)
+
+Приложение теперь называется Фотосинтез
+Первая прогулка покажет, что к чему
+Pro теперь можно подарить близким
+Работает быстро даже спустя месяцы
+
+### 앱스토어 (스페인어, es)
+
+La app ahora se llama Fotosíntesis
+Un primer paseo te enseña cómo funciona
+Regala Pro a quien tú quieras
+Sigue ligera tras meses de uso
+
+### 앱스토어 (독일어, de)
+
+Die App heißt jetzt Photosynthese
+Der erste Spaziergang zeigt, wie es geht
+Verschenke Pro an liebe Menschen
+Bleibt auch nach Monaten flott
+
+### 앱스토어 (프랑스어, fr)
+
+L’app s’appelle désormais Photosynthèse
+Une première balade pour tout comprendre
+Offrez Pro à ceux qui comptent pour vous
+Reste légère même après des mois
+
+### 앱스토어 (이탈리아어, it)
+
+L’app ora si chiama Fotosintesi
+La prima passeggiata ti mostra come fare
+Regala Pro a chi vuoi bene
+Resta leggera anche dopo mesi di uso
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+O app agora se chama Fotossíntese
+Um primeiro passeio mostra como funciona
+Presenteie alguém querido com o Pro
+Continua leve mesmo após meses de uso
+
+### 앱스토어 (태국어, th)
+
+แอปเปลี่ยนชื่อเป็น สังเคราะห์แสง
+เปิดครั้งแรกได้ลองเติมแสงแดดทันที
+ส่ง Pro เป็นของขวัญให้คนสำคัญได้
+ใช้นานแค่ไหนแอปก็ยังลื่นไหล
+
+### 앱스토어 (베트남어, vi)
+
+Ứng dụng đổi tên thành Quang hợp
+Lần đầu mở sẽ được thử nạp nắng ngay
+Tặng Pro cho người bạn yêu quý
+Dùng lâu vẫn nhẹ và mượt
+
+### 앱스토어 (체코어, cs)
+
+Aplikace se nově jmenuje Fotosyntéza
+První procházka ukáže, jak to funguje
+Darujte Pro někomu blízkému
+Zůstává svižná i po měsících používání
+
+### 앱스토어 (덴마크어, da)
+
+Appen hedder nu Fotosyntese
+Første gåtur viser, hvordan det virker
+Giv Pro i gave til en, du holder af
+Forbliver let selv efter måneders brug
+
+### 앱스토어 (그리스어, el)
+
+Η εφαρμογή λέγεται πλέον Φωτοσύνθεση
+Μια πρώτη βόλτα δείχνει πώς δουλεύει
+Χαρίστε το Pro σε κάποιον αγαπημένο
+Μένει ελαφριά ακόμη και μετά από μήνες
+
+### 앱스토어 (핀란드어, fi)
+
+Sovelluksen nimi on nyt Fotosynteesi
+Ensimmäinen kävely näyttää, miten toimii
+Lahjoita Pro jollekulle tärkeälle
+Pysyy kevyenä kuukausienkin jälkeen
+
+### 앱스토어 (인도네시아어, id)
+
+Nama app kini Fotosintesis
+Jalan pertama menunjukkan cara kerjanya
+Hadiahkan Pro untuk orang tersayang
+Tetap ringan meski lama dipakai
+
+### 앱스토어 (노르웨이어(보크말), nb)
+
+Appen heter nå Fotosyntese
+En første gåtur viser hvordan det virker
+Gi Pro i gave til noen du bryr deg om
+Holder seg lett selv etter måneders bruk
+
+### 앱스토어 (네덜란드어, nl)
+
+De app heet nu Fotosynthese
+Een eerste wandeling toont hoe het werkt
+Geef Pro cadeau aan wie je lief is
+Blijft licht, ook na maanden gebruik
+
+### 앱스토어 (폴란드어, pl)
+
+Aplikacja nazywa się teraz Fotosynteza
+Pierwszy spacer pokaże, jak to działa
+Podaruj Pro komuś bliskiemu
+Działa lekko nawet po miesiącach
+
+### 앱스토어 (스웨덴어, sv)
+
+Appen heter nu Fotosyntes
+En första promenad visar hur det funkar
+Ge bort Pro till någon du tycker om
+Förblir lätt även efter månader
+
+### 앱스토어 (튀르키예어, tr)
+
+Uygulamanın adı artık Fotosentez
+İlk yürüyüş nasıl çalıştığını gösterir
+Sevdiğiniz birine Pro hediye edin
+Aylarca kullanımda bile hafif kalır
+
+### 앱스토어 (아랍어, ar)
+
+أصبح اسم التطبيق التمثيل الضوئي
+جولة أولى قصيرة تريك طريقة العمل
+أهدِ Pro لمن تحب
+يبقى خفيفًا حتى بعد أشهر من الاستخدام
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어, ko)

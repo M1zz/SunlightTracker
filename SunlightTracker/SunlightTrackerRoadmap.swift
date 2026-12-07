@@ -51,10 +51,10 @@ extension SunlightTrackerSpec {
         .init(id: "lang.more", status: .shipped("1.0.1"),
               title: NSLocalizedString("더 많은 언어", comment: "Roadmap item: more languages"),
               detail: NSLocalizedString("더 많은 나라 말로 앱을 쓸 수 있게 해요.", comment: "Roadmap item detail: more languages")),
-        .init(id: "onboarding", status: .building,
+        .init(id: "onboarding", status: .shipped("2026.50.1"),
               title: NSLocalizedString("처음 쓰는 분을 위한 안내", comment: "Roadmap item: onboarding"),
               detail: NSLocalizedString("처음 열었을 때 햇빛을 재고 기록하는 법을 짧게 보여 줘요.", comment: "Roadmap item detail: onboarding")),
-        .init(id: "gift", status: .building,
+        .init(id: "gift", status: .shipped("2026.50.1"),
               title: LeeoGiftText.sendEntry,   // "Pro 선물하기" — LeeoKit 이 가진 문구
               detail: NSLocalizedString("가족이나 친구에게 평생 Pro를 선물할 수 있어요.", comment: "Roadmap item detail: gift lifetime Pro to someone")),
         .init(id: "whatsnew", status: .planned,
