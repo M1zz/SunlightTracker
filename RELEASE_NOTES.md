@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.2
+
+### 앱스토어 (한국어, ko)
+
+Siri에게 말해 햇빛 재기를 시작해요
+재지 못한 바깥 시간을 말로 더해요
+단축어에서 오늘 받은 햇빛을 쓸 수 있어요
+
+### 앱스토어 (영어, en)
+
+Tell Siri to start tracking sunlight
+Add outdoor time you missed by voice
+Use today's sunlight time in Shortcuts
+
+### 앱스토어 (영어(영국), en-GB)
+
+Tell Siri to start tracking sunlight
+Add outdoor time you missed by voice
+Use today's sunlight time in Shortcuts
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+告诉 Siri 即可开始记录晒太阳
+用语音补记没记录到的户外时间
+可在快捷指令中使用今日日照分钟数
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+告訴 Siri 即可開始記錄曬太陽
+用語音補記沒記錄到的戶外時間
+可在捷徑中使用今日日照分鐘數
+
+### 앱스토어 (일본어, ja)
+
+Siriに話しかけて日光の計測を始められます
+測りそびれた外出時間を声で追加できます
+今日の日光時間をショートカットで使えます
+
+### 앱스토어 (러시아어, ru)
+
+Попросите Siri начать замер солнца
+Добавляйте пропущенное время голосом
+Минуты солнца за день в Быстрых командах
+
+### 앱스토어 (스페인어, es)
+
+Pide a Siri que empiece a medir el sol
+Añade con la voz el tiempo no registrado
+Usa los minutos de sol de hoy en Atajos
+
+### 앱스토어 (독일어, de)
+
+Starte die Sonnenmessung per Siri
+Verpasste Zeit draußen per Siri ergänzen
+Heutige Sonnenminuten in Kurzbefehlen
+
+### 앱스토어 (프랑스어, fr)
+
+Lancez la mesure du soleil avec Siri
+Ajoutez à la voix le temps passé dehors
+Minutes de soleil du jour via Raccourcis
+
+### 앱스토어 (이탈리아어, it)
+
+Chiedi a Siri di avviare la misurazione
+Aggiungi a voce il tempo non registrato
+Minuti di sole di oggi in Comandi Rapidi
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+Peça à Siri para começar a medir o sol
+Adicione por voz o tempo não registrado
+Minutos de sol de hoje no app Atalhos
+
+### 앱스토어 (태국어, th)
+
+บอก Siri เพื่อเริ่มวัดแสงแดดได้เลย
+เพิ่มเวลานอกบ้านที่ไม่ได้วัดด้วยเสียง
+ใช้นาทีรับแดดของวันนี้ในคำสั่งลัดได้
+
+### 앱스토어 (베트남어, vi)
+
+Bảo Siri bắt đầu đo ánh nắng
+Thêm thời gian ngoài trời bằng giọng nói
+Dùng số phút nắng hôm nay trong Phím tắt
+
+### 앱스토어 (체코어, cs)
+
+Požádejte Siri o spuštění měření slunce
+Přidejte hlasem nezměřený čas venku
+Dnešní minuty slunce ve Zkratkách
+
+### 앱스토어 (덴마크어, da)
+
+Bed Siri om at starte solmålingen
+Tilføj tid udenfor, du ikke fik målt
+Dagens solminutter kan bruges i Genveje
+
+### 앱스토어 (그리스어, el)
+
+Ξεκινήστε τη μέτρηση ήλιου με το Siri
+Προσθέστε με τη φωνή τον χρόνο έξω
+Σημερινά λεπτά ήλιου στις Συντομεύσεις
+
+### 앱스토어 (핀란드어, fi)
+
+Pyydä Siriä aloittamaan auringon mittaus
+Lisää mittaamatta jäänyt ulkoiluaika
+Päivän aurinkominuutit Pikakomentoihin
+
+### 앱스토어 (인도네시아어, id)
+
+Minta Siri mulai mengukur sinar matahari
+Tambahkan waktu di luar lewat suara
+Menit matahari hari ini di Pintasan
+
+### 앱스토어 (노르웨이어, nb)
+
+Be Siri om å starte solmålingen
+Legg til utetid du ikke fikk målt
+Bruk dagens solminutter i Snarveier
+
+### 앱스토어 (네덜란드어, nl)
+
+Vraag Siri om je zonmeting te starten
+Voeg gemiste buitentijd toe met je stem
+Zonminuten van vandaag in Opdrachten
+
+### 앱스토어 (폴란드어, pl)
+
+Poproś Siri o rozpoczęcie pomiaru słońca
+Dodaj głosem niezmierzony czas na dworze
+Dzisiejsze minuty słońca w Skrótach
+
+### 앱스토어 (스웨덴어, sv)
+
+Be Siri att starta solmätningen
+Lägg till utetid du inte hann mäta
+Använd dagens solminuter i Genvägar
+
+### 앱스토어 (튀르키예어, tr)
+
+Siri’ye söyleyerek güneş ölçümünü başlat
+Ölçülmeyen dışarı süresini sesle ekle
+Bugünkü güneş dakikaları Kestirmeler’de
+
+### 앱스토어 (아랍어, ar)
+
+اطلب من Siri بدء قياس ضوء الشمس
+أضف بصوتك وقت الخارج الذي لم يُقَس
+دقائق شمس اليوم متاحة في الاختصارات
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)
