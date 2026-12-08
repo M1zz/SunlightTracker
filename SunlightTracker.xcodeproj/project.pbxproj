@@ -7,30 +7,35 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5A11A7500000000000000011 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
-		5A11A7600000000000000011 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
-		5A11A7500000000000000012 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
-		5A11A7600000000000000012 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
-		5A11A7500000000000000013 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
-		5A11A7600000000000000013 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
-		5A11A7500000000000000014 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
-		5A11A7600000000000000014 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
 		013F9D31A457BF65CC013665 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BF433E553259A20EBC35D8D /* Foundation.framework */; };
 		058E5E3CAB6ACE7DBD0099DD /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 81F15E8F72E224A46178F1EE /* AppShortcuts.xcstrings */; };
 		0A28A68382E3F32E88FB6B86 /* WatchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FAE4231BE88832CDAC2700 /* WatchModel.swift */; };
+		0B0A0D0E0000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A0D0E0000000000000002 /* OnboardingView.swift */; };
 		18E909D912AC149BA109CBD8 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 06469C992FF13AD7A1FFB90A /* Localizable.xcstrings */; };
 		199F16777B73E21BD0CCD06F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20D00BBA62FFC54B9B57855E /* Assets.xcassets */; };
 		45045D122949E9CC1E6367C8 /* WatchShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA8AA991E3E8BC083241149 /* WatchShared.swift */; };
 		488F351BB5A1962D27F17D91 /* WatchSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45D3C9AAF85C60F007041439 /* WatchSnapshot.swift */; };
 		50F5D5C773A909B2E85E61EA /* SunlightWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6C7EA24EE2BB99ACFEFF0049 /* SunlightWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5A11A7500000000000000011 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
+		5A11A7500000000000000012 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
+		5A11A7500000000000000013 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
+		5A11A7500000000000000014 /* SunRays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7500000000000000001 /* SunRays.swift */; };
+		5A11A7600000000000000011 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
+		5A11A7600000000000000012 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
+		5A11A7600000000000000013 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
+		5A11A7600000000000000014 /* AppLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11A7600000000000000001 /* AppLocale.swift */; };
 		5C6C29C557C56E9AFAA210D2 /* SunlightTrackerSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20443605DAE908C006A57059 /* SunlightTrackerSpec.swift */; };
+		5F1A0C0DE000000000000011 /* SunflowerPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1A0C0DE000000000000001 /* SunflowerPro.swift */; };
+		5F1A0C0DE000000000000012 /* ProPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1A0C0DE000000000000002 /* ProPaywallView.swift */; };
 		605D7E6696B14E0F91898ED7 /* SunlightTrackerRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795C778FAAFE428C90B8F5B8 /* SunlightTrackerRoadmap.swift */; };
 		6737F96D50ACAD0CB8240FC5 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1C71796ED8CC7B2A356A7DB5 /* InfoPlist.xcstrings */; };
+		6FF1628722095B2A2F28D43C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7C61F98DA2872D8AF98BA172 /* PrivacyInfo.xcprivacy */; };
 		730C383110A90B2CD7466E8B /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 06469C992FF13AD7A1FFB90A /* Localizable.xcstrings */; };
 		7D85F7272E97CFA61A966D5F /* WatchShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA8AA991E3E8BC083241149 /* WatchShared.swift */; };
 		8F29465A8214DA28F40BCC02 /* SunlightWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20969CC2FBD2CFE5AF44B79 /* SunlightWatchApp.swift */; };
 		9373B401FFAA4C94BFC9E20C /* SunlightWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9AC3879EED3D5E3D03CDA06A /* SunlightWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		96E2C8F137F2A1CAB57BC44D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BF433E553259A20EBC35D8D /* Foundation.framework */; };
+		981395C41D241C21C64FF4CC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 609FBA282FFDD797302A9853 /* PrivacyInfo.xcprivacy */; };
 		996763772823CE90D75D22E2 /* DaylightHealth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B85D583AFB49FFBED42286A /* DaylightHealth.swift */; };
 		9C1EAE8C2F39771100CB151B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C1EAE8B2F39771100CB151B /* WidgetKit.framework */; };
 		9C1EAE8E2F39771100CB151B /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C1EAE8D2F39771100CB151B /* SwiftUI.framework */; };
@@ -39,7 +44,6 @@
 		9C1EB1052F398A1500CB151B /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1EB1042F398A1500CB151B /* CalendarView.swift */; };
 		AA000001 /* SunlightTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000010 /* SunlightTrackerApp.swift */; };
 		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011 /* ContentView.swift */; };
-		0B0A0D0E0000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A0D0E0000000000000002 /* OnboardingView.swift */; };
 		AA000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000012 /* Assets.xcassets */; };
 		AA000004 /* SunlightManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000013 /* SunlightManager.swift */; };
 		AA000005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000014 /* Models.swift */; };
@@ -60,10 +64,9 @@
 		B95BC96D8CD49C12E83B7BE9 /* SunlightIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD4053E5FA9D9061C9D155BE /* SunlightIntents.swift */; };
 		CB41891DD0617131C027D16F /* WatchSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45D3C9AAF85C60F007041439 /* WatchSnapshot.swift */; };
 		D097652450325692B5D2C54C /* DaylightHealth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B85D583AFB49FFBED42286A /* DaylightHealth.swift */; };
+		D22F52EC5A084CFC27C9F69F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7E02EBE4B2BB4A843B08C9CB /* PrivacyInfo.xcprivacy */; };
 		DEC0868852B698404555BD27 /* WatchSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45D3C9AAF85C60F007041439 /* WatchSnapshot.swift */; };
 		FBC45F3A312118C10E40AC1F /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = FB03F15BDBFF968BF42A9E33 /* LeeoKit */; };
-		5F1A0C0DE000000000000011 /* SunflowerPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1A0C0DE000000000000001 /* SunflowerPro.swift */; };
-		5F1A0C0DE000000000000012 /* ProPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1A0C0DE000000000000002 /* ProPaywallView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -127,20 +130,27 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		5A11A7500000000000000001 /* SunRays.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunRays.swift; sourceTree = "<group>"; };
-		5A11A7600000000000000001 /* AppLocale.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLocale.swift; sourceTree = "<group>"; };
 		04F4A555856C81A74E508DEE /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		06469C992FF13AD7A1FFB90A /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		06C082C04EE2D64F3CCED3AE /* SunflowerComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunflowerComplication.swift; sourceTree = "<group>"; };
+		0B0A0D0E0000000000000002 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		0B85D583AFB49FFBED42286A /* DaylightHealth.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DaylightHealth.swift; sourceTree = "<group>"; };
 		1C71796ED8CC7B2A356A7DB5 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		20443605DAE908C006A57059 /* SunlightTrackerSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunlightTrackerSpec.swift; sourceTree = "<group>"; };
 		20D00BBA62FFC54B9B57855E /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		45D3C9AAF85C60F007041439 /* WatchSnapshot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchSnapshot.swift; sourceTree = "<group>"; };
 		596E171FDB259D7CEFE9B8EF /* WatchBridge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchBridge.swift; sourceTree = "<group>"; };
+		5A11A7500000000000000001 /* SunRays.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunRays.swift; sourceTree = "<group>"; };
+		5A11A7600000000000000001 /* AppLocale.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLocale.swift; sourceTree = "<group>"; };
+		5F1A0C0DE000000000000001 /* SunflowerPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunflowerPro.swift; sourceTree = "<group>"; };
+		5F1A0C0DE000000000000002 /* ProPaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPaywallView.swift; sourceTree = "<group>"; };
+		5F1A0C0DE000000000000003 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		609FBA282FFDD797302A9853 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		6C7EA24EE2BB99ACFEFF0049 /* SunlightWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunlightWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		795C778FAAFE428C90B8F5B8 /* SunlightTrackerRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunlightTrackerRoadmap.swift; sourceTree = "<group>"; };
 		7BF433E553259A20EBC35D8D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7C61F98DA2872D8AF98BA172 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7E02EBE4B2BB4A843B08C9CB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		81F15E8F72E224A46178F1EE /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		883D500562D76C23F6D7B874 /* SunlightWatch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SunlightWatch.entitlements; sourceTree = "<group>"; };
 		9AC3879EED3D5E3D03CDA06A /* SunlightWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SunlightWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -154,7 +164,6 @@
 		A37CEFD204B753F0E1119391 /* SunlightWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SunlightWatchWidget.entitlements; sourceTree = "<group>"; };
 		AA000010 /* SunlightTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunlightTrackerApp.swift; sourceTree = "<group>"; };
 		AA000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		0B0A0D0E0000000000000002 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		AA000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AA000013 /* SunlightManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunlightManager.swift; sourceTree = "<group>"; };
 		AA000014 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
@@ -177,9 +186,6 @@
 		D20969CC2FBD2CFE5AF44B79 /* SunlightWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunlightWatchApp.swift; sourceTree = "<group>"; };
 		DD4053E5FA9D9061C9D155BE /* SunlightIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunlightIntents.swift; sourceTree = "<group>"; };
 		FBEC8A6BFB4656D628631923 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
-		5F1A0C0DE000000000000001 /* SunflowerPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunflowerPro.swift; sourceTree = "<group>"; };
-		5F1A0C0DE000000000000002 /* ProPaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPaywallView.swift; sourceTree = "<group>"; };
-		5F1A0C0DE000000000000003 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -262,6 +268,7 @@
 				06469C992FF13AD7A1FFB90A /* Localizable.xcstrings */,
 				1C71796ED8CC7B2A356A7DB5 /* InfoPlist.xcstrings */,
 				883D500562D76C23F6D7B874 /* SunlightWatch.entitlements */,
+				609FBA282FFDD797302A9853 /* PrivacyInfo.xcprivacy */,
 			);
 			name = SunlightWatch;
 			path = SunlightWatch;
@@ -325,6 +332,7 @@
 				5F1A0C0DE000000000000003 /* Products.storekit */,
 				5F1A0C0DE000000000000002 /* ProPaywallView.swift */,
 				5F1A0C0DE000000000000001 /* SunflowerPro.swift */,
+				7C61F98DA2872D8AF98BA172 /* PrivacyInfo.xcprivacy */,
 			);
 			path = SunlightTracker;
 			sourceTree = "<group>";
@@ -366,6 +374,7 @@
 				06C082C04EE2D64F3CCED3AE /* SunflowerComplication.swift */,
 				04F4A555856C81A74E508DEE /* Info.plist */,
 				A37CEFD204B753F0E1119391 /* SunlightWatchWidget.entitlements */,
+				7E02EBE4B2BB4A843B08C9CB /* PrivacyInfo.xcprivacy */,
 			);
 			name = SunlightWatchWidget;
 			path = SunlightWatchWidget;
@@ -528,6 +537,7 @@
 				199F16777B73E21BD0CCD06F /* Assets.xcassets in Resources */,
 				18E909D912AC149BA109CBD8 /* Localizable.xcstrings in Resources */,
 				6737F96D50ACAD0CB8240FC5 /* InfoPlist.xcstrings in Resources */,
+				981395C41D241C21C64FF4CC /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -536,6 +546,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				730C383110A90B2CD7466E8B /* Localizable.xcstrings in Resources */,
+				D22F52EC5A084CFC27C9F69F /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -554,6 +565,7 @@
 				AA285CF8DD6B476F9EE186A9 /* Localizable.xcstrings in Resources */,
 				B1A0C0DE0000000000000002 /* InfoPlist.xcstrings in Resources */,
 				058E5E3CAB6ACE7DBD0099DD /* AppShortcuts.xcstrings in Resources */,
+				6FF1628722095B2A2F28D43C /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
