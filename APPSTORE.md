@@ -90,7 +90,7 @@ Sunlight tracker & daily goal
 
 ### 키워드
 
-serotonin,touch grass,circadian,vitamin,morning light,seasonal,sad,uv,wellbeing,outside,vitamind,lux
+serotonin,touch grass,circadian,vitamin,therapy,outdoor,outside,daylight,winter,blues,morning,sad,uv
 
 ### 프로모션 텍스트
 
