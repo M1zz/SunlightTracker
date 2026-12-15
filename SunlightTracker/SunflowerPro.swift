@@ -45,6 +45,10 @@ enum ProProduct {
     /// Pro 선물(소모성). 사는 사람이 아니라 **받는 사람**에게 평생 Pro 가 열린다.
     /// ⚠️ `all` 에 넣지 않는다 — 넣으면 선물을 산 사람 자신이 Pro 가 된다.
     static let gift = "com.leeo.sunflower.gift.pro"
+    /// Pro 1개월 · 1년 구독 선물(소모성). 받는 사람에게 그 구독의 무료 기간이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). ⚠️ 이것도 `all` 에 넣지 않는다.
+    static let giftMonthly = "com.leeo.sunflower.gift.pro.monthly"
+    static let giftYearly  = "com.leeo.sunflower.gift.pro.yearly"
 }
 
 /// Pro 에서만 열리는 것 (계약의 게이트 선언과 같은 이름).

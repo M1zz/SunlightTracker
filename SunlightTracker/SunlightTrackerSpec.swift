@@ -35,7 +35,16 @@ enum SunlightTrackerSpec: LeeoAppSpec {
                 productID: ProProduct.gift,
                 grantsProductID: ProProduct.lifetime,
                 containerIdentifier: feedback.containerIdentifier,
-                sellsGifts: true)))
+                sellsGifts: true),
+            // Pro 1개월 · 1년 구독 선물. 묶음 열쇠는 저절로 "<번들>#<구독 상품 ID>" 다.
+            moreGifts: [
+                (ProProduct.giftMonthly, ProProduct.monthly, LeeoGiftTerm.month),
+                (ProProduct.giftYearly, ProProduct.yearly, .year),
+            ].map { gift, grants, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: feedback.containerIdentifier,
+                               sellsGifts: true, term: term)
+            }))
 
     /// 백업 금고가 함께 떠 두는 공유 저장소 (위젯과 나누는 것).
     static let appGroups = ["group.com.leeo.sunflower"]

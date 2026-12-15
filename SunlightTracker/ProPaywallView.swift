@@ -451,8 +451,8 @@ struct ProSettingsSection: View {
             // 응원하기 — 요금제 바로 아래. 판매 중인 팁이 있어야 선다.
             LeeoTipJarLink<SunlightTrackerSpec>(tipJar: SunlightTrackerSpec.tipJar)
             // 선물하기 — 응원하기와 구매 복원 사이.
-            if let gift = pro.store.gift {
-                ProGiftRow(gift: gift)
+            if let gift = pro.store.gift, let last = pro.store.gifts.last {
+                ProGiftRow(gift: gift, last: last, gifts: pro.store.gifts)
             }
             Button {
                 Task {
@@ -477,22 +477,31 @@ struct ProSettingsSection: View {
 ///
 /// 선물 상품이 App Store 에서 왔거나 보낸 · 보내는 중인 선물이 있으면 보내기 화면(아래에 받기 링크)으로,
 /// 아니면 받은 App Store 코드를 넣는 화면으로 간다. 받는 사람에게는 평생 Pro 가 열린다.
+/// 보내는 선물은 평생과 1개월 · 1년 구독을 한 화면에서 고른다(`LeeoGiftPickerView`). 첫 선물과 마지막 선물을 지켜본다.
 private struct ProGiftRow: View {
     @ObservedObject var gift: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
     @State private var showSupport = false
 
-    /// 보내기 — 선물을 팔 수 있거나, 이미 결제한 선물이 있을 때(코드를 다시 보거나 문의할 길).
-    private var showsSend: Bool {
-        gift.isAvailable || gift.pendingCount > 0 || !gift.sentGifts.isEmpty
+    /// 보낼 수 있는 선물, 짧은 것부터: 1개월 · 1년 · 평생. 처음 골라 둔 줄은 맨 끝이다.
+    private var senders: [LeeoGiftStore] {
+        let terms: [LeeoGiftTerm] = [.month, .year, .lifetime]
+        return gifts
+            .filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
+            .sorted { (terms.firstIndex(of: $0.config.term) ?? 0) < (terms.firstIndex(of: $1.config.term) ?? 0) }
     }
+
+    /// 보내기 — 선물을 팔 수 있거나, 이미 결제한 선물이 있을 때(코드를 다시 보거나 문의할 길).
+    private var showsSend: Bool { !senders.isEmpty }
 
     var body: some View {
         if showsSend || gift.canRedeem {
             NavigationLink {
                 Group {
                     if showsSend {
-                        LeeoGiftView<SunlightTrackerSpec>(gift: gift, showsRedeemLink: gift.canRedeem,
-                                                          onContactSupport: { showSupport = true })
+                        LeeoGiftPickerView<SunlightTrackerSpec>(gifts: senders, showsRedeemLink: gift.canRedeem,
+                                                                onContactSupport: { showSupport = true })
                     } else {
                         LeeoGiftRedeemView<SunlightTrackerSpec>(gift: gift, onContactSupport: { showSupport = true })
                     }
@@ -500,7 +509,7 @@ private struct ProGiftRow: View {
                 // 선물이 안 되면 결제 번호 · 코드를 붙여 문의하게 한다.
                 .sheet(isPresented: $showSupport) {
                     NavigationStack {
-                        LeeoFeedbackView<SunlightTrackerSpec>(initialType: .bug, extraInfo: gift.supportLines,
+                        LeeoFeedbackView<SunlightTrackerSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
                                                               initialCategory: .purchase)
                     }
                 }
