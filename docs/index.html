@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>햇빛바라기: 밖에서 받은 햇빛을 기록하고 해바라기를 키워요</title>
-  <meta name="description" content="밖에 나가면 햇빛을 받은 시간이 알아서 쌓이고, 그 햇빛으로 나만의 해바라기를 키워요. 햇빛 모으기는 무료이고 기록은 기기 안에만 남아요.">
+  <title>Sunny Sunflower: log your time in the sun and grow a sunflower</title>
+  <meta name="description" content="Head outside and your sun time adds up on its own, then use it to grow your own sunflower. Collecting sun is free, and your history stays on your device.">
   <meta name="theme-color" content="#B45309" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6758931631">
-  <link rel="canonical" href="https://m1zz.github.io/SunlightTracker/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/SunlightTracker/">
+  <link rel="canonical" href="https://m1zz.github.io/SunlightTracker/en/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/SunlightTracker/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/SunlightTracker/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/SunlightTracker/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/SunlightTracker/zh-Hant/">
@@ -33,12 +33,12 @@
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/SunlightTracker/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/SunlightTracker/tr/">
   <link rel="alternate" hreflang="ar" href="https://m1zz.github.io/SunlightTracker/ar/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/SunlightTracker/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/SunlightTracker/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="햇빛바라기: 밖에서 받은 햇빛을 기록하고 해바라기를 키워요">
-  <meta property="og:description" content="밖에 나가면 햇빛을 받은 시간이 알아서 쌓이고, 그 햇빛으로 나만의 해바라기를 키워요. 햇빛 모으기는 무료이고 기록은 기기 안에만 남아요.">
-  <meta property="og:url" content="https://m1zz.github.io/SunlightTracker/">
-  <meta property="og:image" content="https://m1zz.github.io/SunlightTracker/img/ko/og.jpg">
+  <meta property="og:title" content="Sunny Sunflower: log your time in the sun and grow a sunflower">
+  <meta property="og:description" content="Head outside and your sun time adds up on its own, then use it to grow your own sunflower. Collecting sun is free, and your history stays on your device.">
+  <meta property="og:url" content="https://m1zz.github.io/SunlightTracker/en/">
+  <meta property="og:image" content="https://m1zz.github.io/SunlightTracker/img/en/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
@@ -47,7 +47,7 @@
   <style>:root{--accent:#B45309}@media (prefers-color-scheme:dark){:root{--accent:#FF9F0A}}</style>
   <script>document.documentElement.classList.add("js")</script>
   <script>(function () {
-    var P = {"ko": "", "en": "en/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "ja": "ja/", "ru": "ru/", "es": "es/", "de": "de/", "fr": "fr/", "it": "it/", "pt-BR": "pt-BR/", "th": "th/", "vi": "vi/", "cs": "cs/", "da": "da/", "el": "el/", "fi": "fi/", "id": "id/", "nb": "nb/", "nl": "nl/", "pl": "pl/", "sv": "sv/", "tr": "tr/", "ar": "ar/"}, here = "ko", want;
+    var P = {"ko": "ko/", "en": "en/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "ja": "ja/", "ru": "ru/", "es": "es/", "de": "de/", "fr": "fr/", "it": "it/", "pt-BR": "pt-BR/", "th": "th/", "vi": "vi/", "cs": "cs/", "da": "da/", "el": "el/", "fi": "fi/", "id": "id/", "nb": "nb/", "nl": "nl/", "pl": "pl/", "sv": "sv/", "tr": "tr/", "ar": "ar/"}, here = "en", want;
     try { want = localStorage.getItem("sitegen-lang"); } catch (e) {}
     function match(tag) {
       var t = (tag || "").toLowerCase(), b = t.split("-")[0], ks = Object.keys(P), i;
@@ -67,99 +67,99 @@
   })();</script>
 </head>
 <body>
-  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="brand" href=""><img src="icon.png" alt="" width="32" height="32">햇빛바라기</a>
-    <a class="lang-link" href="#languages">언어</a>
+    <a class="brand" href="en/"><img src="icon.png" alt="" width="32" height="32">Sunny Sunflower</a>
+    <a class="lang-link" href="#languages">Language</a>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="copy">
-        <h1>오늘 받은 햇빛으로<br>해바라기를 키워요</h1>
-        <p class="lead">밖에 나가면 햇빛을 받은 시간이 알아서 쌓여요. 모은 햇빛을 해바라기에게 주면 싱싱해지고, 며칠 잊으면 시들어요.</p>
-        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6758931631?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a><a class="try" href="#try">직접 햇빛을 모아 보세요 ↓</a></div>
-        <p class="muted small">햇빛을 모으고 해바라기를 키우는 건 전부 무료예요. 기록은 기기 안에만 저장돼요.</p>
+        <h1>Grow a sunflower<br>with today's sunshine</h1>
+        <p class="lead">Step outside and your sun time adds up by itself. Give the sunlight you collect to your sunflower to keep it thriving. Forget it for a few days and it starts to wilt.</p>
+        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6758931631?pt=121139664&ct=web-landing">Get it free on the App Store</a><a class="try" href="#try">Collect some sun ↓</a></div>
+        <p class="muted small">Collecting sun and growing your sunflower are free. Your history stays on your device.</p>
       </div>
-      <div class="phone"><img src="img/ko/01-today.jpg" alt="오늘 받은 햇빛으로 해바라기를 키워요" width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="img/en/01-today.jpg" alt="Grow a sunflower with today&#x27;s sunshine" width="600" height="1303" decoding="async"></div>
     </section>
 
 
     <section class="reveal" id="try">
-      <h2>직접 햇빛을 모아 보세요</h2>
-      <p class="muted">밝기와 시간을 골라 햇빛을 받은 뒤, 시들어 가는 해바라기에게 주세요.</p>
-      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;직접 햇빛을 모아 보세요&quot;, &quot;lead&quot;: &quot;밝기와 시간을 골라 햇빛을 받은 뒤, 시들어 가는 해바라기에게 주세요.&quot;, &quot;places&quot;: [&quot;약한 빛&quot;, &quot;실외/흐림&quot;, &quot;햇빛&quot;, &quot;강한 햇빛&quot;], &quot;minutes&quot;: &quot;{n}분 동안&quot;, &quot;gain&quot;: &quot;모은 햇빛&quot;, &quot;none&quot;: &quot;이 밝기는 바깥으로 치지 않아 쌓이지 않아요&quot;, &quot;go&quot;: &quot;햇빛 받기&quot;, &quot;give&quot;: &quot;해바라기에게 주기&quot;, &quot;day&quot;: &quot;하루 지나기&quot;, &quot;energy&quot;: &quot;에너지&quot;, &quot;states&quot;: [&quot;싱싱함&quot;, &quot;건강함&quot;, &quot;시들어감&quot;, &quot;위험&quot;], &quot;note&quot;: &quot;밝기는 예시 값이에요. 앱에서는 그 자리의 밝기를 직접 재요.&quot;}"></div>
+      <h2>Collect some sun</h2>
+      <p class="muted">Pick how bright it is and for how long, soak it up, then give it to a sunflower that's starting to droop.</p>
+      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;Collect some sun&quot;, &quot;lead&quot;: &quot;Pick how bright it is and for how long, soak it up, then give it to a sunflower that&#x27;s starting to droop.&quot;, &quot;places&quot;: [&quot;Dim light&quot;, &quot;Outdoor/Cloudy&quot;, &quot;Sunlight&quot;, &quot;Strong sun&quot;], &quot;minutes&quot;: &quot;For {n} minutes&quot;, &quot;gain&quot;: &quot;Sunlight collected&quot;, &quot;none&quot;: &quot;This is too dim to count as outdoors, so nothing adds up&quot;, &quot;go&quot;: &quot;Soak it up&quot;, &quot;give&quot;: &quot;Give to sunflower&quot;, &quot;day&quot;: &quot;Skip a day&quot;, &quot;energy&quot;: &quot;Energy&quot;, &quot;states&quot;: [&quot;Thriving&quot;, &quot;Healthy&quot;, &quot;Wilting&quot;, &quot;Critical&quot;], &quot;note&quot;: &quot;The light levels here are examples. The app measures the actual light where you are.&quot;}"></div>
     </section>
 
     <section class="problem reveal">
-      <h2>오늘 햇빛, 몇 분이나 받았나요?</h2>
-      <p>출근길 몇 걸음, 점심 먹으러 나간 잠깐. 하루 종일 실내에 있으면 햇빛을 거의 못 받았다는 걸 저녁에야 알아요. 햇빛바라기는 밖에서 보낸 시간을 숫자로 보여 주고, 해바라기가 내일도 나가자고 기다려요.</p>
+      <h2>How many minutes of sun did you actually get today?</h2>
+      <p>A few steps on the way to work, a quick lunch run. Spend the day indoors and you only realize in the evening that you barely saw daylight. Sunny Sunflower puts your outdoor time into numbers, and your sunflower is there waiting for tomorrow's walk.</p>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>밖에 나가면 알아서 재요</h2>
-        <p><code>햇빛 받으러 가기</code>를 누르고 밖으로 나가면 전면 카메라의 노출 정보로 주변 밝기를 재요. 바깥만큼 밝은 빛이 30초쯤 이어지면 기록이 시작되고, 사진은 찍지도 저장하지도 않아요.<br>기록이 시작된 뒤에는 2분마다 20초씩만 센서를 켜서 배터리를 아껴요.</p>
+        <h2>It measures on its own once you're out</h2>
+        <p>Tap <code>Go get some sun</code> and head outside. The app reads the brightness around you from the front camera's exposure data. Once the light stays outdoor-bright for about 30 seconds, tracking begins. No photos are ever taken or saved.<br>After that, the sensor wakes for just 20 seconds every 2 minutes to save battery.</p>
       </div>
-      <div class="phone"><img src="img/ko/04-goal.jpg" alt="밖에 나가면 알아서 재요" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/04-goal.jpg" alt="It measures on its own once you&#x27;re out" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>날마다 햇빛과 기분을 남겨요</h2>
-        <p>캘린더에서 날짜마다 햇빛 시간과 기분 이모지, 한마디를 남겨요. 밖에 있었는데 재지 못한 시간은 <code>야외 시간 직접 추가</code>로 5분부터 120분까지 더할 수 있어요.</p>
+        <h2>Keep a daily log of sun and mood</h2>
+        <p>In the calendar, each day gets its sun time, a mood emoji and a short note. Spent time outside without tracking it? Use <code>Add outdoor time</code> to add anywhere from 5 to 120 minutes.</p>
       </div>
-      <div class="phone"><img src="img/ko/02-calendar.jpg" alt="날마다 햇빛과 기분을 남겨요" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/02-calendar.jpg" alt="Keep a daily log of sun and mood" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>한 주, 한 달의 흐름이 보여요</h2>
-        <p>주간과 월간 통계로 목표를 채운 날과 평균 햇빛 시간을 살펴봐요. 하루 목표는 10분부터 120분까지 정하고, 오늘 몇 분을 더 받으면 되는지 첫 화면에서 바로 확인해요.<br>홈 화면과 잠금 화면 위젯, 다이나믹 아일랜드에서도 오늘의 햇빛과 해바라기 상태가 보여요.</p>
+        <h2>See your week and month at a glance</h2>
+        <p>Weekly and monthly stats show the days you hit your goal and your average sun time. Set a daily goal from 10 to 120 minutes and see right on the home screen how many more minutes you need today.<br>Widgets on the Home Screen and Lock Screen, plus the Dynamic Island, show today's sun and how your sunflower is doing.</p>
       </div>
-      <div class="phone"><img src="img/ko/03-stats.jpg" alt="한 주, 한 달의 흐름이 보여요" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/03-stats.jpg" alt="See your week and month at a glance" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="reveal">
-      <h2>시작은 세 단계면 돼요</h2>
-      <ol class="steps"><li class="card"><span class="n">1</span><h3>하루 목표를 정해요</h3><p>기본은 30분이에요. 설정에서 10분부터 120분까지 바꿀 수 있어요.</p></li>
-<li class="card"><span class="n">2</span><h3>햇빛 받으러 나가요</h3><p><code>햇빛 받으러 가기</code>를 누르고 앱을 연 채로 밖에 나가요. 카메라 권한은 처음 한 번만 물어요.</p></li>
-<li class="card"><span class="n">3</span><h3>해바라기에게 줘요</h3><p>모은 햇빛을 <code>해바라기에게 주기</code>로 전해 주면 에너지가 차올라요.</p></li></ol>
+      <h2>Three steps to start</h2>
+      <ol class="steps"><li class="card"><span class="n">1</span><h3>Set a daily goal</h3><p>It starts at 30 minutes. Change it anywhere from 10 to 120 in Settings.</p></li>
+<li class="card"><span class="n">2</span><h3>Head out into the sun</h3><p>Tap <code>Go get some sun</code> and keep the app open as you step outside. It asks for camera access once.</p></li>
+<li class="card"><span class="n">3</span><h3>Feed your sunflower</h3><p>Tap <code>Give to sunflower</code> to turn the sunlight you collected into energy.</p></li></ol>
     </section>
 
     <section class="reveal" id="commands">
-      <h2>밝기에 따라 이렇게 쌓여요</h2>
+      <h2>How light turns into sunlight</h2>
       <div class="card table">
-        <dl><div><dt>300 Lux 미만</dt><dd>약한 빛: 햇빛 시간으로 치지 않아요</dd></div><div><dt>300~1,000 Lux</dt><dd>실외/흐림: 10분에 1~3%</dd></div><div><dt>1,000~10,000 Lux</dt><dd>햇빛: 10분에 3~33%</dd></div><div><dt>10,000 Lux 이상</dt><dd>강한 햇빛: 10분에 33% 넘게</dd></div><div><dt>모은 햇빛</dt><dd>받은 분 × 평균 밝기 ÷ 3,000 (한 번에 최대 100%)</dd></div><div><dt>해바라기 에너지</dt><dd>한 시간에 2.5%씩, 하루에 60%쯤 줄어요</dd></div></dl>
+        <dl><div><dt>Under 300 lux</dt><dd>Dim light: doesn't count as sun time</dd></div><div><dt>300 to 1,000 lux</dt><dd>Outdoor/Cloudy: 1 to 3% per 10 minutes</dd></div><div><dt>1,000 to 10,000 lux</dt><dd>Sunlight: 3 to 33% per 10 minutes</dd></div><div><dt>10,000 lux and up</dt><dd>Strong sun: over 33% per 10 minutes</dd></div><div><dt>Sunlight collected</dt><dd>minutes × average lux ÷ 3,000 (up to 100% per session)</dd></div><div><dt>Sunflower energy</dt><dd>drops 2.5% an hour, about 60% a day</dd></div></dl>
       </div>
-      <p class="muted">실외 판정 기준은 설정에서 100~2,000 Lux 사이로 바꿀 수 있어요. 기본은 300 Lux예요.</p>
+      <p class="muted">You can set the outdoor threshold anywhere from 100 to 2,000 lux in Settings. The default is 300 lux.</p>
     </section>
 
 
 
     <section class="reveal" id="faq">
-      <h2>자주 묻는 질문</h2>
-      <div class="faq"><details><summary>햇빛은 어떻게 재나요?</summary><p>전면 카메라의 노출 정보로 주변 밝기(조도)를 짐작해요. 바깥만큼 밝은 빛이 잠깐 이어지면 기록이 저절로 시작돼요. 사진이 찍히거나 저장되는 일은 없어요.</p></details>
-<details><summary>재는 동안 배터리를 많이 쓰지 않나요?</summary><p>햇빛이 확인되면 센서를 계속 켜 두지 않고 2분마다 20초쯤만 켜서 다시 재요. 나머지 시간은 타이머로만 기록해서 배터리를 아껴요.</p></details>
-<details><summary>해바라기가 자꾸 시들어요.</summary><p>해바라기는 한 시간에 2.5%씩 에너지를 잃어요. 햇빛을 받아 모은 뒤 <code>해바라기에게 주기</code>로 전해 주세요. 맑은 날 햇볕 아래에서 15~20분 받으면 하루 동안 줄어든 만큼을 채울 수 있어요.</p></details>
-<details><summary>밖에 있었는데 기록이 안 됐어요.</summary><p>첫 화면 아래의 <code>야외 시간 직접 추가</code>로 5분부터 120분까지 더할 수 있어요. 흐린 날 기록이 잘 시작되지 않으면 설정의 실외 판정 기준을 낮춰 보세요.</p></details>
-<details><summary>친구 기능은 어떻게 쓰나요?</summary><p>친구와 가까이에서(10m 안쪽) 둘 다 햇빛을 재고 있으면 저절로 연결돼요. 처음 만나는 사람과는 같이 받기를 확인한 뒤에만 연결되고, 그 뒤로는 자동이에요. 함께 받으면 꽃잎이 알록달록 물들었다가 3일에 걸쳐 원래 색으로 돌아오고, 친구 탭에 기록이 쌓여요. 두 사람 모두 앱이 있어야 하고 블루투스와 로컬 네트워크 권한이 필요해요.</p></details>
-<details><summary>무료로 어디까지 쓸 수 있나요?</summary><p>햇빛 재기, 해바라기 키우기, 하루 목표와 알림, 자외선 안내, 캘린더, 주간 통계, 친구와 함께 받기는 모두 무료이고 광고도 없어요. 홈 화면 위젯, 잠금화면과 다이나믹 아일랜드의 실시간 현황, 월간 통계는 햇빛바라기 Pro에서 열려요. Pro는 주·월·연 구독이나 한 번 결제하는 평생 중에 고를 수 있어요. 팁은 따로 남길 수 있지만 팁으로 열리는 기능은 없어요.</p></details>
-<details><summary>기록을 백업하거나 옮길 수 있나요?</summary><p>기록은 서버 없이 기기 안에만 저장되고, 최근 90일 기록을 보관해요. 따로 백업하는 기능은 없지만 iCloud나 컴퓨터로 하는 아이폰 백업에는 함께 들어가요.</p></details>
-<details><summary>기록을 전부 지우고 싶어요.</summary><p>앱의 설정 &gt; 데이터 &gt; <code>데이터 초기화</code>를 누르거나 앱을 지우면 모든 기록이 사라져요. 되돌릴 수 없으니 주의해 주세요.</p></details>
-<details><summary>버그는 어디로 알리면 되나요?</summary><p>아래 메일이나 GitHub 이슈(github.com/M1zz/SunlightTracker/issues)로 보내 주세요. 기기 모델, iOS 버전, 문제가 생긴 상황을 함께 적어 주시면 큰 도움이 돼요. 보통 며칠 안에 답장드려요.</p></details></div>
-      <p class="contact">궁금한 점이나 의견은 <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>로 보내 주세요.</p>
+      <h2>Questions</h2>
+      <div class="faq"><details><summary>How does it measure sunlight?</summary><p>It estimates the brightness around you from the front camera's exposure data. When the light stays outdoor-bright for a short while, tracking starts by itself. No photos are taken or saved.</p></details>
+<details><summary>Doesn't tracking drain my battery?</summary><p>Once sunlight is confirmed, the sensor doesn't stay on. It wakes for about 20 seconds every 2 minutes to re-check, and a simple timer covers the rest.</p></details>
+<details><summary>My sunflower keeps wilting.</summary><p>Your sunflower loses 2.5% of its energy every hour. Collect some sun, then tap <code>Give to sunflower</code>. On a clear day, 15 to 20 minutes in direct sun is enough to make up for a full day.</p></details>
+<details><summary>I was outside but nothing was logged.</summary><p>Use <code>Add outdoor time</code> at the bottom of the home screen to add 5 to 120 minutes. If tracking struggles to start on cloudy days, lower the outdoor threshold in Settings.</p></details>
+<details><summary>How does the friends feature work?</summary><p>When you and a friend are close (within about 10 m) and both tracking sunlight, you connect automatically. Someone new has to confirm sharing the sun first; after that it's automatic. Your petals turn colorful and fade back over 3 days, and your time together is saved in the Friends tab. Both of you need the app, plus Bluetooth and Local Network access.</p></details>
+<details><summary>What's free?</summary><p>Tracking sun, growing your sunflower, daily goals and reminders, UV tips, the calendar, weekly stats and sunning with friends are all free, with no ads. Home Screen widgets, live updates on the Lock Screen and Dynamic Island, and monthly stats come with Sunny Sunflower Pro, which you can get weekly, monthly, yearly or once for lifetime. You can also leave a tip, but tips don't unlock anything.</p></details>
+<details><summary>Can I back up or move my history?</summary><p>Everything stays on your device with no server involved, and the last 90 days are kept. There's no separate export, but your history is included in your regular iCloud or computer backup.</p></details>
+<details><summary>How do I delete all my data?</summary><p>Go to Settings &gt; Data &gt; <code>Reset data</code> in the app, or delete the app. This can't be undone.</p></details>
+<details><summary>Where do I report a bug?</summary><p>Email us at the address below or open an issue at github.com/M1zz/SunlightTracker/issues. Your device model, iOS version and what happened help a lot. We usually reply within a few days.</p></details></div>
+      <p class="contact">Questions or feedback? Write to <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>.</p>
     </section>
 
     <section class="closing reveal">
-      <h2>오늘은 해바라기와<br>햇빛 산책 어때요?</h2>
-      <a class="cta" href="https://apps.apple.com/app/id6758931631?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a>
+      <h2>Take your sunflower<br>out for some sun today</h2>
+      <a class="cta" href="https://apps.apple.com/app/id6758931631?pt=121139664&ct=web-landing">Get it free on the App Store</a>
     </section>
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="언어"><a href="" hreflang="ko" lang="ko" aria-current="page">한국어</a>
-<a href="en/" hreflang="en" lang="en">English</a>
+    <nav id="languages" class="langs" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">한국어</a>
+<a href="en/" hreflang="en" lang="en" aria-current="page">English</a>
 <a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
 <a href="ja/" hreflang="ja" lang="ja">日本語</a>
@@ -182,7 +182,7 @@
 <a href="sv/" hreflang="sv" lang="sv">Svenska</a>
 <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
 <a href="ar/" hreflang="ar" lang="ar">العربية</a></nav>
-    <p><a href="privacy.html">개인정보 처리방침</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Sunny Sunflower</p>
+    <p><a href="en/privacy.html">Privacy Policy</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Sunny Sunflower</p>
   </footer>
 
   <script>
