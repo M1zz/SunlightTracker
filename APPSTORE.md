@@ -24,7 +24,7 @@ https://m1zz.github.io/SunlightTracker/
 
 ### 키워드
 
-세로토닌,세라토닌,일광욕,해바라기,계절성우울,햇볕,광량,일조량,야외활동,우울감,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,겨울우울증,일광,햇살,우울증,습관,위젯
+세로토닌,세라토닌,일광욕,해바라기,나들이,햇볕,광량,일조량,야외활동,기분전환,자외선,생체리듬,일조시간,비타민디,아침햇살,햇빛쬐기,햇빛기록,일광,햇살,걷기,습관,위젯
 
 ### 프로모션 텍스트
 
@@ -90,7 +90,7 @@ Sunlight tracker & daily goal
 
 ### 키워드
 
-serotonin,touch grass,circadian,vitamin,therapy,outdoor,outside,daylight,winter,blues,morning,sad,uv
+serotonin,touch grass,circadian,vitamin,walk,outdoor,outside,daylight,winter,blues,morning,sunny,uv
 
 ### 프로모션 텍스트
 
@@ -222,7 +222,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hans/
 
 ### 키워드
 
-血清素,日光浴,维生素D,户外活动,季节性抑郁,免疫,晨光,出门,阳光,心理健康,生物钟,日照,照度,紫外线,抑郁,光照,治愈,散步,压力,焦虑,好友,习惯,睡眠,健康,电量,小组件,心情,日历
+血清素,日光浴,维生素D,户外活动,日光,免疫,晨光,出门,阳光,心理健康,生物钟,日照,照度,紫外线,日晒,光照,放松,散步,压力,步行,好友,习惯,睡眠,健康,电量,小组件,心情,日历
 
 ### 프로모션 텍스트
 
@@ -288,7 +288,7 @@ https://m1zz.github.io/SunlightTracker/zh-Hant/
 
 ### 키워드
 
-日照,日光浴,血清素,維生素D,戶外活動,照度,憂鬱,心情,健康,習慣,行事曆,小工具,走路,療癒,季節性憂鬱,無力,提醒,免疫力,睡眠,日曬,紫外線,散步,晨光,電量,陽光,生理時鐘,光照,心理
+日照,日光浴,血清素,維生素D,戶外活動,照度,晴天,心情,健康,習慣,行事曆,小工具,走路,放鬆,日光,無力,提醒,免疫力,睡眠,日曬,紫外線,散步,晨光,電量,陽光,生理時鐘,光照,心理
 
 ### 프로모션 텍스트
 
@@ -354,7 +354,7 @@ https://m1zz.github.io/SunlightTracker/ja/
 
 ### 키워드
 
-セロトニン,幸せホルモン,冬季うつ,太陽,朝日,メンタル,体内時計,ビタミンD,日照時間,紫外線,照度,気分,アウトドア,メンタルヘルス,習慣,ルーティン,散歩,睡眠,健康,日向ぼっこ,ウィジェット
+セロトニン,幸せホルモン,日光浴,太陽,朝日,メンタル,体内時計,ビタミンD,日照時間,紫外線,照度,気分,アウトドア,メンタルヘルス,習慣,ルーティン,散歩,睡眠,健康,日向ぼっこ,ウィジェット
 
 ### 프로모션 텍스트
 
@@ -420,7 +420,7 @@ https://m1zz.github.io/SunlightTracker/ru/
 
 ### 키워드
 
-серотонин,витаминD,прогулки,настроение,люкс,привычки,хандра,виджет,друзья,сон,свет,депрессия,цель
+серотонин,витаминD,прогулки,настроение,люкс,привычки,хандра,виджет,друзья,сон,свет,утро,цель
 
 ### 프로모션 텍스트
 
@@ -816,7 +816,7 @@ https://m1zz.github.io/SunlightTracker/th/
 
 ### 키워드
 
-เซโรโทนิน,วิตามินดี,สุขภาพจิต,เดินเล่น,วิดเจ็ต,ปฏิทิน,นิสัย,ซึมเศร้า,กลางแจ้ง,วัดแสง,เป้าหมาย
+เซโรโทนิน,วิตามินดี,สุขภาพจิต,เดินเล่น,วิดเจ็ต,ปฏิทิน,นิสัย,ตากแดด,กลางแจ้ง,วัดแสง,เป้าหมาย
 
 ### 프로모션 텍스트
 
@@ -882,7 +882,7 @@ Quang hợp: Tắm nắng
 
 ### 키워드
 
-vitamin D,serotonin,ánh sáng,UV,sức khỏe,tâm trạng,đi bộ,giấc ngủ,trầm cảm,widget,lịch
+vitamin D,serotonin,ánh sáng,UV,sức khỏe,tâm trạng,đi bộ,giấc ngủ,ngoài trời,widget,lịch
 
 ### 프로모션 텍스트
 
@@ -948,7 +948,7 @@ Baterie, co se nabíjí venku
 
 ### 키워드
 
-vitaminD,opalování,deprese,nálada,spánek,procházka,rutina,návyk,zdraví,widget,kalendář,světlo,pohyb
+vitaminD,opalování,slunce,nálada,spánek,procházka,rutina,návyk,zdraví,widget,kalendář,světlo,pohyb
 
 ### 프로모션 텍스트
 
@@ -1014,7 +1014,7 @@ Et batteri, der lades op ude
 
 ### 키워드
 
-sollys,solbad,serotonin,vitamind,dagslys,udendørs,humør,trivsel,rutine,kalender,vinterdepression
+sollys,solbad,serotonin,vitamind,dagslys,udendørs,humør,trivsel,rutine,kalender,vintermørke
 
 ### 프로모션 텍스트
 
@@ -1080,7 +1080,7 @@ https://m1zz.github.io/SunlightTracker/el/
 
 ### 키워드
 
-σεροτονίνη,διάθεση,ηλιοφάνεια,βιταμίνη,περπάτημα,βόλτα,άγχος,κατάθλιψη,ρουτίνα,υγεία
+σεροτονίνη,διάθεση,ηλιοφάνεια,βιταμίνη,περπάτημα,βόλτα,άγχος,ήλιος,ρουτίνα,υγεία
 
 ### 프로모션 텍스트
 
@@ -1542,7 +1542,7 @@ Dışarıda dolan ışık şarjı
 
 ### 키워드
 
-vitamin,serotonin,mutluluk,yürüyüş,açık hava,widget,takvim,alışkanlık,hatırlatıcı,depresyon,uyku
+vitamin,serotonin,mutluluk,yürüyüş,açık hava,widget,takvim,alışkanlık,hatırlatıcı,gün ışığı,uyku
 
 ### 프로모션 텍스트
 
@@ -1608,7 +1608,7 @@ https://m1zz.github.io/SunlightTracker/ar/
 
 ### 키워드
 
-فيتامين,سيروتونين,تشمس,اكتئاب,مزاج,نوم,ضوء,النهار,أشعة,مشي,عافية,صحة,شروق,صباح,طاقة,نشاط,إضاءة,لوكس
+فيتامين,سيروتونين,تشمس,هواء,مزاج,نوم,ضوء,النهار,أشعة,مشي,عافية,صحة,شروق,صباح,طاقة,نشاط,إضاءة,لوكس
 
 ### 프로모션 텍스트
 
