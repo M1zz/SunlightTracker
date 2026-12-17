@@ -13,7 +13,7 @@ struct SettingsView: View {
                 // Pro 는 언제나 맨 위: 햇빛바라기 Pro · 구독 관리 · 평생으로 바꾸기 · 구매 복원
                 ProSettingsSection()
 
-                // 목표: 23단계 슬라이더 대신 네 가지. 고르는 이유(건강 효과)를 선택지에 바로 붙인다.
+                // 목표: 23단계 슬라이더 대신 네 가지. 어떤 날에 맞는 길이인지만 한 줄로 붙인다 — 건강 효과는 말하지 않는다.
                 Section {
                     ForEach(GoalChoice.all) { choice in
                         goalRow(choice)
@@ -31,7 +31,7 @@ struct SettingsView: View {
                 } header: {
                     Label("일일 목표", systemImage: "sun.max.fill")
                 } footer: {
-                    Text("출처: Huberman Lab, BMC Public Health 2025, PMC, Anderson 2024, University of Southampton 연구")
+                    Text("이 앱은 의학적 조언을 하지 않아요. 건강이 걱정되면 의사와 상의하세요.")
                 }
                 
                 // 건강 앱: Apple Watch 가 잰 햇빛 시간
@@ -302,7 +302,7 @@ struct SunlightCSV: Transferable {
     }
 }
 
-/// 하루 목표의 네 가지. 문구는 '햇빛의 건강 효과' 에 쓰던 번역을 그대로 쓴다.
+/// 하루 목표의 네 가지. 질병 · 치료 · 효과 수치는 적지 않는다(심사 지침 1.4.1).
 struct GoalChoice: Identifiable {
     let minutes: Int
     let title: String
@@ -310,9 +310,9 @@ struct GoalChoice: Identifiable {
     var id: Int { minutes }
 
     static let all: [GoalChoice] = [
-        GoalChoice(minutes: 15, title: String(localized: "15분 - 세로토닌 활성화"), detail: String(localized: "뇌에서 세로토닌 분비가 증가하여 기분이 개선됩니다")),
-        GoalChoice(minutes: 30, title: String(localized: "30분 - 수면 & 스트레스"), detail: String(localized: "수면 시간 23분 단축, 코르티솔 25% 감소 효과")),
-        GoalChoice(minutes: 45, title: String(localized: "45분 - 우울증 최적 치료"), detail: String(localized: "우울증 증상 개선에 가장 효과적인 노출 시간입니다")),
-        GoalChoice(minutes: 60, title: String(localized: "60분 - 수면 대폭 개선"), detail: String(localized: "불면증 환자 수면시간 51분 증가, 혈압 11% 감소")),
+        GoalChoice(minutes: 15, title: String(localized: "15분 - 가볍게"), detail: String(localized: "바쁜 날에도 잠깐 바깥 공기를 쐬어요")),
+        GoalChoice(minutes: 30, title: String(localized: "30분 - 기본"), detail: String(localized: "매일 이어 가기 좋은 길이예요")),
+        GoalChoice(minutes: 45, title: String(localized: "45분 - 넉넉하게"), detail: String(localized: "여유 있는 날의 느긋한 산책이에요")),
+        GoalChoice(minutes: 60, title: String(localized: "60분 - 충분히"), detail: String(localized: "햇빛을 더 오래 받고 싶은 날에 골라요")),
     ]
 }

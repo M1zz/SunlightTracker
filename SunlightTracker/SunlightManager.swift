@@ -618,61 +618,6 @@ class SunlightManager: NSObject, ObservableObject {
         updateWidgetData()
     }
 
-    // MARK: - Health Advice System
-    let healthAdvices: [SunlightHealthAdvice] = [
-        SunlightHealthAdvice(
-            minuteThreshold: 10,
-            title: String(localized: "체내 시계 동기화 시작"),
-            description: String(localized: "10분의 자연광으로 체내 시계가 동기화되기 시작하고, 피부에서 비타민D 생성이 시작됩니다."),
-            icon: "clock.arrow.circlepath",
-            category: .vitamin
-        ),
-        SunlightHealthAdvice(
-            minuteThreshold: 15,
-            title: String(localized: "세로토닌 분비 활성화"),
-            description: String(localized: "15분의 햇빛 노출로 세로토닌 수치가 상승하여 기분이 개선되기 시작합니다."),
-            icon: "brain.head.profile",
-            category: .mood
-        ),
-        SunlightHealthAdvice(
-            minuteThreshold: 20,
-            title: String(localized: "기분 개선 효과 측정 가능"),
-            description: String(localized: "20분 이상의 햇빛 노출 시 임상적으로 측정 가능한 수준의 기분 개선이 나타납니다."),
-            icon: "face.smiling",
-            category: .mood
-        ),
-        SunlightHealthAdvice(
-            minuteThreshold: 30,
-            title: String(localized: "수면 질 향상 & 스트레스 감소"),
-            description: String(localized: "30분의 자연광은 수면 시간을 23분 앞당기고, 코르티솔 수치를 25% 감소시킵니다. 계절성 우울증(SAD) 치료 표준량입니다."),
-            icon: "moon.zzz",
-            category: .sleep
-        ),
-        SunlightHealthAdvice(
-            minuteThreshold: 45,
-            title: String(localized: "우울증 치료 최적 효과"),
-            description: String(localized: "45분의 햇빛 노출은 우울증 치료에 최적의 효과를 보입니다. 20분 대비 현저한 증상 개선이 관찰됩니다."),
-            icon: "heart.fill",
-            category: .health
-        ),
-        SunlightHealthAdvice(
-            minuteThreshold: 60,
-            title: String(localized: "수면 & 혈압 대폭 개선"),
-            description: String(localized: "60분의 자연광 노출은 불면증 환자의 수면시간을 51분 증가시키고, 혈압을 11% 감소시킵니다."),
-            icon: "bed.double.fill",
-            category: .sleep
-        )
-    ]
-
-    func currentAdvice(for minutes: Int) -> SunlightHealthAdvice? {
-        healthAdvices.last(where: { $0.minuteThreshold <= minutes })
-    }
-
-    func nextMilestoneAdvice(for minutes: Int) -> (advice: SunlightHealthAdvice, remainingMinutes: Int)? {
-        guard let next = healthAdvices.first(where: { $0.minuteThreshold > minutes }) else { return nil }
-        return (next, next.minuteThreshold - minutes)
-    }
-
     // MARK: - Battery & Health Management
 
     /// 햇빛 배터리는 밖에 있던 시간으로만 찬다. 하루 목표 시간을 채우면 100%.
@@ -899,10 +844,6 @@ class SunlightManager: NSObject, ObservableObject {
         }
 
         saveRecords()
-    }
-
-    func getRandomHealthTip() -> HealthTip {
-        HealthTip.allTips.randomElement() ?? HealthTip.allTips[0]
     }
 
     // MARK: - Widget Integration
