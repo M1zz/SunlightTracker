@@ -414,7 +414,7 @@ struct ProGraduationSheet: View {
 
 // MARK: - 설정의 Pro 줄
 
-/// 설정 ▸ 햇빛바라기 Pro. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기', 복원은 늘.
+/// 설정 맨 위 '요금제와 응원' 칸. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기', 그 아래 응원 · 선물, 복원은 늘 끝에.
 struct ProSettingsSection: View {
     @ObservedObject private var pro = SunflowerPro.shared
     @State private var showGraduation = false
@@ -463,6 +463,8 @@ struct ProSettingsSection: View {
                 Label("구매 복원", systemImage: "arrow.clockwise")
             }
             .disabled(pro.isWorking)
+        } header: {
+            Text(LeeoTipText.planSection)
         } footer: {
             if let restoreMessage { Text(restoreMessage) }
         }
