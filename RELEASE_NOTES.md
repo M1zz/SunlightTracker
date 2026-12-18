@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+하루 목표를 길이만 보고 쉽게 고를 수 있어요
+앱 아이콘이 새로워졌어요
+안내 문구를 더 편안한 말로 다듬었어요
+
+### App Store (en, en)
+
+Pick a daily goal by length alone
+A fresh new app icon
+Friendlier, plainer wording throughout
+
+### App Store (en-GB)
+
+Pick a daily goal by length alone
+A fresh new app icon
+Friendlier, plainer wording throughout
+
+### App Store (zh-Hans, zh-Hans)
+
+每日目标只看时长，选起来更简单
+应用图标焕然一新
+提示文字更平实、更亲切
+
+### App Store (zh-Hant, zh-Hant)
+
+每日目標只看時長，選起來更簡單
+App 圖像煥然一新
+提示文字更平實、更親切
+
+### App Store (ja, ja)
+
+1日の目標を長さだけで選べるようになりました
+アプリアイコンが新しくなりました
+案内の言葉をやさしく整えました
+
+### App Store (Russian, ru)
+
+Выбирайте цель на день по длительности
+Новая иконка приложения
+Тексты стали проще и дружелюбнее
+
+### App Store (Spanish, es)
+
+Elige tu meta diaria solo por duración
+Nuevo icono de la app
+Textos más sencillos y cercanos
+
+### App Store (German, de)
+
+Tagesziel einfach nach Dauer wählen
+Neues App-Symbol
+Texte klarer und freundlicher formuliert
+
+### App Store (French, fr)
+
+Choisissez votre objectif selon la durée
+Nouvelle icône de l’app
+Des textes plus simples et plus doux
+
+### App Store (Italian, it)
+
+Scegli l’obiettivo del giorno per durata
+Nuova icona dell’app
+Testi più semplici e amichevoli
+
+### App Store (pt-BR, pt-BR)
+
+Escolha a meta diária só pela duração
+Novo ícone do app
+Textos mais simples e acolhedores
+
+### App Store (Thai, th)
+
+เลือกเป้าหมายรายวันตามระยะเวลาได้เลย
+ไอคอนแอปใหม่
+ปรับข้อความให้อ่านง่ายและเป็นมิตรขึ้น
+
+### App Store (Vietnamese, vi)
+
+Chọn mục tiêu ngày chỉ theo thời lượng
+Biểu tượng ứng dụng mới
+Lời nhắc gần gũi, dễ hiểu hơn
+
+### App Store (Czech, cs)
+
+Denní cíl si vyberete jen podle délky
+Nová ikona aplikace
+Texty jsou jednodušší a přívětivější
+
+### App Store (Danish, da)
+
+Vælg dit daglige mål ud fra længden
+Nyt appikon
+Teksterne er blevet enklere og venligere
+
+### App Store (Greek, el)
+
+Διάλεξε στόχο ημέρας με βάση τη διάρκεια
+Νέο εικονίδιο εφαρμογής
+Πιο απλά και φιλικά κείμενα
+
+### App Store (Finnish, fi)
+
+Valitse päivätavoite keston mukaan
+Uusi sovelluskuvake
+Tekstit ovat selkeämpiä ja lempeämpiä
+
+### App Store (Indonesian, id)
+
+Pilih target harian cukup dari durasinya
+Ikon aplikasi baru
+Teks kini lebih sederhana dan ramah
+
+### App Store (Norwegian, nb)
+
+Velg dagsmål ut fra lengden alene
+Nytt appikon
+Enklere og vennligere tekster
+
+### App Store (Dutch, nl)
+
+Kies je dagdoel puur op duur
+Nieuw appsymbool
+Eenvoudigere en vriendelijkere teksten
+
+### App Store (Polish, pl)
+
+Cel dzienny wybierzesz po samej długości
+Nowa ikona aplikacji
+Prostsze i cieplejsze komunikaty
+
+### App Store (Swedish, sv)
+
+Välj dagsmål utifrån längden
+Ny appikon
+Enklare och vänligare texter
+
+### App Store (Turkish, tr)
+
+Günlük hedefini yalnızca süreye göre seç
+Yeni uygulama simgesi
+Metinler daha sade ve sıcak
+
+### App Store (Arabic, ar)
+
+اختر هدفك اليومي بحسب المدة فقط
+أيقونة جديدة للتطبيق
+عبارات أبسط وألطف في كل مكان
+
 ## 2026.50.3
 
 ### 앱스토어 (한국어)
