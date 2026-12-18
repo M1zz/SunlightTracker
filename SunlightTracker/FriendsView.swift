@@ -124,7 +124,7 @@ struct FriendsView: View {
 
                     Text("\(friend.meetCount)번 함께")
                         .font(.system(.caption, design: .rounded).weight(.bold))
-                        .foregroundColor(.orange)
+                        .foregroundColor(DayPalette.done)
                         .padding(.horizontal, 10)
                         .padding(.vertical, 5)
                         .background(Capsule().fill(Color.orange.opacity(0.12)))

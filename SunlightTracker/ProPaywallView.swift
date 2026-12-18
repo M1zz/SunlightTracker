@@ -44,14 +44,14 @@ struct ProPaywallView: View {
                     if pro.hasPro {
                         Label("광합성 Pro를 쓰고 있어요. 고마워요.", systemImage: "checkmark.seal.fill")
                             .font(.body.weight(.semibold))
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(DayPalette.done)
                     } else {
                         plans
                     }
                     if let message = pro.failureMessage, !pro.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .font(.body)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(DayPalette.done)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     legal
@@ -89,7 +89,7 @@ struct ProPaywallView: View {
             if let lead = momentLead {
                 Text(lead)
                     .font(.title3.weight(.semibold))
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(DayPalette.done)
                     .fixedSize(horizontal: false, vertical: true)
             }
             ProPreviewCard(moment: moment)

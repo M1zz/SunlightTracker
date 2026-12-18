@@ -103,7 +103,7 @@ struct HistoryView: View {
                                 } else if item.peakLux > 0 {
                                     Text(item.peakLux.luxFormatted)
                                         .font(.caption2)
-                                        .foregroundColor(.orange.opacity(0.7))
+                                        .foregroundColor(DayPalette.done)
                                 }
 
                                 Text("\(item.minutes)")
