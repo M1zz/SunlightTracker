@@ -41,31 +41,31 @@ Smoother and more reliable overall
 日光を浴びている間、空に光が差し込みます
 全体の安定性と動きを改善しました
 
-### App Store (ru)
+### App Store (Russian)
 
 Солнечные дни находятся в поиске iPhone
 Пока вы на солнце, небо наполняют лучи
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 Encuentra tus días de sol en la búsqueda
 Rayos de sol en el cielo mientras tomas luz
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Deine Sonnentage in der iPhone-Suche finden
 Sonnenstrahlen am Himmel, während du Licht tankst
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Vos jours de soleil dans la recherche iPhone
 Des rayons illuminent le ciel pendant votre bain de soleil
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Trova i tuoi giorni di sole nella ricerca iPhone
 Raggi di luce nel cielo mentre prendi il sole
@@ -77,79 +77,79 @@ Ache seus dias de sol na busca do iPhone
 Raios de sol no céu enquanto você toma luz
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 ค้นหาวันที่ได้รับแดดจากการค้นหาของ iPhone
 มีลำแสงบนท้องฟ้าขณะที่คุณรับแดด
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Tìm những ngày tắm nắng trong Tìm kiếm iPhone
 Tia nắng tràn bầu trời khi bạn đón nắng
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Slunečné dny najdete ve vyhledávání iPhonu
 Když jste na slunci, oblohu zalijí paprsky
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Find dine soldage i iPhone-søgning
 Solstråler fylder himlen mens du får lys
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Βρείτε τις ηλιόλουστες μέρες στην αναζήτηση iPhone
 Ακτίνες γεμίζουν τον ουρανό όσο παίρνετε φως
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Löydä aurinkoiset päiväsi iPhonen hausta
 Auringonsäteet täyttävät taivaan ulkoillessasi
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Temukan hari cerah Anda di Pencarian iPhone
 Cahaya memenuhi langit saat Anda berjemur
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Finn soldagene dine i iPhone-søk
 Solstråler fyller himmelen mens du får lys
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Vind je zonnige dagen via zoeken op iPhone
 Zonnestralen vullen de lucht terwijl je licht opdoet
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Znajdź słoneczne dni w wyszukiwarce iPhone'a
 Promienie słońca na niebie, gdy łapiesz światło
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Hitta dina soldagar i iPhone-sökningen
 Solstrålar fyller himlen medan du får ljus
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Güneşli günlerinizi iPhone aramasında bulun
 Güneş alırken gökyüzünü ışık huzmeleri doldurur
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 اعثر على أيامك المشمسة من بحث iPhone
 تملأ أشعة الشمس السماء أثناء تعرضك للضوء
