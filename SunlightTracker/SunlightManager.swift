@@ -14,6 +14,8 @@ class SunlightManager: NSObject, ObservableObject {
     // MARK: - Published
     @Published var todayRecord: SunlightRecord
     @Published var weeklyRecords: [SunlightRecord] = []
+    /// 아이폰 검색에서 누른 날. 기록 탭이 그날을 펴고 비운다.
+    @Published var searchedDay: Date?
     @Published var isTracking = false           // 트래킹 활성화 여부 (센서 or 확인 후)
     @Published var isSunlightDetected = false   // 현재 햇빛 감지 중
     @Published var isConfirmedOutdoor = false   // 햇빛 확인 완료, 타이머 트래킹 중 (센서는 주기 재측정)

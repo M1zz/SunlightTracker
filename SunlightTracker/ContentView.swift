@@ -1,3 +1,4 @@
+import CoreSpotlight
 import SwiftUI
 import LeeoKit
 
@@ -43,6 +44,12 @@ struct ContentView: View {
                 .tag(3)
         }
         .tint(DayPalette.go)
+        // 아이폰 검색에서 누른 날을 달력에서 연다 (→ DaySpotlight.swift).
+        .onContinueUserActivity(CSSearchableItemActionType) { activity in
+            guard let day = DaySpotlight.day(from: activity) else { return }
+            manager.searchedDay = day
+            selectedTab = 1
+        }
         // 펴면 시스템 탭바 대신 고르는 쪽 판 바닥에 막대가 선다. 오늘은 늘 오른쪽 판에 있어 막대에서 빠진다.
         .foldTabBar(items: foldTabItems, selected: selectedTab == 0 ? 1 : selectedTab) { selectedTab = $0 }
         .modifier(FoldTodayTabRedirect(selectedTab: $selectedTab))

@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		013F9D31A457BF65CC013665 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BF433E553259A20EBC35D8D /* Foundation.framework */; };
 		058E5E3CAB6ACE7DBD0099DD /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 81F15E8F72E224A46178F1EE /* AppShortcuts.xcstrings */; };
+		075DDB5733E9353E14077958 /* DaySpotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69B24684266C04EFAB42A3C7 /* DaySpotlight.swift */; };
 		0A28A68382E3F32E88FB6B86 /* WatchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FAE4231BE88832CDAC2700 /* WatchModel.swift */; };
 		0B0A0D0E0000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A0D0E0000000000000002 /* OnboardingView.swift */; };
 		18E909D912AC149BA109CBD8 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 06469C992FF13AD7A1FFB90A /* Localizable.xcstrings */; };
@@ -42,9 +43,9 @@
 		9C1EAE9F2F39771200CB151B /* widgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9C1EAE892F39771100CB151B /* widgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		9C1EB0EC2F397AC900CB151B /* SharedWidgetTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1EB0EB2F397AC900CB151B /* SharedWidgetTypes.swift */; };
 		9C1EB1052F398A1500CB151B /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1EB1042F398A1500CB151B /* CalendarView.swift */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		AA000001 /* SunlightTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000010 /* SunlightTrackerApp.swift */; };
 		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011 /* ContentView.swift */; };
-		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		AA000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000012 /* Assets.xcassets */; };
 		AA000004 /* SunlightManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000013 /* SunlightManager.swift */; };
 		AA000005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000014 /* Models.swift */; };
@@ -147,6 +148,7 @@
 		5F1A0C0DE000000000000002 /* ProPaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPaywallView.swift; sourceTree = "<group>"; };
 		5F1A0C0DE000000000000003 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		609FBA282FFDD797302A9853 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		69B24684266C04EFAB42A3C7 /* DaySpotlight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DaySpotlight.swift; sourceTree = "<group>"; };
 		6C7EA24EE2BB99ACFEFF0049 /* SunlightWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunlightWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		795C778FAAFE428C90B8F5B8 /* SunlightTrackerRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunlightTrackerRoadmap.swift; sourceTree = "<group>"; };
 		7BF433E553259A20EBC35D8D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
@@ -162,11 +164,11 @@
 		9C1EAEA62F39773C00CB151B /* widgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = widgetExtension.entitlements; sourceTree = "<group>"; };
 		9C1EB0EB2F397AC900CB151B /* SharedWidgetTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedWidgetTypes.swift; sourceTree = "<group>"; };
 		9C1EB1042F398A1500CB151B /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A37CEFD204B753F0E1119391 /* SunlightWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SunlightWatchWidget.entitlements; sourceTree = "<group>"; };
 		AA000010 /* SunlightTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunlightTrackerApp.swift; sourceTree = "<group>"; };
 		AA000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AA000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		AA000013 /* SunlightManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunlightManager.swift; sourceTree = "<group>"; };
 		AA000014 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		AA000015 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
@@ -336,6 +338,7 @@
 				5F1A0C0DE000000000000002 /* ProPaywallView.swift */,
 				5F1A0C0DE000000000000001 /* SunflowerPro.swift */,
 				7C61F98DA2872D8AF98BA172 /* PrivacyInfo.xcprivacy */,
+				69B24684266C04EFAB42A3C7 /* DaySpotlight.swift */,
 			);
 			path = SunlightTracker;
 			sourceTree = "<group>";
@@ -642,6 +645,7 @@
 				D097652450325692B5D2C54C /* DaylightHealth.swift in Sources */,
 				DEC0868852B698404555BD27 /* WatchSnapshot.swift in Sources */,
 				B05B89C964BD7B2460E71DDA /* WatchBridge.swift in Sources */,
+				075DDB5733E9353E14077958 /* DaySpotlight.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1113,7 +1117,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.91.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

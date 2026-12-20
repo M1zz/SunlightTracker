@@ -38,6 +38,8 @@ struct SunlightTrackerApp: App {
             .appLocale()
         }
         .onChange(of: scenePhase) { _, phase in
+            // 기록한 날들을 아이폰 검색에 다시 싣는다 (→ DaySpotlight.swift).
+            if phase == .background { Task { await DaySpotlight.index(SunlightManager.shared.weeklyRecords) } }
             guard phase == .active else { return }
             Task { await SunlightManager.shared.syncDaylightFromHealth() }
             // 영수증 · 상품을 다시 읽고 위젯에 같은 답을 비춘다. 구독 졸업 때가 됐으면 여기서 뜬다.

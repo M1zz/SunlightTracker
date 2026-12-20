@@ -40,6 +40,7 @@ struct RecordsView: View {
             .navigationTitle(String(localized: "tab.records", defaultValue: "기록"))
             .navigationBarTitleDisplayMode(.inline)
         }
+        .onChange(of: manager.searchedDay) { _, day in if day != nil { mode = .calendar } }
     }
 }
 

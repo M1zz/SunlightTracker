@@ -50,6 +50,13 @@ struct CalendarView: View {
             .padding(.bottom, 30)
         }
         .background(Color(.systemGroupedBackground))
+        // 아이폰 검색에서 누른 날 (→ DaySpotlight.swift)
+        .onChange(of: manager.searchedDay, initial: true) { _, day in
+            guard let day else { return }
+            selectedDate = day
+            currentMonth = day
+            manager.searchedDay = nil
+        }
         .sheet(isPresented: $showingMoodNote) {
             MoodNoteSheet(manager: manager, date: selectedDate, isPresented: $showingMoodNote)
         }
