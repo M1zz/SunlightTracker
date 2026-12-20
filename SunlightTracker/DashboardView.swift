@@ -81,6 +81,8 @@ struct DashboardView: View {
         // 화면 전체가 하늘 하나: 카드 없이 그 위에 해 · 숫자 · 단추만 둔다
         .background(
             LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
+                // 밖에서 햇빛을 받는 동안에는 하늘에서 빛줄기가 내려온다 (LeeoKit 효과).
+                .leeoSunbeams(manager.isConfirmedOutdoor, level: .subtle)
                 .ignoresSafeArea()
         )
         .toolbar(.hidden, for: .navigationBar)
@@ -127,6 +129,8 @@ struct DashboardView: View {
             isCharging: manager.isConfirmedOutdoor,
             petals: manager.petalColorState
         )
+        // 배터리가 가득 차면 해 둘레에 반짝이가 인다.
+        .leeoSparkle(liveEnergy >= 100, level: .subtle)
         .padding(.top, 8)
     }
 
