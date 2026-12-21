@@ -85,10 +85,23 @@ struct HistoryView: View {
             
             let data = getChartData()
             
-            if data.isEmpty {
+            if totalMinutes == 0 {
+                // 아직 받은 햇빛이 없으면 빈 막대 대신 아침 들판 한 장
                 Text("아직 기록이 없습니다")
-                    .foregroundColor(.secondary)
-                    .frame(maxWidth: .infinity, minHeight: 150)
+                    .font(.headline)
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity, minHeight: 170, alignment: .bottomLeading)
+                    .padding(16)
+                    .background {
+                        Image("EmptySunriseGrass")
+                            .resizable()
+                            .aspectRatio(contentMode: .fill)
+                            .overlay(LinearGradient(stops: [.init(color: .clear, location: 0.3),
+                                                            .init(color: .black.opacity(0.65), location: 1)],
+                                                    startPoint: .top, endPoint: .bottom))
+                            .accessibilityHidden(true)
+                    }
+                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             } else {
                 // 날짜 축: 아랍어에서도 지난날 → 오늘이 왼쪽에서 오른쪽으로 (시간 축은 뒤집지 않는다)
                 ScrollView(.horizontal, showsIndicators: false) {

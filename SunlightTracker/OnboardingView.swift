@@ -91,8 +91,11 @@ struct OnboardingView: View {
                 .padding(.bottom, 24)
         }
         .background(
-            LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
-                .ignoresSafeArea()
+            ZStack {
+                LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
+                HorizonPhoto(name: "OnboardingSunrise", share: 0.4)
+            }
+            .ignoresSafeArea()
         )
     }
 
@@ -132,11 +135,20 @@ struct OnboardingView: View {
 
     private var cameraStep: some View {
         VStack(spacing: 18) {
-            Image(systemName: "camera.aperture")
-                .font(.system(size: 64, weight: .light))
-                .foregroundStyle(DayPalette.ink)
-                .frame(width: 140, height: 140)
-                .background(Circle().fill(DayPalette.disc))
+            // 나무 사이로 드는 아침 햇살 — 카메라는 이 밝기만 본다
+            Image("OnboardingMorningRays")
+                .resizable()
+                .aspectRatio(contentMode: .fill)
+                .frame(width: 160, height: 160)
+                .clipShape(Circle())
+                .overlay(alignment: .bottomTrailing) {
+                    Image(systemName: "camera.aperture")
+                        .font(.system(size: 28, weight: .regular))
+                        .foregroundStyle(DayPalette.ink)
+                        .frame(width: 56, height: 56)
+                        .background(Circle().fill(DayPalette.disc))
+                        .overlay(Circle().strokeBorder(DayPalette.skyTop, lineWidth: 3))
+                }
                 .accessibilityHidden(true)
 
             Text("밖에 나가면 저절로 재요")

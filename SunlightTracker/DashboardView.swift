@@ -80,10 +80,14 @@ struct DashboardView: View {
         }
         // 화면 전체가 하늘 하나: 카드 없이 그 위에 해 · 숫자 · 단추만 둔다
         .background(
-            LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
-                // 밖에서 햇빛을 받는 동안에는 하늘에서 빛줄기가 내려온다 (LeeoKit 효과).
-                .leeoSunbeams(manager.isConfirmedOutdoor, level: .subtle)
-                .ignoresSafeArea()
+            ZStack {
+                LinearGradient(colors: [DayPalette.skyTop, DayPalette.skyBottom], startPoint: .top, endPoint: .bottom)
+                // 하늘 아래로 햇빛 든 산책길이 드러난다 — 날마다 다른 길
+                HorizonPhoto(name: HorizonPhoto.walkOfToday)
+            }
+            // 밖에서 햇빛을 받는 동안에는 하늘에서 빛줄기가 내려온다 (LeeoKit 효과).
+            .leeoSunbeams(manager.isConfirmedOutdoor, level: .subtle)
+            .ignoresSafeArea()
         )
         .toolbar(.hidden, for: .navigationBar)
         .onAppear {
@@ -388,6 +392,42 @@ enum DayPalette {
     static let done = Color("DayDone")
     /// 단추 위 글자
     static let onAction = Color("DayOnAction")
+}
+
+// MARK: - 하늘 아래 산책길 사진
+/// 하늘 바탕의 아래쪽에 햇빛 든 길 사진을 깔고, 위쪽은 하늘로 녹아들게 한다.
+/// 꾸밈이라 읽지 않는다. 사진 출처는 docs/engineering/photo-credits.md.
+struct HorizonPhoto: View {
+    let name: String
+    /// 화면 높이 중 사진이 차지하는 몫 (그 위쪽 절반은 하늘로 흐려진다)
+    var share: CGFloat = 0.45
+    @Environment(\.colorScheme) private var colorScheme
+
+    /// 오늘 화면의 산책길 — 날마다 다른 길이 나온다
+    static let walks = ["WalkGoldenPath", "WalkSunnyTrail", "WalkGreenPath", "WalkMorningSteps"]
+    static var walkOfToday: String {
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: .now) ?? 0
+        return walks[day % walks.count]
+    }
+
+    var body: some View {
+        GeometryReader { geo in
+            Image(name)
+                .resizable()
+                .aspectRatio(contentMode: .fill)
+                .frame(width: geo.size.width, height: geo.size.height * share)
+                .clipped()
+                // 밤 화면에서는 눌러 어둡게 — 하늘색과 글자가 그대로 읽히게
+                .overlay(Color.black.opacity(colorScheme == .dark ? 0.5 : 0))
+                .mask(LinearGradient(stops: [.init(color: .clear, location: 0),
+                                             .init(color: .black.opacity(0.85), location: 0.6),
+                                             .init(color: .black, location: 1)],
+                                     startPoint: .top, endPoint: .bottom))
+                .frame(maxHeight: .infinity, alignment: .bottom)
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
 }
 
 // MARK: - Color Extension
