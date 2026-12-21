@@ -414,7 +414,7 @@ struct ProGraduationSheet: View {
 
 // MARK: - 설정의 Pro 줄
 
-/// 설정 맨 위 '요금제와 응원' 칸. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기', 그 아래 응원 · 선물, 복원은 늘 끝에.
+/// 설정 맨 위 '요금제와 응원' 칸. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기', 그 아래 내 회원 카드 · 응원 · 선물, 복원은 늘 끝에.
 struct ProSettingsSection: View {
     @ObservedObject private var pro = SunflowerPro.shared
     @State private var showGraduation = false
@@ -448,7 +448,9 @@ struct ProSettingsSection: View {
                 // 페이월 전에 설치한 사람 · 가족 공유로 받은 사람.
                 Label("광합성 Pro 사용 중", systemImage: "checkmark.seal.fill")
             }
-            // 응원하기 — 요금제 바로 아래. 판매 중인 팁이 있어야 선다.
+            // 내 회원 카드 — 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
+            LeeoMemberCardRow<SunlightTrackerSpec>()
+            // 응원하기 — 회원 카드 아래. 판매 중인 팁이 있어야 선다.
             LeeoTipJarLink<SunlightTrackerSpec>(tipJar: SunlightTrackerSpec.tipJar)
             // 선물하기 — 응원하기와 구매 복원 사이.
             if let gift = pro.store.gift, let last = pro.store.gifts.last {

@@ -32,6 +32,8 @@ struct SunlightTrackerApp: App {
                     .onReceive(SunlightManager.shared.$weeklyRecords) { records in
                         if !records.isEmpty, !Onboarding.isForced { hasSeenOnboarding = true }
                     }
+                    // 화면을 통째로 갈아 끼우는 안내라 LeeoKit 이 못 알아챈다 — 이번 실행에는 묻지 않게 알린다.
+                    .onAppear { LeeoPromptStage.shared.quietAsks() }
                 }
             }
             // 아랍어에서 숫자 · 달력을 0~9 · 그레고리력으로 (→ AppLocale)
