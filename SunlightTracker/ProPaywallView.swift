@@ -435,9 +435,15 @@ struct ProSettingsSection: View {
                     }
                 }
             } else if pro.ownsLifetime {
-                Label("광합성 Pro 평생 사용 중", systemImage: "checkmark.seal.fill")
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<SunlightTrackerSpec> {
+                    Label("광합성 Pro 평생 사용 중", systemImage: "checkmark.seal.fill")
+                }
             } else if pro.subscription != nil {
-                Label("광합성 Pro 구독 중", systemImage: "checkmark.seal.fill")
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<SunlightTrackerSpec> {
+                    Label("광합성 Pro 구독 중", systemImage: "checkmark.seal.fill")
+                }
                 Button { showManage = true } label: {
                     Label("구독 관리", systemImage: "creditcard")
                 }
@@ -446,10 +452,11 @@ struct ProSettingsSection: View {
                 }
             } else {
                 // 페이월 전에 설치한 사람 · 가족 공유로 받은 사람.
-                Label("광합성 Pro 사용 중", systemImage: "checkmark.seal.fill")
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<SunlightTrackerSpec> {
+                    Label("광합성 Pro 사용 중", systemImage: "checkmark.seal.fill")
+                }
             }
-            // 내 회원 카드 — 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
-            LeeoMemberCardRow<SunlightTrackerSpec>()
             // 응원하기 — 회원 카드 아래. 판매 중인 팁이 있어야 선다.
             LeeoTipJarLink<SunlightTrackerSpec>(tipJar: SunlightTrackerSpec.tipJar)
             // 선물하기 — 응원하기와 구매 복원 사이.
