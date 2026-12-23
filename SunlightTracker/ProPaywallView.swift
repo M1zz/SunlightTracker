@@ -132,7 +132,7 @@ struct ProPaywallView: View {
             freeRow("햇빛 자동 측정 · 기준 조정")
             freeRow("햇빛 배터리")
             freeRow("하루 목표 · 알림")
-            freeRow("자외선 · 선크림 안내")
+            freeRow("잠금화면 위젯")
             freeRow("캘린더 기분 · 한마디")
             freeRow("친구와 함께")
             freeRow("주간 통계")

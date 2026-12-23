@@ -21,6 +21,9 @@ struct SunflowerWidgetBundle: WidgetBundle {
         // Large 위젯
         DashboardWidget()
 
+        // 잠금화면 위젯 (무료)
+        LockScreenSunWidget()
+
         // Live Activity
         SunflowerLiveActivity()
     }

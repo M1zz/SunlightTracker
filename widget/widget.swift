@@ -69,6 +69,11 @@ extension WidgetData {
         if isConfirmedOutdoor { return min(100, sunflowerEnergy + estimatedBatteryGain) }
         return SunBattery.level(sunflowerEnergy, at: lastUpdate, now: date)
     }
+
+    /// 오늘 받은 햇빛(분). 자정을 넘기고 앱을 아직 안 열었으면 저장된 값은 어제 것이라 0 이다.
+    func sunMinutes(on date: Date) -> Int {
+        Calendar.current.isDate(lastUpdate, inSameDayAs: date) ? todayMinutes : 0
+    }
 }
 
 /// 해 위에 남은 %를 얹은 빛살 게이지
@@ -191,6 +196,73 @@ struct TodayMinutes: View {
     }
 }
 
+// MARK: - 잠금화면 위젯
+
+/// 잠금화면에서 보는 햇빛 배터리와 오늘 받은 햇빛. 워치 컴플리케이션과 같은 모양이다(→ SunflowerComplication).
+/// 다시 떠올리게 하는 자리라 무료 — 홈 화면 위젯과 달리 잠그지 않는다.
+struct LockScreenSunView: View {
+    @Environment(\.widgetFamily) private var family
+    let entry: SunflowerEntry
+
+    private var level: Double { entry.widgetData.batteryLevel(at: entry.date) }
+    private var minutes: Int { entry.widgetData.sunMinutes(on: entry.date) }
+    private var goal: Int { entry.widgetData.goalMinutes }
+
+    var body: some View {
+        content
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text("오늘의 햇빛"))
+            .accessibilityValue(Text("\(minutes) / \(goal)분") + Text(verbatim: ", ") + Text("햇빛 배터리") + Text(verbatim: " \(Int(level.rounded()))%"))
+            .containerBackground(.clear, for: .widget)
+    }
+
+    @ViewBuilder private var content: some View {
+        switch family {
+        case .accessoryInline:
+            Label {
+                Text("햇빛 \(minutes)/\(goal)분")
+            } icon: {
+                Image(systemName: "sun.max.fill")
+            }
+        case .accessoryRectangular:
+            HStack(spacing: 8) {
+                SunRays(level: level)
+                    .frame(width: 44, height: 44)
+                    .widgetAccentable()
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(verbatim: "\(Int(level.rounded()))%")
+                        .font(.headline)
+                    Text("\(minutes) / \(goal)분")
+                        .font(.system(.body, design: .rounded))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                    ProgressView(value: goal > 0 ? min(Double(minutes) / Double(goal), 1) : 0)
+                }
+            }
+        default:
+            SunRays(level: level) {
+                Text(verbatim: "\(Int(level.rounded()))")
+                    .font(.system(size: 14, weight: .bold, design: .rounded))
+                    .minimumScaleFactor(0.5)
+                    .foregroundStyle(SunPalette.ink)
+            }
+            .widgetAccentable()
+        }
+    }
+}
+
+struct LockScreenSunWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "LockScreenSunWidget", provider: SunflowerWidgetProvider()) { entry in
+            LockScreenSunView(entry: entry)
+                .appLocale()
+        }
+        .configurationDisplayName("햇빛 배터리")
+        .description("햇빛 배터리와 오늘 받은 햇빛")
+        .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline])
+    }
+}
+
 // MARK: - Pro 잠금
 
 /// 무료로 쓰는 사람이 올린 위젯: 흐린 게이지 위에 '탭해서 Pro 열기'. 누르면 앱에서 페이월이 뜬다.
@@ -284,6 +356,12 @@ struct DashboardWidget: Widget {
 }
 
 // MARK: - Preview
+#Preview(as: .accessoryRectangular) {
+    LockScreenSunWidget()
+} timeline: {
+    SunflowerEntry.placeholder
+}
+
 #Preview(as: .systemSmall) {
     SunflowerWidget()
 } timeline: {
