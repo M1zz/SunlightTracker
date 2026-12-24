@@ -436,13 +436,17 @@ struct ProSettingsSection: View {
                 }
             } else if pro.ownsLifetime {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<SunlightTrackerSpec> {
+                LeeoPlanLink<SunlightTrackerSpec>(.sunflowerPro) {
                     Label("광합성 Pro 평생 사용 중", systemImage: "checkmark.seal.fill")
+                } plans: {
+                    ProPaywallView(moment: .settings)
                 }
             } else if pro.subscription != nil {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<SunlightTrackerSpec> {
+                LeeoPlanLink<SunlightTrackerSpec>(.sunflowerPro) {
                     Label("광합성 Pro 구독 중", systemImage: "checkmark.seal.fill")
+                } plans: {
+                    ProPaywallView(moment: .settings)
                 }
                 Button { showManage = true } label: {
                     Label("구독 관리", systemImage: "creditcard")
@@ -453,8 +457,10 @@ struct ProSettingsSection: View {
             } else {
                 // 페이월 전에 설치한 사람 · 가족 공유로 받은 사람.
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<SunlightTrackerSpec> {
+                LeeoPlanLink<SunlightTrackerSpec>(.sunflowerPro) {
                     Label("광합성 Pro 사용 중", systemImage: "checkmark.seal.fill")
+                } plans: {
+                    ProPaywallView(moment: .settings)
                 }
             }
             // 응원하기 — 회원 카드 아래. 판매 중인 팁이 있어야 선다.
@@ -529,5 +535,18 @@ private struct ProGiftRow: View {
                       systemImage: showsSend ? "gift" : "giftcard")
             }
         }
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+private extension LeeoPlan {
+    /// 비교표의 Pro 줄과 같은 말.
+    static var sunflowerPro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: [
+            .init(icon: "chart.bar.xaxis", title: String(localized: "월간 통계")),
+            .init(icon: "apps.iphone", title: String(localized: "홈 화면 위젯 5종")),
+            .init(icon: "lock.iphone", title: String(localized: "잠금화면 · 다이나믹 아일랜드")),
+        ])
     }
 }
