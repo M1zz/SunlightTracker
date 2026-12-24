@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+잠금 화면 위젯에서 오늘 받은 햇빛을 봐요
+실제 사진을 더해 화면이 더 생생해졌어요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en)
+
+See today's sunlight in a Lock Screen widget
+Real photos make every screen feel more alive
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+See today's sunlight in a Lock Screen widget
+Real photos make every screen feel more alive
+Plus and Pro members get a card in Settings
+
+### App Store (zh-Hans)
+
+在锁屏小组件上查看今天晒了多少太阳
+加入真实照片，画面更生动
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+在鎖定畫面小工具查看今天曬了多少太陽
+加入真實照片，畫面更生動
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (ja)
+
+ロック画面のウィジェットで今日浴びた日光を確認
+本物の写真を加え、画面がより生き生きしました
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (Russian)
+
+Солнце за день в виджете на экране блокировки
+Настоящие фото сделали экраны живее
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (Spanish)
+
+El sol de hoy en un widget de la pantalla bloqueada
+Fotos reales para pantallas con más vida
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Die Sonne von heute im Widget am Sperrbildschirm
+Echte Fotos machen die Ansichten lebendiger
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Le soleil du jour en widget sur l’écran verrouillé
+De vraies photos pour des écrans plus vivants
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Il sole di oggi in un widget sul blocco schermo
+Foto vere per schermate più vive
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+O sol de hoje em um widget na Tela Bloqueada
+Fotos reais deixam as telas mais vivas
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+ดูแสงแดดของวันนี้ในวิดเจ็ตหน้าจอล็อก
+เพิ่มภาพถ่ายจริง ให้หน้าจอดูมีชีวิตชีวาขึ้น
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Xem lượng nắng hôm nay ở tiện ích màn hình khóa
+Thêm ảnh thật, màn hình sống động hơn
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+Dnešní slunce ve widgetu na zamčené obrazovce
+Skutečné fotky oživily obrazovky
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Se dagens sollys i en widget på låseskærmen
+Ægte fotos giver mere liv på skærmen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Ο ήλιος της ημέρας σε widget στην οθόνη κλειδώματος
+Αληθινές φωτογραφίες, πιο ζωντανές οθόνες
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Päivän aurinko lukitun näytön widgetissä
+Aidot valokuvat tuovat näkymiin eloa
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Lihat sinar matahari hari ini di widget Layar Terkunci
+Foto asli membuat layar terasa lebih hidup
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Se dagens sollys i en widget på låseskjermen
+Ekte bilder gir mer liv på skjermen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+Zie de zon van vandaag in een widget op je toegangsscherm
+Echte foto's maken elk scherm levendiger
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+Dzisiejsze słońce w widżecie na ekranie blokady
+Prawdziwe zdjęcia ożywiły ekrany
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Se dagens solljus i en widget på låsskärmen
+Riktiga foton ger mer liv åt skärmen
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Bugünkü güneşi Kilitli Ekran araç takımında görün
+Gerçek fotoğraflarla ekranlar daha canlı
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
+### App Store (Arabic)
+
+شمس اليوم في أداة على شاشة القفل
+صور حقيقية تجعل الشاشات أكثر حيوية
+لمشتركي Plus وPro بطاقة عضوية في الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
