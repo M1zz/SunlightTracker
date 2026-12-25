@@ -168,13 +168,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يقرأ التمثيل الضوئي «الوقت في ضوء النهار» الذي تقيسه Apple Watch ويضيفه إلى شمس اليوم. بياناتك الصحية لا تغادر جهازك."
+            "value" : "يقرأ تطبيق التمثيل الضوئي «وقت التعرض لضوء النهار» الذي تقيسه Apple Watch ويضيفه إلى شمس اليوم. بياناتك الصحية لا تغادر جهازك."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Načítá čas na denním světle změřený Apple Watch a přičítá ho k dnešnímu slunci. Zdravotní data nikdy neopustí tvoje zařízení."
+            "value" : "Načítá dobu na denním světle změřenou Apple Watch a přičítá ji k dnešnímu slunci. Zdravotní data nikdy neopustí tvoje zařízení."
           }
         },
         "da" : {
@@ -192,7 +192,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Διαβάζει τον χρόνο στο φως της μέρας που μετρά το Apple Watch και τον προσθέτει στον σημερινό ήλιο. Τα δεδομένα υγείας δεν φεύγουν ποτέ από τη συσκευή."
+            "value" : "Διαβάζει τον χρόνο έκθεσης στο φυσικό φως που μετρά το Apple Watch και τον προσθέτει στον σημερινό ήλιο. Τα δεδομένα υγείας δεν φεύγουν ποτέ από τη συσκευή."
           }
         },
         "en" : {
@@ -210,43 +210,43 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lee el tiempo con luz natural que mide tu Apple Watch y lo suma al sol de hoy. Los datos de salud nunca salen de tu dispositivo."
+            "value" : "Lee el tiempo de exposición a la luz diurna que mide tu Apple Watch y lo suma al sol de hoy. Los datos de salud nunca salen de tu dispositivo."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lukee Apple Watchin mittaaman päivänvalossa vietetyn ajan ja lisää sen päivän auringonvaloon. Terveystiedot eivät koskaan poistu laitteelta."
+            "value" : "Lukee Apple Watchin mittaaman ajan päivänvalossa ja lisää sen tämän päivän auringonvaloon. Terveystiedot eivät koskaan poistu laitteelta."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lit le temps passé à la lumière du jour mesuré par ton Apple Watch et l’ajoute au soleil du jour. Tes données de santé ne quittent jamais ton appareil."
+            "value" : "Lit la durée d’exposition à la lumière du jour mesurée par votre Apple Watch et l’ajoute au soleil du jour. Vos données de santé ne quittent jamais votre appareil."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Membaca waktu di bawah cahaya siang yang diukur Apple Watch dan menambahkannya ke sinar matahari hari ini. Data kesehatan tidak pernah keluar dari perangkatmu."
+            "value" : "Membaca Waktu Sinar Matahari yang diukur Apple Watch dan menambahkannya ke sinar matahari hari ini. Data kesehatan tidak pernah keluar dari perangkatmu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Legge il tempo alla luce del giorno misurato da Apple Watch e lo aggiunge al sole di oggi. I dati sulla salute non lasciano mai il dispositivo."
+            "value" : "Legge il tempo in luce diurna misurato da Apple Watch e lo aggiunge al sole di oggi. I dati sulla salute non lasciano mai il dispositivo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apple Watchが測った「日光下の時間」を読み込み、今日の日ざしに加えます。健康データがデバイスの外に送られることはありません。"
+            "value" : "Apple Watchが測った「日光下の時間」を読み込み、今日の日光に加えます。健康データがデバイスの外に送られることはありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apple Watch가 잰 '햇빛 아래 있었던 시간'을 읽어 오늘 받은 햇빛에 더합니다. 건강 데이터는 기기 밖으로 보내지 않습니다."
+            "value" : "Apple Watch가 잰 '일광 시간'을 읽어 오늘 받은 햇빛에 더합니다. 건강 데이터는 기기 밖으로 보내지 않습니다."
           }
         },
         "nb" : {
@@ -270,49 +270,49 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lê o tempo à luz do dia medido pelo Apple Watch e soma ao sol de hoje. Os dados de saúde nunca saem do seu aparelho."
+            "value" : "Lê o tempo de exposição à luz do sol medido pelo Apple Watch e soma ao sol de hoje. Os dados de saúde nunca saem do seu aparelho."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Считывает время на дневном свету, измеренное Apple Watch, и добавляет его к сегодняшнему солнцу. Данные о здоровье не покидают устройство."
+            "value" : "Считывает время при дневном свете, измеренное Apple Watch, и добавляет его к сегодняшнему солнцу. Данные о здоровье не покидают устройство."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Läser tiden i dagsljus som din Apple Watch mäter och lägger till den i dagens sol. Hälsodata lämnar aldrig din enhet."
+            "value" : "Läser tiden i dagsljus som din Apple Watch mäter och lägger till den i dagens solljus. Hälsodata lämnar aldrig din enhet."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อ่านเวลากลางแจ้งที่ Apple Watch วัดได้ แล้วรวมเข้ากับแดดของวันนี้ ข้อมูลสุขภาพจะไม่ถูกส่งออกนอกอุปกรณ์"
+            "value" : "อ่านเวลาในแสงช่วงกลางวันที่ Apple Watch วัดได้ แล้วรวมเข้ากับแดดของวันนี้ ข้อมูลสุขภาพจะไม่ถูกส่งออกนอกอุปกรณ์"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apple Watch’un ölçtüğü gün ışığında geçen süreyi okuyup bugünkü güneşe ekler. Sağlık verileri cihazından asla çıkmaz."
+            "value" : "Apple Watch’un ölçtüğü “gün ışığında süre” verisini okuyup bugünkü güneşe ekler. Sağlık verileri cihazından asla çıkmaz."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đọc thời gian dưới ánh sáng ban ngày do Apple Watch đo và cộng vào lượng nắng hôm nay. Dữ liệu sức khỏe không bao giờ rời khỏi thiết bị."
+            "value" : "Đọc thời gian dưới ánh sáng ngày do Apple Watch đo và cộng vào lượng nắng hôm nay. Dữ liệu sức khỏe không bao giờ rời khỏi thiết bị."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "读取 Apple Watch 测得的日光下时间，计入今天的阳光。健康数据绝不会离开你的设备。"
+            "value" : "读取 Apple Watch 测得的“日照下的时间”，计入今天的阳光。健康数据绝不会离开你的设备。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "讀取 Apple Watch 測得的日光下時間，計入今天的陽光。健康資料絕不會離開你的裝置。"
+            "value" : "讀取 Apple Watch 測得的日照時間，計入今天的陽光。健康資料絕不會離開你的裝置。"
           }
         }
       }
@@ -324,13 +324,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لا يكتب التمثيل الضوئي أي شيء في تطبيق صحتي، بل يقرأ فقط وقتك في ضوء النهار."
+            "value" : "لا يكتب تطبيق التمثيل الضوئي أي شيء في تطبيق صحتي، بل يقرأ فقط وقت التعرض لضوء النهار."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aplikace do Zdraví nic nezapisuje. Jen čte čas na denním světle."
+            "value" : "Aplikace do Zdraví nic nezapisuje. Jen čte dobu na denním světle."
           }
         },
         "da" : {
@@ -348,7 +348,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η εφαρμογή δεν γράφει τίποτα στην Υγεία. Διαβάζει μόνο τον χρόνο σου στο φως της μέρας."
+            "value" : "Η εφαρμογή δεν γράφει τίποτα στην Υγεία. Διαβάζει μόνο τον χρόνο έκθεσής σου στο φυσικό φως."
           }
         },
         "en" : {
@@ -366,31 +366,31 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La app no escribe nada en Salud. Solo lee tu tiempo con luz natural."
+            "value" : "La app no escribe nada en Salud. Solo lee tu tiempo de exposición a la luz diurna."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Appi ei kirjoita Terveyteen mitään. Se vain lukee päivänvalossa vietetyn ajan."
+            "value" : "Sovellus ei tallenna Terveys-appiin mitään. Se vain lukee ajan päivänvalossa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’app n’écrit rien dans Santé. Elle lit seulement ton temps à la lumière du jour."
+            "value" : "L’app n’écrit rien dans Santé. Elle lit seulement votre durée d’exposition à la lumière du jour."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "App ini tidak menulis apa pun ke Kesehatan. Hanya membaca waktu di bawah cahaya siang."
+            "value" : "Aplikasi ini tidak menulis apa pun ke Kesehatan. Hanya membaca Waktu Sinar Matahari."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’app non scrive nulla in Salute. Legge solo il tempo alla luce del giorno."
+            "value" : "L’app non scrive nulla in Salute. Legge solo il tempo in luce diurna."
           }
         },
         "ja" : {
@@ -402,7 +402,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "광합성는 건강 앱에 아무것도 기록하지 않습니다. 햇빛 아래 있었던 시간을 읽기만 합니다."
+            "value" : "광합성은 건강 앱에 아무것도 기록하지 않습니다. 일광 시간을 읽기만 합니다."
           }
         },
         "nb" : {
@@ -426,13 +426,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O app não grava nada no Saúde. Ele só lê seu tempo à luz do dia."
+            "value" : "O app não grava nada no Saúde. Ele só lê seu tempo de exposição à luz do sol."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Приложение ничего не записывает в «Здоровье». Оно только считывает время на дневном свету."
+            "value" : "Приложение ничего не записывает в «Здоровье». Оно только считывает время при дневном свете."
           }
         },
         "sv" : {
@@ -444,31 +444,31 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แอปไม่เขียนข้อมูลใดๆ ลงในแอปสุขภาพ เพียงอ่านเวลากลางแจ้งของคุณเท่านั้น"
+            "value" : "แอปไม่เขียนข้อมูลใดๆ ลงในแอปสุขภาพ เพียงอ่านเวลาในแสงช่วงกลางวันของคุณเท่านั้น"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uygulama Sağlık’a hiçbir şey yazmaz. Yalnızca gün ışığında geçen süreni okur."
+            "value" : "Uygulama Sağlık’a hiçbir şey yazmaz. Yalnızca “gün ışığında süre” verisini okur."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ứng dụng không ghi gì vào Sức khỏe. Chỉ đọc thời gian dưới ánh sáng ban ngày của bạn."
+            "value" : "Ứng dụng không ghi gì vào Sức khỏe. Chỉ đọc thời gian dưới ánh sáng ngày của bạn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "光合作用不会向“健康”写入任何数据，只读取你的日光下时间。"
+            "value" : "光合作用不会向“健康”写入任何数据，只读取你的“日照下的时间”。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "光合作用不會在「健康」寫入任何資料，只讀取你的日光下時間。"
+            "value" : "光合作用不會在「健康」寫入任何資料，只讀取你的日照時間。"
           }
         }
       }

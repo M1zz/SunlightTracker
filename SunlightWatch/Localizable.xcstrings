@@ -359,7 +359,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otevři Fotosyntéza v iPhonu"
+            "value" : "Otevři aplikaci Fotosyntéza na iPhonu"
           }
         },
         "da" : {
@@ -407,7 +407,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvre Photosynthèse sur ton iPhone"
+            "value" : "Ouvrez Photosynthèse sur votre iPhone"
           }
         },
         "id" : {
@@ -449,7 +449,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otwórz Fotosynteza na iPhonie"
+            "value" : "Otwórz aplikację Fotosynteza na iPhonie"
           }
         },
         "pt-BR" : {
@@ -532,7 +532,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ήλιος σήμερα"
+            "value" : "Σημερινός ήλιος"
           }
         },
         "en" : {
@@ -550,13 +550,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El sol de hoy"
+            "value" : "Sol de hoy"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivän aurinko"
+            "value" : "Päivän auringonvalo"
           }
         },
         "fr" : {
@@ -580,7 +580,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今日の日ざし"
+            "value" : "今日の日光"
           }
         },
         "ko" : {
@@ -592,13 +592,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens sol"
+            "value" : "Dagens sollys"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zon van vandaag"
+            "value" : "Zon vandaag"
           }
         },
         "pl" : {
@@ -622,7 +622,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens sol"
+            "value" : "Dagens solljus"
           }
         },
         "th" : {
@@ -634,7 +634,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugünün güneşi"
+            "value" : "Bugünkü güneş"
           }
         },
         "vi" : {
@@ -735,7 +735,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "日ざし %lld/%lld分"
+            "value" : "日光 %lld/%lld分"
           }
         },
         "ko" : {
@@ -871,7 +871,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Batterie solaire"
+            "value" : "Batterie de soleil"
           }
         },
         "id" : {
@@ -943,7 +943,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş pili"
+            "value" : "Gün ışığı pili"
           }
         },
         "vi" : {
@@ -1025,7 +1025,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Batterie solaire et soleil du jour"
+            "value" : "Batterie de soleil et soleil du jour"
           }
         },
         "id" : {
@@ -1097,7 +1097,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş pili ve bugünkü güneş"
+            "value" : "Gün ışığı pili ve bugünkü güneş"
           }
         },
         "vi" : {

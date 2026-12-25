@@ -413,7 +413,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld λεπ. πέρασαν"
+            "value" : "Εδώ και %lld λεπ."
           }
         },
         "en" : {
@@ -443,7 +443,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld min écoulées"
+            "value" : "Depuis %lld min"
           }
         },
         "id" : {
@@ -503,7 +503,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld min"
+            "value" : "%lld min hittills"
           }
         },
         "th" : {
@@ -561,7 +561,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sieh, wie viel Sonnenakku dir bleibt"
+            "value" : "Sieh, wie voll dein Sonnenakku noch ist"
           }
         },
         "el" : {
@@ -597,7 +597,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyez ce qu’il reste de votre batterie solaire"
+            "value" : "Voyez ce qu’il reste de votre batterie de soleil"
           }
         },
         "id" : {
@@ -633,13 +633,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zie hoeveel zonlichtbatterij je nog hebt"
+            "value" : "Zie hoe vol je zonlichtbatterij nog is"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zobacz, ile zostało ci baterii słońca"
+            "value" : "Zobacz, ile zostało Ci baterii słońca"
           }
         },
         "pt-BR" : {
@@ -669,7 +669,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş pilinde ne kadar kaldığını gör"
+            "value" : "Gün ışığı pilinde ne kadar kaldığını gör"
           }
         },
         "vi" : {
@@ -806,7 +806,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дашборд"
+            "value" : "Обзор"
           }
         },
         "sv" : {
@@ -1187,7 +1187,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ήλιος σήμερα"
+            "value" : "Σημερινός ήλιος"
           }
         },
         "en" : {
@@ -1211,7 +1211,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivän aurinko"
+            "value" : "Päivän auringonvalo"
           }
         },
         "fr" : {
@@ -1235,7 +1235,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今日の日ざし"
+            "value" : "今日の日光"
           }
         },
         "ko" : {
@@ -1247,7 +1247,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens sol"
+            "value" : "Dagens sollys"
           }
         },
         "nl" : {
@@ -1277,7 +1277,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens sol"
+            "value" : "Dagens solljus"
           }
         },
         "th" : {
@@ -1289,7 +1289,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugünün güneşi"
+            "value" : "Bugünkü güneş"
           }
         },
         "vi" : {
@@ -1330,7 +1330,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fremgang mod dagens solmål"
+            "value" : "Fremgang mod dagens sollysmål"
           }
         },
         "de" : {
@@ -1342,7 +1342,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πρόοδος του σημερινού στόχου ηλιοφάνειας"
+            "value" : "Πρόοδος του σημερινού στόχου ήλιου"
           }
         },
         "en" : {
@@ -1366,13 +1366,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivän aurinkotavoitteen tilanne"
+            "value" : "Päivän auringonvalotavoitteen tilanne"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Où en est ton objectif de soleil du jour"
+            "value" : "Où en est votre objectif de soleil du jour"
           }
         },
         "id" : {
@@ -1390,7 +1390,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今日の日ざし目標の達成状況"
+            "value" : "今日の日光目標の達成状況"
           }
         },
         "ko" : {
@@ -1402,13 +1402,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvor langt du er kommet mot dagens solmål"
+            "value" : "Hvor langt du er kommet mot dagens sollysmål"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je zondoel van vandaag"
+            "value" : "Je voortgang naar je zonlichtdoel van vandaag"
           }
         },
         "pl" : {
@@ -1432,7 +1432,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hur nära du är dagens solmål"
+            "value" : "Hur nära du är dagens solljusmål"
           }
         },
         "th" : {
@@ -1569,7 +1569,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystko w jednym rzucie oka"
+            "value" : "Wszystko jednym rzutem oka"
           }
         },
         "pt-BR" : {
@@ -1587,7 +1587,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se allt på en gång"
+            "value" : "Se allt med en blick"
           }
         },
         "th" : {
@@ -1605,7 +1605,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xem toàn bộ thông tin trong một cái nhìn"
+            "value" : "Xem nhanh toàn bộ thông tin"
           }
         },
         "zh-Hans" : {
@@ -1742,7 +1742,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allt på en gång"
+            "value" : "Sammanfattning"
           }
         },
         "th" : {
@@ -1790,7 +1790,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klepnutím odemknete Pro"
+            "value" : "Klepnutím odemkneš Pro"
           }
         },
         "da" : {
@@ -1808,7 +1808,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πατήστε για ξεκλείδωμα του Pro"
+            "value" : "Πάτησε για ξεκλείδωμα του Pro"
           }
         },
         "en" : {
@@ -1910,7 +1910,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro'yu açmak için dokunun"
+            "value" : "Pro'yu açmak için dokun"
           }
         },
         "vi" : {
@@ -2011,7 +2011,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "日ざし %lld/%lld分"
+            "value" : "日光 %lld/%lld分"
           }
         },
         "ko" : {
@@ -2147,7 +2147,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Batterie solaire"
+            "value" : "Batterie de soleil"
           }
         },
         "id" : {
@@ -2219,7 +2219,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş pili"
+            "value" : "Gün ışığı pili"
           }
         },
         "vi" : {
@@ -2301,7 +2301,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Batterie solaire et soleil du jour"
+            "value" : "Batterie de soleil et soleil du jour"
           }
         },
         "id" : {
@@ -2373,7 +2373,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş pili ve bugünkü güneş"
+            "value" : "Gün ışığı pili ve bugünkü güneş"
           }
         },
         "vi" : {
@@ -2455,7 +2455,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre batterie solaire et le soleil du jour en un coup d’œil"
+            "value" : "Votre batterie de soleil et le soleil du jour en un coup d’œil"
           }
         },
         "id" : {
@@ -2515,7 +2515,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solljusbatteriet och dagens solljus i en blick"
+            "value" : "Solljusbatteriet och dagens solljus med en blick"
           }
         },
         "th" : {
@@ -2527,13 +2527,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş pilin ve bugünkü güneş bir bakışta"
+            "value" : "Gün ışığı pilin ve bugünkü güneş bir bakışta"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pin nắng và nắng hôm nay trong nháy mắt"
+            "value" : "Xem nhanh pin nắng và nắng hôm nay"
           }
         },
         "zh-Hans" : {
@@ -2556,25 +2556,25 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "جارٍ تتبّع الشمس"
+            "value" : "جارٍ قياس ضوء الشمس"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sledování slunce"
+            "value" : "Měření slunce"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Registrerer sol"
+            "value" : "Måler sollys"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sonne wird getrackt"
+            "value" : "Sonnenmessung läuft"
           }
         },
         "el" : {
@@ -2598,55 +2598,55 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Registrando sol"
+            "value" : "Midiendo el sol"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aurinkoa seurataan"
+            "value" : "Mitataan auringonvaloa"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suivi du soleil en cours"
+            "value" : "Mesure du soleil en cours"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Melacak sinar matahari"
+            "value" : "Mengukur sinar matahari"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rilevamento del sole in corso"
+            "value" : "Sto misurando il sole"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "日ざしを記録中"
+            "value" : "日光を記録中"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "햇빛 트래킹 중"
+            "value" : "햇빛 받는 중"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sporer sollys"
+            "value" : "Måler sollys"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zon wordt bijgehouden"
+            "value" : "Zon wordt gemeten"
           }
         },
         "pl" : {
@@ -2658,13 +2658,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Registrando sol"
+            "value" : "Medindo o sol"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отслеживание солнца"
+            "value" : "Идёт замер солнца"
           }
         },
         "sv" : {
@@ -2676,19 +2676,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "กำลังติดตามแดด"
+            "value" : "กำลังวัดแดด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Güneş takip ediliyor"
+            "value" : "Güneş ölçülüyor"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang theo dõi nắng"
+            "value" : "Đang đo nắng"
           }
         },
         "zh-Hans" : {
