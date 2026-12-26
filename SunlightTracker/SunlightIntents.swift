@@ -82,13 +82,14 @@ struct SunlightShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: TodaySunlightIntent(),
-            phrases: ["How much sunlight did I get in \(.applicationName)", "\(.applicationName) today"],
+            phrases: ["How much sun have I had today in \(.applicationName)", "How much sunlight did I get in \(.applicationName)", "\(.applicationName) today"],
             shortTitle: "Today’s Sunlight",
             systemImageName: "sun.max"
         )
         AppShortcut(
             intent: GoOutsideIntent(),
             phrases: [
+                "Start tracking my sunlight with \(.applicationName)",
                 "I’m outside now in \(.applicationName)",
                 "Start measuring sunlight in \(.applicationName)"
             ],
@@ -98,6 +99,7 @@ struct SunlightShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AddSunlightIntent(),
             phrases: [
+                "Add my outdoor time to \(.applicationName)",
                 "Add sunlight time in \(.applicationName)",
                 "Log time outside in \(.applicationName)"
             ],
