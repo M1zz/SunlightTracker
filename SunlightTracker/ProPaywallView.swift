@@ -77,7 +77,11 @@ struct ProPaywallView: View {
                     .disabled(pro.isWorking)
                 }
             }
-            .task { await loadPlans() }
+            .task {
+                // 어느 순간에 떴는지 남긴다(widget · liveActivity · monthlyStats · weekGoal · settings).
+                LeeoAnalyticsCenter.track(.paywallShown(reason: moment.id))
+                await loadPlans()
+            }
         }
         .tint(.orange)
     }

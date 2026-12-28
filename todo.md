@@ -2,6 +2,10 @@
 
 지난 작업 이력은 git log 에 있다. 여기에는 아직 남은 것만 둔다.
 
+## 유료 순간 고치기 (2026-12-28)
+- [x] 페이월이 어느 순간에 떴는지 통계에 남김(`ProPaywallView` 의 `paywallShown(reason:)`: widget · liveActivity · monthlyStats · weekGoal · settings)
+- [ ] 사람이 정할 것: 주 · 월 구독의 무료 체험(연 구독만 첫 해 할인이 있다)
+
 ## 햇빛 배터리 개편 (2026-11-15)
 - [ ] 실기기에서 위젯 · 라이브 액티비티 · 컴플리케이션 모양 확인
 
