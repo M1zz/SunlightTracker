@@ -101,6 +101,8 @@ struct RoadmapScreen: View {
 
     var body: some View {
         LeeoRoadmapView<SunlightTrackerSpec>(onSuggest: { showFeedback = true })
+            // 피사계 심도: 제안 창이 뜬 동안 뒤의 목록이 물러난다 (LeeoKit 카메라 기법).
+            .leeoDepth(showFeedback)
             .sheet(isPresented: $showFeedback) {
                 NavigationStack {
                     LeeoFeedbackView<SunlightTrackerSpec>(initialType: .feature)

@@ -41,6 +41,8 @@ struct CalendarView: View {
 
                 // 캘린더
                 calendarGrid
+                    // 옆으로 돌리기: 다음 달은 오른쪽에서, 지난달은 왼쪽에서 들어온다 (LeeoKit 카메라 기법).
+                    .leeoPan(calendar.component(.year, from: currentMonth) * 12 + calendar.component(.month, from: currentMonth))
 
                 // 선택된 날짜 상세 정보
                 selectedDayDetail

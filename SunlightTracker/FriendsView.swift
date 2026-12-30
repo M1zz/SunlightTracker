@@ -22,10 +22,13 @@ struct FriendsView: View {
                         emptyStateCard
                     } else {
                         // 관계도
+                        // 컷의 호흡: 관계도가 먼저, 목록이 뒤따라 드러난다 (LeeoKit 카메라 기법).
                         relationshipCard
+                            .leeoStagger(0)
 
                         // 친구 목록
                         friendListCard
+                            .leeoStagger(1)
                     }
                 }
                 .padding(.horizontal, 20)
