@@ -59,6 +59,8 @@ struct HistoryView: View {
 
                 summarySection
                 chartSection
+                    // 옆으로 돌리기: 주간과 월간은 같은 기록의 옆자리다 (LeeoKit 카메라 기법).
+                    .leeoPan(selectedPeriod == .week ? 0 : 1)
             }
             .padding(.bottom, 30)
         }

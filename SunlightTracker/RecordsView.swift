@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 캘린더 + 통계를 하나로 합친 기록 탭
 struct RecordsView: View {
@@ -29,12 +30,16 @@ struct RecordsView: View {
                 .padding(.bottom, 4)
                 .background(Color(.systemGroupedBackground))
 
-                switch mode {
-                case .calendar:
-                    CalendarView(manager: manager)
-                case .stats:
-                    HistoryView(manager: manager)
+                Group {
+                    switch mode {
+                    case .calendar:
+                        CalendarView(manager: manager)
+                    case .stats:
+                        HistoryView(manager: manager)
+                    }
                 }
+                // 옆으로 돌리기: 캘린더와 통계는 같은 기록의 옆자리다 (LeeoKit 카메라 기법).
+                .leeoPan(mode == .calendar ? 0 : 1)
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle(String(localized: "tab.records", defaultValue: "기록"))
