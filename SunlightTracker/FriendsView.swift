@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 친구 탭 - 함께 햇빛을 받은 친구들과의 관계도
 struct FriendsView: View {
@@ -46,6 +47,7 @@ struct FriendsView: View {
                 Text("지금 \(manager.nearbyManager.connectedPeerCount)명과 함께 햇빛 받는 중!")
                     .font(.subheadline.weight(.bold))
                     .foregroundColor(Color(red: 0.3, green: 0.65, blue: 0.2))
+                    .leeoRolling(manager.nearbyManager.connectedPeerCount)
                 if let distance = manager.nearbyManager.nearbyPeerDistance {
                     Text("약 \(distance, specifier: "%.1f")m 옆에 있어요")
                         .font(.caption)

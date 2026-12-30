@@ -190,6 +190,7 @@ struct DashboardView: View {
                 Label { Text(verbatim: "\(fromWatch)") } icon: { Image(systemName: "applewatch") }
                     .font(.subheadline.weight(.light))
                     .foregroundStyle(DayPalette.inkSoft)
+                    .leeoRolling(fromWatch)
             }
         }
     }

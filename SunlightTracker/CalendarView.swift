@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct CalendarView: View {
     @ObservedObject var manager: SunlightManager
@@ -215,6 +216,7 @@ struct CalendarView: View {
                                 .accessibilityHidden(true)
                             Text("\(record.totalMinutes)분")
                                 .font(.title3.bold())
+                                .leeoRolling(record.totalMinutes)
                         }
                     }
                     .accessibilityElement(children: .combine)
@@ -225,6 +227,7 @@ struct CalendarView: View {
                             .foregroundColor(.secondary)
                         Text("\(record.sessions.count)회")
                             .font(.title3.bold())
+                            .leeoRolling(record.sessions.count)
                     }
                     .accessibilityElement(children: .combine)
 
@@ -240,6 +243,7 @@ struct CalendarView: View {
                                     .accessibilityHidden(true)
                                 Text(record.peakLux.luxFormatted + " lx")
                                     .font(.title3.bold())
+                                    .leeoRolling(record.peakLux.luxFormatted)
                             }
                         }
                         .accessibilityElement(children: .combine)
