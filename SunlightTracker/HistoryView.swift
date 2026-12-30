@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct HistoryView: View {
     @ObservedObject var manager: SunlightManager
@@ -204,7 +205,7 @@ struct SummaryCard2: View {
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.caption).foregroundColor(.secondary)
-                Text(value).font(.headline)
+                Text(value).font(.headline).leeoRolling(value)
             }
             Spacer()
         }

@@ -59,6 +59,7 @@ struct ProPaywallView: View {
                 .padding(24)
                 .frame(maxWidth: 640)
                 .frame(maxWidth: .infinity)
+                .animation(.easeOut(duration: 0.35), value: pro.products.isEmpty)
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle("광합성 Pro")
@@ -199,6 +200,8 @@ struct ProPaywallView: View {
                 shortPlans
                 buyButton
             }
+            // 불러온 요금제는 흐릿했다가 선명해지며 들어선다.
+            .transition(.leeoBlur)
         }
     }
 
